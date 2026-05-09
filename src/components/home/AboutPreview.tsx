@@ -10,7 +10,7 @@ export default function AboutPreview() {
   ];
 
   return (
-    <section className=" bg-white dark:bg-gray-900">
+    <section className="bg-white dark:bg-gray-900 py-5">
       <div className="container-custom">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           <div>
