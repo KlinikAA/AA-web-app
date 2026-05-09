@@ -8,62 +8,62 @@ export default function NewsPreview() {
   return (
     <section className="section-padding bg-gray-50 dark:bg-gray-800">
       <div className="container-custom">
-        <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-12">
+        <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-8 sm:mb-12">
           <div>
-            <span className="text-its-blue font-semibold text-sm uppercase tracking-wider">
+            <span className="text-its-blue dark:text-blue-400 font-semibold text-xs sm:text-sm uppercase tracking-wider">
               Berita & Kegiatan
             </span>
-            <h2 className="heading-2 mt-4">
-              Update <span className="text-its-blue">Terbaru</span>
+            <h2 className="heading-2 mt-3 sm:mt-4">
+              Update <span className="text-its-blue dark:text-blue-400">Terbaru</span>
             </h2>
           </div>
           <Link
             href="/berita"
-            className="btn-secondary inline-flex items-center mt-6 md:mt-0"
+            className="btn-secondary inline-flex items-center mt-4 md:mt-0 text-sm sm:text-base"
           >
             Semua Berita
-            <ArrowRight className="ml-2 h-5 w-5" />
+            <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5" />
           </Link>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
           {news.map((item) => (
             <article key={item.id} className="card group">
               <div className="aspect-video bg-gradient-to-br from-its-blue to-its-lightblue relative overflow-hidden">
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <span className="text-8xl font-bold text-white/20">
+                  <span className="text-6xl sm:text-8xl font-bold text-white/20">
                     {item.id}
                   </span>
                 </div>
-                <div className="absolute top-4 left-4">
-                  <span className="bg-its-gold text-white text-xs font-medium px-3 py-1 rounded-full">
+                <div className="absolute top-3 sm:top-4 left-3 sm:left-4">
+                  <span className="bg-its-gold text-white text-[10px] sm:text-xs font-medium px-2 sm:px-3 py-1 rounded-full">
                     {item.category}
                   </span>
                 </div>
               </div>
-              <div className="p-6">
-                <div className="flex items-center space-x-4 text-sm text-gray-500 dark:text-gray-400 mb-4">
+              <div className="p-4 sm:p-6">
+                <div className="flex items-center space-x-3 sm:space-x-4 text-xs sm:text-sm text-gray-500 dark:text-gray-400 mb-3 sm:mb-4">
                   <span className="flex items-center">
-                    <Calendar className="h-4 w-4 mr-1" />
+                    <Calendar className="h-3 w-3 sm:h-4 sm:w-4 mr-1" />
                     {item.date}
                   </span>
                   <span className="flex items-center">
-                    <User className="h-4 w-4 mr-1" />
+                    <User className="h-3 w-3 sm:h-4 sm:w-4 mr-1" />
                     {item.author}
                   </span>
                 </div>
-                <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3 group-hover:text-its-blue transition-colors line-clamp-2">
+                <h3 className="text-sm sm:text-base lg:text-lg font-semibold text-gray-800 dark:text-gray-100 mb-2 sm:mb-3 group-hover:text-its-blue dark:group-hover:text-blue-300 transition-colors line-clamp-2">
                   <Link href={`/berita/${item.slug}`}>{item.title}</Link>
                 </h3>
-                <p className="text-gray-600 dark:text-gray-300 text-sm line-clamp-3 mb-4">
+                <p className="text-gray-500 dark:text-gray-400 text-xs sm:text-sm line-clamp-3 mb-3 sm:mb-4">
                   {item.excerpt}
                 </p>
                 <Link
                   href={`/berita/${item.slug}`}
-                  className="inline-flex items-center text-its-blue font-medium text-sm hover:text-its-lightblue transition-colors"
+                  className="inline-flex items-center text-its-blue dark:text-blue-400 font-medium text-xs sm:text-sm hover:text-its-lightblue dark:hover:text-blue-300 transition-colors"
                 >
                   Baca Selengkapnya
-                  <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                  <ArrowRight className="ml-1 h-3 w-3 sm:h-4 sm:w-4 group-hover:translate-x-1 transition-transform" />
                 </Link>
               </div>
             </article>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import {
   Mail,
   Phone,
@@ -42,20 +43,26 @@ export default function Footer() {
   return (
     <footer className="bg-its-blue text-white">
       {/* Main footer */}
-      <div className="container-custom py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+      <div className="container-custom py-12 sm:py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
           {/* About */}
           <div>
             <div className="flex items-center space-x-3 mb-6">
-              <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center">
-                <span className="text-its-blue font-bold text-lg">AAP</span>
+              <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center p-1.5">
+                <Image
+                  src="/images/Logo SVG.svg"
+                  alt="Logo Lab AAP"
+                  width={36}
+                  height={36}
+                  className="w-full h-full"
+                />
               </div>
               <div>
                 <h3 className="font-bold text-lg">Lab AAP</h3>
-                <p className="text-sm text-gray-300">Matematika ITS</p>
+                <p className="text-sm text-blue-200">Matematika ITS</p>
               </div>
             </div>
-            <p className="text-gray-300 text-sm leading-relaxed mb-6">
+            <p className="text-blue-200 text-sm leading-relaxed mb-6">
               Laboratorium Analisis, Aljabar, dan Pembelajaran Matematika adalah
               pusat riset dan pengembangan ilmu matematika di Departemen
               Matematika ITS yang berfokus pada penelitian fundamental dan
@@ -83,7 +90,7 @@ export default function Footer() {
                 <li key={link.name}>
                   <Link
                     href={link.href}
-                    className="text-gray-300 hover:text-its-gold transition-colors text-sm"
+                    className="text-blue-200 hover:text-its-gold transition-colors text-sm"
                   >
                     {link.name}
                   </Link>
@@ -100,7 +107,7 @@ export default function Footer() {
                 <li key={area.name}>
                   <Link
                     href={area.href}
-                    className="text-gray-300 hover:text-its-gold transition-colors text-sm"
+                    className="text-blue-200 hover:text-its-gold transition-colors text-sm"
                   >
                     {area.name}
                   </Link>
@@ -115,7 +122,7 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start space-x-3">
                 <MapPin className="h-5 w-5 text-its-gold flex-shrink-0 mt-0.5" />
-                <span className="text-gray-300 text-sm">
+                <span className="text-blue-200 text-sm">
                   Departemen Matematika, FMKSD
                   <br />
                   Institut Teknologi Sepuluh Nopember
@@ -127,7 +134,7 @@ export default function Footer() {
                 <Phone className="h-5 w-5 text-its-gold flex-shrink-0" />
                 <a
                   href="tel:+62315943351"
-                  className="text-gray-300 hover:text-its-gold transition-colors text-sm"
+                  className="text-blue-200 hover:text-its-gold transition-colors text-sm"
                 >
                   +62 31 5943351
                 </a>
@@ -136,7 +143,7 @@ export default function Footer() {
                 <Mail className="h-5 w-5 text-its-gold flex-shrink-0" />
                 <a
                   href="mailto:labaap@its.ac.id"
-                  className="text-gray-300 hover:text-its-gold transition-colors text-sm"
+                  className="text-blue-200 hover:text-its-gold transition-colors text-sm"
                 >
                   labaap@its.ac.id
                 </a>
@@ -150,20 +157,20 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container-custom py-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="text-gray-400 text-sm">
+            <p className="text-blue-300 text-sm">
               © {new Date().getFullYear()} Laboratorium AAP - Departemen
               Matematika ITS. All rights reserved.
             </p>
             <div className="flex space-x-6 text-sm">
               <Link
                 href="/privacy"
-                className="text-gray-400 hover:text-its-gold transition-colors"
+                className="text-blue-300 hover:text-its-gold transition-colors"
               >
                 Kebijakan Privasi
               </Link>
               <Link
                 href="/terms"
-                className="text-gray-400 hover:text-its-gold transition-colors"
+                className="text-blue-300 hover:text-its-gold transition-colors"
               >
                 Syarat & Ketentuan
               </Link>

@@ -2,25 +2,22 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { navigation } from "@/lib/data";
 import ThemeToggle from "@/components/ui/ThemeToggle";
 import SearchModal from "@/components/ui/SearchModal";
-import AnnouncementBanner from "@/components/ui/AnnouncementBanner";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
 
   return (
-    <header className="bg-white dark:bg-gray-800 shadow-md sticky top-0 z-50 transition-colors">
-      {/* Announcement Banner */}
-      <AnnouncementBanner />
-
+    <header className="bg-white dark:bg-gray-900 shadow-md sticky top-0 z-50 transition-colors duration-300">
       {/* Top bar */}
       <div className="bg-its-blue text-white py-2">
-        <div className="container-custom flex justify-between items-center text-sm">
-          <span>
+        <div className="container-custom flex justify-between items-center text-xs sm:text-sm">
+          <span className="truncate">
             Departemen Matematika - Institut Teknologi Sepuluh Nopember
           </span>
           <div className="hidden md:flex items-center space-x-4">
@@ -43,17 +40,22 @@ export default function Header() {
 
       {/* Main navigation */}
       <nav className="container-custom">
-        <div className="flex justify-between items-center h-20">
+        <div className="flex justify-between items-center h-16 sm:h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-3">
-            <div className="w-12 h-12 bg-its-blue rounded-full flex items-center justify-center">
-              <span className="text-white font-bold text-lg">AAP</span>
-            </div>
+            <Image
+              src="/images/Logo SVG.svg"
+              alt="Logo Lab AAP"
+              width={44}
+              height={44}
+              className="w-9 h-9 sm:w-11 sm:h-11"
+              priority
+            />
             <div className="hidden sm:block">
-              <h1 className="font-bold text-its-blue text-lg leading-tight">
+              <h1 className="font-bold text-its-blue dark:text-blue-300 text-base sm:text-lg leading-tight">
                 Lab AAP
               </h1>
-              <p className="text-xs text-gray-600">
+              <p className="text-xs text-gray-500 dark:text-gray-400">
                 Analisis, Aljabar & Pembelajaran
               </p>
             </div>
@@ -70,7 +72,7 @@ export default function Header() {
               >
                 <Link
                   href={item.href}
-                  className="flex items-center px-3 py-2 text-gray-700 dark:text-gray-200 hover:text-its-blue dark:hover:text-its-gold font-medium transition-colors rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 text-sm"
+                  className="flex items-center px-3 py-2 text-gray-600 dark:text-gray-300 hover:text-its-blue dark:hover:text-blue-300 font-medium transition-colors rounded-lg hover:bg-gray-50 dark:hover:bg-gray-800 text-sm"
                 >
                   {item.name}
                   {item.submenu && <ChevronDown className="ml-1 h-4 w-4" />}
@@ -83,7 +85,7 @@ export default function Header() {
                       <Link
                         key={subitem.name}
                         href={subitem.href}
-                        className="block px-4 py-2 text-gray-700 dark:text-gray-200 hover:bg-its-blue hover:text-white transition-colors"
+                        className="block px-4 py-2 text-gray-600 dark:text-gray-300 hover:bg-its-blue hover:text-white transition-colors"
                       >
                         {subitem.name}
                       </Link>
@@ -104,12 +106,12 @@ export default function Header() {
             <ThemeToggle />
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors"
+              className="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
             >
               {isOpen ? (
-                <X className="h-6 w-6" />
+                <X className="h-5 w-5 text-gray-700 dark:text-gray-300" />
               ) : (
-                <Menu className="h-6 w-6" />
+                <Menu className="h-5 w-5 text-gray-700 dark:text-gray-300" />
               )}
             </button>
           </div>
@@ -122,7 +124,7 @@ export default function Header() {
               <div key={item.name}>
                 <Link
                   href={item.href}
-                  className="block px-4 py-3 text-gray-700 dark:text-gray-200 hover:bg-its-blue hover:text-white rounded-lg transition-colors font-medium"
+                  className="block px-4 py-3 text-gray-600 dark:text-gray-300 hover:bg-its-blue hover:text-white rounded-lg transition-colors font-medium text-sm"
                   onClick={() => setIsOpen(false)}
                 >
                   {item.name}
@@ -133,7 +135,7 @@ export default function Header() {
                       <Link
                         key={subitem.name}
                         href={subitem.href}
-                        className="block px-4 py-2 text-gray-600 dark:text-gray-400 hover:text-its-blue dark:hover:text-its-gold transition-colors text-sm"
+                        className="block px-4 py-2 text-gray-500 dark:text-gray-400 hover:text-its-blue dark:hover:text-blue-300 transition-colors text-xs sm:text-sm"
                         onClick={() => setIsOpen(false)}
                       >
                         {subitem.name}

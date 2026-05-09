@@ -37,7 +37,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="id" suppressHydrationWarning>
-      <body className="antialiased bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+      <body className="antialiased transition-colors duration-300">
         <ThemeProvider>
           {/* Skip to content - accessibility */}
           <a

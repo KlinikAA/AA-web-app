@@ -78,7 +78,7 @@ function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
   }, [isVisible, value]);
 
   return (
-    <div ref={countRef} className="text-5xl font-bold text-white mb-2">
+    <div ref={countRef} className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-2">
       {count}
       {suffix}
     </div>
@@ -87,7 +87,7 @@ function AnimatedCounter({ value, suffix }: { value: number; suffix: string }) {
 
 export default function Statistics() {
   return (
-    <section className="py-20 bg-gradient-to-r from-its-blue via-its-lightblue to-its-blue relative overflow-hidden">
+    <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-r from-its-blue via-its-lightblue to-its-blue relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute top-0 left-0 w-96 h-96 bg-white rounded-full -translate-x-1/2 -translate-y-1/2" />
@@ -95,30 +95,30 @@ export default function Statistics() {
       </div>
 
       <div className="container-custom relative z-10">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+        <div className="text-center mb-10 sm:mb-16">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-3 sm:mb-4">
             Pencapaian Kami dalam Angka
           </h2>
-          <p className="text-gray-200 text-lg max-w-2xl mx-auto">
+          <p className="text-blue-100 text-sm sm:text-base lg:text-lg max-w-2xl mx-auto">
             Dedikasi kami dalam riset dan pendidikan matematika tercermin dari
             berbagai pencapaian berikut.
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 lg:gap-8">
           {stats.map((stat, index) => (
             <div
               key={index}
-              className="text-center p-8 rounded-2xl bg-white/10 backdrop-blur-sm hover:bg-white/20 transition-colors duration-300"
+              className="text-center p-4 sm:p-6 lg:p-8 rounded-2xl bg-white/10 backdrop-blur-sm hover:bg-white/20 transition-colors duration-300"
             >
-              <div className="w-16 h-16 mx-auto mb-6 rounded-full bg-its-gold flex items-center justify-center">
-                <stat.icon className="h-8 w-8 text-white" />
+              <div className="w-12 h-12 sm:w-14 sm:h-14 lg:w-16 lg:h-16 mx-auto mb-4 sm:mb-6 rounded-full bg-its-gold flex items-center justify-center">
+                <stat.icon className="h-6 w-6 sm:h-7 sm:w-7 lg:h-8 lg:w-8 text-white" />
               </div>
               <AnimatedCounter value={stat.value} suffix={stat.suffix} />
-              <h3 className="text-xl font-semibold text-white mb-2">
+              <h3 className="text-sm sm:text-base lg:text-xl font-semibold text-white mb-1 sm:mb-2">
                 {stat.label}
               </h3>
-              <p className="text-gray-300 text-sm">{stat.description}</p>
+              <p className="text-blue-100 text-xs sm:text-sm">{stat.description}</p>
             </div>
           ))}
         </div>

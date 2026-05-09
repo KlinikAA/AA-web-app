@@ -53,8 +53,8 @@ export default function PageHero({
               <Icon className="w-8 h-8" />
             </div>
           )}
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">{title}</h1>
-          <p className="text-lg md:text-xl text-blue-100 leading-relaxed">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">{title}</h1>
+          <p className="text-base sm:text-lg md:text-xl text-blue-100 leading-relaxed">
             {subtitle}
           </p>
         </div>
