@@ -50,7 +50,7 @@ export default function Footer() {
             <div className="flex items-center space-x-3 mb-6">
               <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center p-1.5">
                 <Image
-                  src="/images/Logo SVG.svg"
+                  src="/images/LogoAAP.svg"
                   alt="Logo Lab AAP"
                   width={36}
                   height={36}

@@ -25,7 +25,7 @@ export default function HeroSection() {
 
             <div className="flex items-center gap-4 sm:gap-5">
               <Image
-                src="/images/Logo SVG.svg"
+                src="/images/LogoAAP.svg"
                 alt="Logo Lab AAP"
                 width={80}
                 height={80}

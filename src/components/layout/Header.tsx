@@ -44,7 +44,7 @@ export default function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-3">
             <Image
-              src="/images/Logo SVG.svg"
+              src="/images/LogoAAP.svg"
               alt="Logo Lab AAP"
               width={44}
               height={44}

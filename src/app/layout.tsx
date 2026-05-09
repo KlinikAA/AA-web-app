@@ -28,6 +28,11 @@ export const metadata: Metadata = {
     type: "website",
     locale: "id_ID",
   },
+  icons: {
+    icon: "/images/LogoAAP.svg",
+    shortcut: "/images/LogoAAP.svg",
+    apple: "/images/LogoAAP.svg",
+  },
 };
 
 export default function RootLayout({
