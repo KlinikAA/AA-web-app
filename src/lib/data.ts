@@ -1,20 +1,28 @@
-// =============================================
-// Centralized Data Store for Lab AAP Website
-// =============================================
+import syncedCitations from "@/data/citations.json";
 
-// --- TYPES ---
 export interface TeamMember {
+  slug: string;
   name: string;
   role: string;
+  group: "Pimpinan" | "Peneliti";
   specialization: string;
   education: string;
   email: string;
   scholar?: string;
   scopus?: string;
   orcid?: string;
+  sinta?: string;
+  aliases?: string[];
   publications?: number;
   hIndex?: number;
   image?: string;
+}
+
+export interface StudentMember {
+  name: string;
+  level: "S2" | "S3";
+  topic: string;
+  supervisor: string;
 }
 
 export interface Publication {
@@ -94,532 +102,650 @@ export interface FAQ {
   answer: string;
 }
 
-export interface Testimonial {
+export interface UpcomingEvent {
   id: number;
-  name: string;
-  role: string;
-  institution: string;
-  content: string;
-  year: string;
+  title: string;
+  date: string;
+  time: string;
+  location: string;
+  type: "Seminar" | "Workshop" | "Kuliah Tamu" | "Internal";
 }
 
-// --- TESTIMONIAL DATA ---
-export const testimonials: Testimonial[] = [
+export const upcomingEvents: UpcomingEvent[] = [
   {
     id: 1,
-    name: "Dr. Rina Hartati, M.Si.",
-    role: "Alumni S3 Lab AAP",
-    institution: "Dosen Universitas Brawijaya",
-    content:
-      "Pengalaman meneliti di Lab AAP sangat membentuk cara berpikir ilmiah saya. Bimbingan dari para dosen senior dan fasilitas yang lengkap memungkinkan saya menghasilkan riset berkualitas tinggi.",
-    year: "2023",
+    title: "Seminar Nasional Matematika 2026",
+    date: "15-16 Mar 2026",
+    time: "08:00 - 17:00 WIB",
+    location: "Auditorium ITS",
+    type: "Seminar",
   },
   {
     id: 2,
-    name: "Prof. Kenji Tanaka",
-    role: "Research Collaborator",
-    institution: "Osaka University, Japan",
-    content:
-      "Lab AAP is a highly productive research group. Our collaborative projects have resulted in several high-impact publications. The team demonstrates great professionalism and mathematical rigor.",
-    year: "2024",
+    title: "Workshop: Pembelajaran Matematika Berbasis Komputasi",
+    date: "25 Mar 2026",
+    time: "09:00 - 15:00 WIB",
+    location: "Lab AAP, Gedung F",
+    type: "Workshop",
   },
   {
     id: 3,
-    name: "Hendra Widjaja, M.Si.",
-    role: "Alumni S2 Lab AAP",
-    institution: "Software Engineer, Tokopedia",
-    content:
-      "Fondasi matematika yang kuat dari Lab AAP memberikan saya keunggulan kompetitif di industri teknologi. Kemampuan analisis dan pemecahan masalah yang diasah di lab ini sangat berharga.",
-    year: "2022",
+    title: "Kolokium Aljabar Tropikal & Analisis Stokastik",
+    date: "2 Apr 2026",
+    time: "10:00 - 12:00 WIB",
+    location: "Ruang Seminar Matematika",
+    type: "Kuliah Tamu",
   },
   {
     id: 4,
-    name: "Dr. Sarah Nurhaliza",
-    role: "Mitra Penelitian",
-    institution: "BRIN (Badan Riset dan Inovasi Nasional)",
-    content:
-      "Kolaborasi dengan Lab AAP dalam proyek pemodelan matematika terapan menghasilkan solusi inovatif untuk permasalahan nasional. Tim yang solid dan responsif.",
-    year: "2024",
+    title: "Progress Report Mahasiswa S2 & S3 Lab AAP",
+    date: "10 Apr 2026",
+    time: "13:00 - 16:00 WIB",
+    location: "Lab AAP, Gedung F",
+    type: "Internal",
   },
 ];
 
-// --- TEAM DATA ---
 export const leadership: TeamMember[] = [
   {
-    name: "Prof. Dr. Ahmad Wijaya, M.Si.",
-    role: "Kepala Laboratorium",
-    specialization: "Analisis Fungsional, Teori Operator",
-    education: "S3 Matematika - Osaka University, Japan",
-    email: "ahmad.wijaya@its.ac.id",
-    scholar: "https://scholar.google.com",
-    scopus: "https://scopus.com",
-    orcid: "https://orcid.org",
-    publications: 45,
-    hIndex: 12,
-  },
-  {
-    name: "Dr. Budi Santoso, M.Sc.",
-    role: "Sekretaris",
-    specialization: "Teori Grup, Aljabar Abstrak",
-    education: "S3 Matematika - University of Tokyo, Japan",
-    email: "budi.santoso@its.ac.id",
-    scholar: "https://scholar.google.com",
-    scopus: "https://scopus.com",
-    orcid: "https://orcid.org",
-    publications: 32,
-    hIndex: 9,
+    slug: "kistosil-fahim",
+    name: "Dr. mont. Kistosil Fahim, S.Si., M.Si.",
+    role: "Kepala Laboratorium · Associate Professor",
+    group: "Pimpinan",
+    specialization:
+      "Stochastic Partial Differential Equations, Stochastic Analysis, Partial Differential Equations",
+    education: "S3 Matematika — Montanuniversität Leoben, Austria",
+    email: "fahim@its.ac.id",
+    scholar:
+      "https://scholar.google.co.id/citations?hl=id&user=W3pvApQAAAAJ&view_op=list_works&sortby=pubdate",
+    scopus: "https://www.scopus.com/authid/detail.uri?authorId=57163634100",
+    orcid: "https://orcid.org/0000-0002-0531-4274",
+    sinta: "https://sinta.kemdiktisaintek.go.id/authors/profile/5975439",
+    aliases: ["Kistosil Fahim", "K. Fahim"],
+    image: "/images/tim/kistosil-fahim.jpg",
   },
 ];
 
 export const researchers: TeamMember[] = [
   {
-    name: "Dr. Citra Dewi, M.Si.",
-    role: "Peneliti Senior",
-    specialization: "Pendidikan Matematika, Didaktik",
-    education: "S3 Pendidikan Matematika - UNY",
-    email: "citra.dewi@its.ac.id",
-    scholar: "https://scholar.google.com",
+    slug: "subiono",
+    name: "Prof. Dr. Subiono, M.Sc.",
+    role: "Professor",
+    group: "Peneliti",
+    specialization: "Max-Plus Algebra, Min-Max-Plus Algebra",
+    education: "S3 Matematika — Delft University of Technology, Belanda",
+    email: "subiono@its.ac.id",
+    scholar: "https://scholar.google.co.id/citations?user=jwUXuZEAAAAJ&hl=id",
+    scopus: "https://www.scopus.com/authid/detail.uri?authorId=7409676136",
+    orcid: "https://orcid.org/0000-0003-3258-8921",
+    sinta: "https://sinta.kemdikbud.go.id/authors/profile/6101680",
+    aliases: ["Subiono", "Subiono Subiono", "S. Subiono"],
+    image: "/images/tim/subiono.jpg",
   },
   {
-    name: "Dr. Dimas Prasetyo, M.Sc.",
+    slug: "mahmud-yunus",
+    name: "Prof. Dr. Drs. Mahmud Yunus, M.Si.",
+    role: "Professor",
+    group: "Peneliti",
+    specialization: "Real Analysis, Applied Mathematics",
+    education: "S3 Matematika Terapan — Institut Teknologi Bandung",
+    email: "mahmud.yunus@its.ac.id",
+    scholar: "https://scholar.google.co.id/citations?user=J9klPHAAAAAJ&hl=id",
+    scopus: "https://www.scopus.com/authid/detail.uri?authorId=57193109435",
+    orcid: "https://orcid.org/0000-0001-8115-1676",
+    sinta: "https://sinta.kemdiktisaintek.go.id/authors/profile/5988054",
+    aliases: ["Mahmud Yunus", "M. Yunus"],
+    image: "/images/tim/mahmud-yunus.jpg",
+  },
+  {
+    slug: "rinurwati",
+    name: "Prof. Dr. Dra. Rinurwati, M.Si.",
+    role: "Professor",
+    group: "Peneliti",
+    specialization: "Graph Theory, Analysis",
+    education: "S3 Kombinatorika — Universitas Airlangga",
+    email: "rinur@its.ac.id",
+    scholar: "https://scholar.google.co.id/citations?user=auP_qVYAAAAJ&hl=id",
+    scopus: "https://www.scopus.com/authid/detail.uri?authorId=57194853969",
+    orcid: "https://orcid.org/0000-0002-2452-2765",
+    sinta: "https://sinta.kemdiktisaintek.go.id/authors/profile/5993178",
+    aliases: ["Rinurwati", "Rinurwati Rinurwati"],
+    image: "/images/tim/rinurwati.jpg",
+  },
+  {
+    slug: "dian-winda-setyawati",
+    name: "Dr. Dian Winda Setyawati, S.Si., M.Si.",
+    role: "Associate Professor",
+    group: "Peneliti",
+    specialization: "Algebra, Approximation Spaces",
+    education: "S2 Matematika — Universitas Gadjah Mada",
+    email: "dian.ws@its.ac.id",
+    scholar: "https://scholar.google.co.id/citations?user=-fQVMuIAAAAJ&hl=id",
+    scopus: "https://www.scopus.com/authid/detail.uri?authorId=57209460440",
+    orcid: "https://orcid.org/0000-0001-6146-0455",
+    sinta: "https://sinta.kemdiktisaintek.go.id/authors/profile/5998506",
+    aliases: ["Dian Winda Setyawati", "D. W. Setyawati", "Dian Winda S."],
+    image: "/images/tim/dian-winda-setyawati.jpg",
+  },
+  {
+    slug: "dieky-adzkiya",
+    name: "Dr. Dieky Adzkiya, S.Si., M.Si.",
+    role: "Assistant Professor",
+    group: "Peneliti",
+    specialization: "Formal Verification, Max-Plus-Linear Systems",
+    education:
+      "S3 Systems and Control — Delft University of Technology, Belanda",
+    email: "dieky@its.ac.id",
+    scholar: "https://scholar.google.co.id/citations?user=jxd84eQAAAAJ&hl=id",
+    scopus: "https://www.scopus.com/authid/detail.uri?authorId=55488612100",
+    orcid: "https://orcid.org/0000-0002-4718-2871",
+    sinta: "https://sinta.kemdiktisaintek.go.id/authors/profile/5986317",
+    aliases: ["Dieky Adzkiya", "D. Adzkiya"],
+    image: "/images/tim/dieky-adzkiya.jpg",
+  },
+  {
+    slug: "muhammad-syifaul-mufid",
+    name: "Muhammad Syifa'ul Mufid, S.Si., M.Si., D.Phil.",
+    role: "Assistant Professor",
+    group: "Peneliti",
+    specialization:
+      "Tropical Algebra, Max-Plus Linear Systems, Formal Verification, SMT, Latin Square",
+    education: "D.Phil. — University of Oxford, Inggris",
+    email: "syifaul.mufid@its.ac.id",
+    scholar: "https://scholar.google.co.id/citations?user=E8_BanAAAAAJ&hl=id",
+    scopus: "https://www.scopus.com/authid/detail.uri?authorId=56431051900",
+    orcid: "https://orcid.org/0000-0003-0817-1106",
+    sinta: "https://sinta.kemdiktisaintek.go.id/authors/profile/6113411",
+    aliases: [
+      "Muhammad Syifa'ul Mufid",
+      "Muhammad Syifaul Mufid",
+      "M. S. Mufid",
+      "Syifa'ul Mufid",
+    ],
+    image: "/images/tim/muhammad-syifaul-mufid.jpg",
+  },
+  {
+    slug: "sunarsini",
+    name: "Dr. Sunarsini, S.Si., M.Si.",
+    role: "Assistant Professor",
+    group: "Peneliti",
+    specialization: "Functional Analysis, Fixed Point Theorem",
+    education: "S2 Matematika — Universitas Gadjah Mada",
+    email: "sunarsini@its.ac.id",
+    scholar:
+      "https://scholar.google.co.id/citations?user=Dm9aYCAAAAAJ&hl=id&oi=ao",
+    scopus: "https://www.scopus.com/authid/detail.uri?authorId=57209460978",
+    orcid: "https://orcid.org/0000-0002-5352-3820",
+    sinta: "https://sinta.kemdiktisaintek.go.id/authors/profile/5998517",
+    aliases: ["Sunarsini", "Sunarsini Sunarsini"],
+    image: "/images/tim/sunarsini.jpg",
+  },
+  {
+    slug: "soleha",
+    name: "Soleha, S.Si., M.Si.",
+    role: "Assistant Professor",
+    group: "Peneliti",
+    specialization: "Graph Algebra, Fuzzy Logic, Near Approximation",
+    education: "S2 Matematika — Institut Teknologi Bandung",
+    email: "soleha@its.ac.id",
+    scholar: "https://scholar.google.co.id/citations?user=L_ayIOYAAAAJ&hl=id",
+    scopus: "https://www.scopus.com/authid/detail.uri?authorId=57201685909",
+    sinta: "https://sinta.kemdiktisaintek.go.id/authors/profile/6062203",
+    aliases: ["Soleha", "Soleha Soleha", "S. Soleha"],
+    image: "/images/tim/soleha.jpg",
+  },
+  {
+    slug: "wahyu-fistia-doctorina",
+    name: "Dra. Wahyu Fistia Doctorina, M.Si.",
+    role: "Assistant Professor",
+    group: "Peneliti",
+    specialization: "Environmental Spatial Data Science",
+    education: "S2 Matematika — Institut Teknologi Sepuluh Nopember",
+    email: "wahyu_fistia@its.ac.id",
+    sinta: "https://sinta.kemdiktisaintek.go.id/authors/profile/6198717",
+    aliases: ["Wahyu Fistia Doctorina", "W. F. Doctorina"],
+    image: "/images/tim/wahyu-fistia-doctorina.jpg",
+  },
+  {
+    slug: "mohamad-ilham-dwi-firmansyah",
+    name: "Dr. Mohamad Ilham Dwi Firmansyah, S.Mat., M.Mat.",
     role: "Peneliti",
-    specialization: "Aljabar Linear, Teori Matriks",
-    education: "S3 Matematika - ITB",
-    email: "dimas.prasetyo@its.ac.id",
-    scholar: "https://scholar.google.com",
-  },
-  {
-    name: "Dr. Eko Susanto, M.Pd.",
-    role: "Peneliti",
-    specialization: "Pemodelan Matematika, Biomatematika",
-    education: "S3 Matematika - UGM",
-    email: "eko.susanto@its.ac.id",
-    scholar: "https://scholar.google.com",
-  },
-  {
-    name: "Siti Rahayu, M.Si.",
-    role: "Peneliti Muda",
-    specialization: "Analisis Real, Teori Ukuran",
-    education: "S2 Matematika - ITS",
-    email: "siti.rahayu@its.ac.id",
-    scholar: "https://scholar.google.com",
-  },
-  {
-    name: "Andi Pratama, M.Si.",
-    role: "Peneliti Muda",
-    specialization: "Persamaan Diferensial",
-    education: "S2 Matematika - ITS",
-    email: "andi.pratama@its.ac.id",
-    scholar: "https://scholar.google.com",
-  },
-  {
-    name: "Dewi Anggraini, M.Si.",
-    role: "Peneliti Muda",
-    specialization: "Teknologi Pembelajaran",
-    education: "S2 Pendidikan Matematika - ITS",
-    email: "dewi.anggraini@its.ac.id",
-    scholar: "https://scholar.google.com",
+    group: "Peneliti",
+    specialization:
+      "Quantum Mathematics, Quantum Computing, Wavelet Analysis, Algebra, Max-Plus Algebra",
+    education: "S3 Matematika — Institut Teknologi Sepuluh Nopember",
+    email: "ilhamdf@its.ac.id",
+    scholar: "https://scholar.google.com/citations?user=ZoOZYFUAAAAJ&hl=id",
+    scopus: "https://www.scopus.com/authid/detail.uri?authorId=59497061100",
+    orcid: "https://orcid.org/0009-0005-1368-9788",
+    aliases: [
+      "Mohamad Ilham Dwi Firmansyah",
+      "M. I. D. Firmansyah",
+      "Ilham Dwi Firmansyah",
+    ],
+    image: "/images/tim/mohamad-ilham-dwi-firmansyah.jpeg",
   },
 ];
 
-export const students = [
+export const allMembers: TeamMember[] = [...leadership, ...researchers];
+
+export const students: StudentMember[] = [
   {
-    name: "Rendi Saputra",
-    level: "S3" as const,
-    topic: "Analisis Operator Taklinear",
-    supervisor: "Prof. Dr. Ahmad Wijaya",
+    name: "Ahmad Hisbu Zakiyudin",
+    level: "S3",
+    topic: "Teorema Titik Tetap pada Ruang Metrik Quasi dan Persamaan Panas",
+    supervisor: "Dr. mont. Kistosil Fahim, S.Si., M.Si.",
   },
   {
-    name: "Maya Kusuma",
-    level: "S3" as const,
-    topic: "Representasi Grup Lie",
-    supervisor: "Dr. Budi Santoso",
+    name: "Dzaky Muhammad",
+    level: "S2",
+    topic: "Transformasi Wavelet Haar-q dan Sistem Ruang Keadaan Linear",
+    supervisor: "Dr. mont. Kistosil Fahim, S.Si., M.Si.",
   },
   {
-    name: "Fajar Hidayat",
-    level: "S2" as const,
-    topic: "Metode Numerik PDE",
-    supervisor: "Dr. Eko Susanto",
+    name: "Acep Taryana",
+    level: "S3",
+    topic: "Verifikasi Formal Sistem Rekam Medis Elektronis Berwaktu",
+    supervisor: "Dr. Dieky Adzkiya, S.Si., M.Si.",
   },
   {
-    name: "Lina Permata",
-    level: "S2" as const,
-    topic: "E-Learning Matematika",
-    supervisor: "Dr. Citra Dewi",
+    name: "Falda Isna Andini",
+    level: "S2",
+    topic: "Dimensi Metrik Ketetanggaan Nonlokal pada Graf",
+    supervisor: "Prof. Dr. Dra. Rinurwati, M.Si.",
   },
   {
-    name: "Bayu Nugroho",
-    level: "S2" as const,
-    topic: "Teori Ring Komutatif",
-    supervisor: "Dr. Dimas Prasetyo",
-  },
-  {
-    name: "Indah Sari",
-    level: "S2" as const,
-    topic: "Analisis Kompleks",
-    supervisor: "Prof. Dr. Ahmad Wijaya",
+    name: "Qonita Qurratu Aini",
+    level: "S2",
+    topic: "Operator Komposisi Aljabar pada Himpunan Fuzzy Soft Intuisionistik",
+    supervisor: "Dr. Dian Winda Setyawati, S.Si., M.Si.",
   },
 ];
 
-// --- PUBLICATIONS DATA ---
-export const publications: Publication[] = [
-  {
-    id: 1,
-    title:
-      "Spectral Analysis of Self-Adjoint Operators in Hilbert Spaces with Singular Potentials",
-    authors: ["Ahmad Wijaya", "Tanaka Hiroshi"],
-    journal: "Journal of Functional Analysis",
-    year: 2025,
-    volume: "289",
-    issue: "4",
-    pages: "112-145",
-    doi: "10.1016/j.jfa.2025.112145",
-    type: "Q1",
-    category: "Analisis",
-    abstract:
-      "We study the spectral properties of self-adjoint Schrödinger operators with singular potentials in Hilbert spaces, establishing new results on essential spectrum and eigenvalue distribution.",
-  },
-  {
-    id: 2,
-    title: "Representation Theory of Quantum Groups and Its Applications",
-    authors: ["Budi Santoso", "Dimas Prasetyo"],
-    journal: "Communications in Algebra",
-    year: 2025,
-    volume: "53",
-    issue: "2",
-    pages: "78-99",
-    doi: "10.1080/comm.2025.78",
-    type: "Q2",
-    category: "Aljabar",
-    abstract:
-      "This paper investigates the representation theory of quantum groups with applications to quantum information theory and mathematical physics.",
-  },
-  {
-    id: 3,
-    title: "AI-Based Adaptive Learning System for Mathematics Education",
-    authors: ["Citra Dewi", "Dewi Anggraini", "Eko Susanto"],
-    journal: "International Journal of Mathematical Education",
-    year: 2024,
-    volume: "55",
-    issue: "8",
-    pages: "234-256",
-    doi: "10.1080/ijme.2024.234",
-    type: "Q2",
-    category: "Pembelajaran",
-    abstract:
-      "We present a novel AI-based adaptive learning system that personalizes mathematics instruction based on student performance analytics.",
-  },
-  {
-    id: 4,
-    title:
-      "Mathematical Modeling of Endemic Disease Spread in Tropical Regions",
-    authors: ["Eko Susanto", "Ahmad Wijaya", "Siti Rahayu"],
-    journal: "Mathematical Biosciences",
-    year: 2024,
-    volume: "367",
-    pages: "109123",
-    doi: "10.1016/j.mbs.2024.109123",
-    type: "Q1",
-    category: "Terapan",
-    abstract:
-      "A comprehensive mathematical model for predicting and analyzing the spread of endemic diseases in tropical regions using SIR-type compartmental models.",
-  },
-  {
-    id: 5,
-    title: "On the Structure of Commutative Rings with Zero Divisors",
-    authors: ["Dimas Prasetyo", "Budi Santoso"],
-    journal: "Journal of Algebra",
-    year: 2024,
-    volume: "645",
-    pages: "45-67",
-    doi: "10.1016/j.jalgebra.2024.45",
-    type: "Q1",
-    category: "Aljabar",
-    abstract:
-      "We investigate the structural properties of commutative rings containing zero divisors, providing new characterization theorems.",
-  },
-  {
-    id: 6,
-    title: "Nonlinear Operator Equations in Banach Spaces",
-    authors: ["Ahmad Wijaya"],
-    journal: "Nonlinear Analysis: Theory, Methods & Applications",
-    year: 2023,
-    volume: "235",
-    pages: "113345",
-    doi: "10.1016/j.na.2023.113345",
-    type: "Q1",
-    category: "Analisis",
-    abstract:
-      "This paper deals with the solvability of nonlinear operator equations in Banach spaces using fixed point theory and topological methods.",
-  },
-  {
-    id: 7,
-    title: "Problem-Based Learning in Mathematics: A Meta-Analysis",
-    authors: ["Citra Dewi", "Eko Susanto"],
-    journal: "Educational Studies in Mathematics",
-    year: 2023,
-    volume: "114",
-    pages: "89-112",
-    doi: "10.1007/esm.2023.89",
-    type: "Q1",
-    category: "Pembelajaran",
-    abstract:
-      "A comprehensive meta-analysis of problem-based learning approaches in mathematics education across multiple countries.",
-  },
-  {
-    id: 8,
-    title: "Measure Theory and Integration on Abstract Spaces",
-    authors: ["Siti Rahayu", "Ahmad Wijaya"],
-    journal: "Journal of Mathematical Analysis and Applications",
-    year: 2023,
-    volume: "527",
-    issue: "2",
-    pages: "127456",
-    doi: "10.1016/j.jmaa.2023.127456",
-    type: "Q2",
-    category: "Analisis",
-    abstract:
-      "We develop new results in measure theory with applications to Lebesgue integration on abstract topological spaces.",
-  },
-];
+function mergePublications(): Publication[] {
+  const syncedItems = Array.isArray(syncedCitations.items)
+    ? (syncedCitations.items as Publication[])
+    : [];
+  const byDoi = new Map<string, Publication>();
+  for (const pub of syncedItems) {
+    if (pub.doi) {
+      byDoi.set(pub.doi.toLowerCase(), pub);
+    }
+  }
+  return Array.from(byDoi.values()).sort(
+    (a, b) => b.year - a.year || a.title.localeCompare(b.title),
+  );
+}
 
-// --- NEWS DATA ---
+export const citationsSyncedAt: string | null =
+  syncedCitations.syncedAt ?? null;
+export const publications: Publication[] = mergePublications();
+
+export function normalizeAcademicName(name: string): string {
+  return name
+    .replace(/[’'`]/g, "")
+    .replace(
+      /\b(Prof|Dr\.?\s*mont|Dr|Dra|Drs|Ir|H|Hj)\.\s*/gi,
+      "",
+    )
+    .replace(
+      /,?\s*\b(S\.Mat|S\.Si|M\.Mat|M\.Si|M\.Sc|M\.Pd|M\.S|Ph\.D|D\.Phil)\.?/gi,
+      "",
+    )
+    .replace(/[.,]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+}
+
+function getMemberMatchKeys(member: TeamMember): string[] {
+  const keys = new Set<string>();
+  const primary = normalizeAcademicName(member.name);
+  if (primary) keys.add(primary);
+  for (const alias of member.aliases ?? []) {
+    const normalized = normalizeAcademicName(alias);
+    if (normalized) keys.add(normalized);
+  }
+  return Array.from(keys);
+}
+
+function authorMatchesMember(author: string, member: TeamMember): boolean {
+  const normalizedAuthor = normalizeAcademicName(author);
+  if (!normalizedAuthor) return false;
+  const keys = getMemberMatchKeys(member);
+  if (keys.includes(normalizedAuthor)) return true;
+  const authorTokens = normalizedAuthor.split(" ");
+  if (authorTokens.length === 1 && keys.includes(authorTokens[0])) return true;
+  const firstOnly = authorTokens[0];
+  const lastOnly = authorTokens[authorTokens.length - 1];
+  if (firstOnly === lastOnly && keys.includes(firstOnly)) return true;
+  return keys.some((key) => {
+    const keyTokens = key.split(" ");
+    if (keyTokens.length < 2) return false;
+    return (
+      keyTokens[keyTokens.length - 1] === lastOnly &&
+      keyTokens[0][0] === authorTokens[0][0] &&
+      (authorTokens[0].length === 1 || keyTokens[0] === authorTokens[0])
+    );
+  });
+}
+
+export function getMemberBySlug(slug: string): TeamMember | undefined {
+  return allMembers.find((member) => member.slug === slug);
+}
+
+export function getMemberInitials(name: string): string {
+  const clean = normalizeAcademicName(name);
+  const parts = clean.split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return "AA";
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return `${parts[0][0]}${parts[parts.length - 1][0]}`.toUpperCase();
+}
+
+export function getMemberPublications(member: TeamMember): Publication[] {
+  return publications.filter((pub) =>
+    pub.authors.some((author) => authorMatchesMember(author, member)),
+  );
+}
+
+export function getMemberProjects(member: TeamMember): ResearchProject[] {
+  return researchProjects.filter(
+    (project) =>
+      authorMatchesMember(project.pi, member) ||
+      project.team.some((t) => authorMatchesMember(t, member)),
+  );
+}
+
+export function getMemberStudents(member: TeamMember): StudentMember[] {
+  return students.filter((student) =>
+    authorMatchesMember(student.supervisor, member),
+  );
+}
+
+export function formatBibTeX(pub: Publication): string {
+  const firstAuthor = (pub.authors[0] || "labaap")
+    .split(/\s+/)
+    .slice(-1)[0]
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "");
+  const firstWord = pub.title
+    .split(/\s+/)[0]
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "");
+  const citeKey = `${firstAuthor}${pub.year}${firstWord}`;
+  const entryType = pub.type === "Konferensi" ? "inproceedings" : "article";
+  const lines = [
+    `@${entryType}{${citeKey},`,
+    `  author = {${pub.authors.join(" and ")}},`,
+    `  title = {${pub.title}},`,
+    `  ${pub.type === "Konferensi" ? "booktitle" : "journal"} = {${pub.journal}},`,
+    `  year = {${pub.year}},`,
+  ];
+  if (pub.volume) lines.push(`  volume = {${pub.volume}},`);
+  if (pub.issue) lines.push(`  number = {${pub.issue}},`);
+  if (pub.pages) lines.push(`  pages = {${pub.pages}},`);
+  if (pub.doi) lines.push(`  doi = {${pub.doi}},`);
+  lines.push("}");
+  return lines.join("\n");
+}
+
+export function getPublicationStats() {
+  const total = publications.length;
+  const q1 = publications.filter((p) => p.type === "Q1").length;
+  const q2 = publications.filter((p) => p.type === "Q2").length;
+  const years = Array.from(new Set(publications.map((p) => p.year))).sort(
+    (a, b) => b - a,
+  );
+  return {
+    total,
+    q1,
+    q2,
+    latestYear: years[0] ?? new Date().getFullYear(),
+    years,
+  };
+}
+
 export const newsItems: NewsItem[] = [
   {
     id: 1,
-    title: "Publikasi Paper di Journal of Functional Analysis",
-    slug: "publikasi-jfa-2026",
+    title: "Publikasi Aljabar Tropikal di Linear Algebra and its Applications",
+    slug: "publikasi-laa-2026",
     excerpt:
-      "Tim peneliti Lab AAP berhasil mempublikasikan paper terbaru tentang analisis operator di jurnal internasional bereputasi tinggi Q1.",
-    content: `Tim peneliti Lab AAP yang dipimpin oleh Prof. Dr. Ahmad Wijaya berhasil mempublikasikan hasil penelitian mereka di Journal of Functional Analysis, salah satu jurnal matematika terkemuka dunia dengan peringkat Q1 di Scopus.
+      "Penelitian mengenai ruang eigen maxmin-omega dan over-aproksimasi berbasis zona oleh peneliti Lab AAP terbit di Linear Algebra and its Applications.",
+    content: `Peneliti Laboratorium AAP ITS, Muhammad Syifa'ul Mufid, D.Phil., bersama kolaborator internasional mempublikasikan artikel berjudul "On the maxmin-ω eigenspaces and their over-approximation by zones" pada jurnal Linear Algebra and its Applications (2026).
 
-Paper berjudul "Spectral Analysis of Self-Adjoint Operators in Hilbert Spaces with Singular Potentials" ini merupakan hasil kolaborasi dengan Prof. Tanaka Hiroshi dari Osaka University, Jepang. Penelitian ini mengkaji sifat spektral operator Schrödinger dengan potensial singular yang memiliki aplikasi penting dalam fisika kuantum.
+Kajian ini memperdalam struktur spektral sistem linear max-min dan teknik aproksimasi poliedral menggunakan zona yang relevan untuk analisis sistem diskrit berwaktu dan verifikasi formal.
 
-"Kami sangat bersyukur hasil riset kami diterima di jurnal bergengsi ini. Ini merupakan buah dari kerja keras tim selama hampir dua tahun," ujar Prof. Ahmad Wijaya.
-
-Publikasi ini menjadi pencapaian penting bagi Lab AAP dan Departemen Matematika ITS secara keseluruhan, serta memperkuat posisi ITS sebagai salah satu universitas riset terkemuka di Indonesia.`,
+Publikasi ini melengkapi rangkaian riset aljabar max-plus dan aljabar tropikal yang secara konsisten dikembangkan di Departemen Matematika ITS.`,
     date: "28 Feb 2026",
-    author: "Admin",
+    author: "Lab AAP ITS",
     category: "Publikasi",
     featured: true,
-    tags: ["publikasi", "jurnal internasional", "analisis", "Q1"],
+    tags: ["publikasi", "aljabar tropikal", "max-plus", "Q1"],
   },
   {
     id: 2,
-    title: "Workshop Pembelajaran Matematika Berbasis Teknologi",
-    slug: "workshop-pembelajaran-teknologi",
+    title:
+      "Pengabdian Teknologi Informasi & AI untuk Pengajaran Matematika MGMP Sidoarjo",
+    slug: "pengabdian-mgmp-sidoarjo",
     excerpt:
-      "Lab AAP menyelenggarakan workshop untuk guru-guru matematika se-Jawa Timur tentang pemanfaatan teknologi dalam pembelajaran.",
-    content: `Dalam rangka meningkatkan kualitas pembelajaran matematika di Jawa Timur, Lab AAP menyelenggarakan workshop dua hari yang diikuti oleh 100 guru matematika dari berbagai SMA dan SMK di Jawa Timur.
+      "Tim dosen Lab AAP menyelenggarakan pelatihan pemanfaatan teknologi informasi dan kecerdasan buatan bagi guru matematika MGMP SMA/MA Kabupaten Sidoarjo.",
+    content: `Tim peneliti Laboratorium AAP ITS melaksanakan kegiatan pengabdian masyarakat berupa pelatihan pemanfaatan teknologi informasi dan kecerdasan buatan dalam pengajaran matematika bagi anggota MGMP SMA/MA Kabupaten Sidoarjo.
 
-Workshop ini bertema "Inovasi Pembelajaran Matematika di Era Digital" dan menghadirkan pembicara dari Tim Lab AAP serta praktisi pendidikan teknologi. Materi yang disampaikan meliputi penggunaan GeoGebra, Desmos, dan platform AI untuk pembelajaran matematika.
+Kegiatan ini dipublikasikan pada jurnal Sewagati ITS dan melibatkan kolaborasi lintas dosen Lab AAP dalam menyusun modul pengajaran matematika yang interaktif serta berbasis penalaran.
 
-"Teknologi bukan pengganti guru, melainkan alat bantu yang memperkuat proses pembelajaran. Kami ingin guru-guru memiliki keterampilan untuk memanfaatkan teknologi secara efektif," jelas Dr. Citra Dewi selaku ketua panitia.
-
-Peserta juga mendapatkan kesempatan untuk praktik langsung membuat konten pembelajaran digital yang dapat digunakan di kelas mereka masing-masing.`,
+Melalui pendampingan langsung, para guru diajak merancang media visualisasi dan evaluasi soal yang mendukung pemahaman konseptual siswa di kelas.`,
     date: "20 Feb 2026",
-    author: "Admin",
+    author: "Lab AAP ITS",
     category: "Kegiatan",
     featured: true,
-    tags: ["workshop", "pembelajaran", "teknologi", "guru"],
+    tags: ["pengabdian", "pembelajaran", "MGMP", "teknologi"],
   },
   {
     id: 3,
-    title: "Kolaborasi Riset dengan Universitas Tokyo",
-    slug: "kolaborasi-univ-tokyo",
+    title:
+      "Verifikasi Deadlock Sistem Rekam Medis Elektronis Menggunakan UPPAAL",
+    slug: "verifikasi-ehr-uppaal-2026",
     excerpt:
-      "Penandatanganan MoU kerjasama riset antara Lab AAP ITS dengan Department of Mathematics, University of Tokyo.",
-    content: `Sebagai langkah strategis dalam meningkatkan kolaborasi internasional, Lab AAP ITS resmi menjalin kerjasama riset dengan University of Tokyo melalui penandatanganan Memorandum of Understanding (MoU).
+      "Tim Lab AAP menerbitkan kajian verifikasi formal alur alokasi ruang pada sistem rekam medis elektronis menggunakan UPPAAL.",
+    content: `Dr. Dieky Adzkiya dan Muhammad Syifa'ul Mufid, D.Phil., bersama tim peneliti menerbitkan hasil riset "Deadlock Verification of the Room Allocation Workflow in an EHR System Using UPPAAL" di Computers, Materials and Continua (2026).
 
-MoU ini mencakup beberapa area kerjasama utama: pertukaran peneliti, joint research dalam bidang analisis matematika, co-supervision mahasiswa S3, serta penyelenggaraan seminar bersama.
-
-Rektor ITS menyampaikan apresiasinya atas pencapaian ini, "Kerjasama dengan universitas sekelas Tokyo University akan meningkatkan exposure dan kualitas riset kita di kancah internasional."
-
-Program pertukaran peneliti direncanakan dimulai pada semester genap 2026, dengan dua dosen dari Lab AAP dijadwalkan melakukan research visit ke Tokyo selama tiga bulan.`,
+Riset ini menerapkan metode model checking berbasis timed automata untuk mendeteksi potensi deadlock pada alur kerja perangkat lunak layanan kesehatan sebelum tahap implementasi produksi.`,
     date: "15 Feb 2026",
-    author: "Admin",
-    category: "Kerjasama",
+    author: "Lab AAP ITS",
+    category: "Publikasi",
     featured: false,
-    tags: ["kerjasama", "internasional", "universitas tokyo", "MoU"],
+    tags: ["verifikasi formal", "UPPAAL", "sistem berwaktu"],
   },
   {
     id: 4,
-    title: "Seminar Nasional Matematika 2026",
+    title: "Seminar Nasional Matematika 2026 di Departemen Matematika ITS",
     slug: "semnas-matematika-2026",
     excerpt:
-      "Lab AAP akan menyelenggarakan Seminar Nasional Matematika dengan tema 'Inovasi Matematika untuk Indonesia Maju'.",
-    content: `Seminar Nasional Matematika 2026 akan diselenggarakan pada tanggal 15-16 Maret 2026 di Kampus ITS. Dengan tema "Inovasi Matematika untuk Indonesia Maju", seminar ini menghadirkan 5 keynote speaker dari universitas terkemuka di Indonesia dan 2 invited speaker internasional.
+      "Departemen Matematika ITS bersama kelompok riset Lab AAP menyelenggarakan forum ilmiah tahunan bidang analisis, aljabar, dan pembelajaran matematika.",
+    content: `Seminar Nasional Matematika 2026 menghadirkan peneliti dan akademisi dari berbagai perguruan tinggi di Indonesia untuk mendiskusikan perkembangan terkini pada analisis fungsional, aljabar tropikal, teori graf, serta pembelajaran matematika.
 
-Topik yang diangkat meliputi Analisis Matematika, Aljabar, Pembelajaran Matematika, Matematika Terapan, serta Data Science. Diharapkan lebih dari 200 peserta dari berbagai universitas di Indonesia akan berpartisipasi.
-
-Pendaftaran masih dibuka hingga 10 Maret 2026. Informasi lebih lanjut dapat dilihat di website seminar atau menghubungi panitia melalui email semnas@matematika.its.ac.id.`,
+Forum ini juga menjadi ajang diseminasi hasil tesis dan disertasi mahasiswa pascasarjana di lingkungan Departemen Matematika ITS.`,
     date: "10 Feb 2026",
-    author: "Admin",
+    author: "Lab AAP ITS",
     category: "Kegiatan",
     featured: false,
     tags: ["seminar", "nasional", "konferensi"],
   },
-  {
-    id: 5,
-    title: "Mahasiswa Lab AAP Raih Best Paper Award",
-    slug: "best-paper-award-2026",
-    excerpt:
-      "Rendi Saputra, mahasiswa S3 Lab AAP, meraih penghargaan Best Paper Award di konferensi internasional ICMA 2026.",
-    content: `Rendi Saputra, mahasiswa S3 Lab AAP di bawah bimbingan Prof. Dr. Ahmad Wijaya, berhasil meraih penghargaan Best Paper Award untuk paper berjudul "Nonlinear Operator Theory in Banach Spaces" di International Conference on Mathematical Analysis (ICMA) 2026 yang diselenggarakan di Seoul, Korea Selatan.
-
-"Saya sangat berterima kasih kepada Prof. Ahmad Wijaya yang telah membimbing saya. Penghargaan ini menjadi motivasi untuk terus berkarya di bidang analisis matematika," ungkap Rendi.
-
-ICMA 2026 diikuti oleh lebih dari 300 peneliti dari 25 negara, menjadikan penghargaan ini sangat prestisius di kalangan matematikawan.`,
-    date: "5 Feb 2026",
-    author: "Admin",
-    category: "Prestasi",
-    featured: false,
-    tags: ["prestasi", "mahasiswa", "best paper", "konferensi"],
-  },
-  {
-    id: 6,
-    title: "Hibah Penelitian dari Kemenristekdikti",
-    slug: "hibah-kemenristekdikti-2026",
-    excerpt:
-      "Lab AAP mendapatkan hibah penelitian senilai Rp 500 juta dari Kemenristekdikti untuk proyek riset analisis spektral.",
-    content: `Kemenristekdikti memberikan hibah penelitian kepada Lab AAP untuk mendukung proyek riset "Analisis Spektral Operator Schrödinger" yang akan berlangsung selama 3 tahun (2024-2026) dengan total pendanaan Rp 500.000.000.
-
-Proyek ini dipimpin oleh Prof. Dr. Ahmad Wijaya dengan anggota tim dari Lab AAP dan kolaborator dari Osaka University. Penelitian ini diharapkan menghasilkan minimal 3 publikasi di jurnal internasional bereputasi.
-
-"Hibah ini merupakan kepercayaan besar dari pemerintah terhadap kualitas riset di Lab AAP. Kami akan memanfaatkannya sebaik mungkin untuk menghasilkan riset berdam pak," tegas Prof. Ahmad Wijaya.`,
-    date: "1 Feb 2026",
-    author: "Admin",
-    category: "Pendanaan",
-    featured: false,
-    tags: ["hibah", "pendanaan", "kemenristekdikti"],
-  },
-  {
-    id: 7,
-    title: "Kunjungan Delegasi dari Universitas Kyoto",
-    slug: "kunjungan-univ-kyoto",
-    excerpt:
-      "Delegasi dari Graduate School of Mathematics, Kyoto University berkunjung ke Lab AAP untuk diskusi kerjasama.",
-    content: `Delegasi dari Universitas Kyoto yang dipimpin oleh Prof. Yamamoto berkunjung ke Lab AAP untuk menjajaki kemungkinan kerjasama dalam bidang analisis matematika dan teori operator.
-
-Kunjungan ini mencakup presentasi riset dari kedua pihak, tour fasilitas laboratorium, serta diskusi mengenai program joint supervision untuk mahasiswa S3.
-
-"Kami terkesan dengan perkembangan riset di Lab AAP. Kualitas penelitian yang dihasilkan menunjukkan potensi besar untuk kolaborasi," ujar Prof. Yamamoto.
-
-Sebagai tindak lanjut, kedua pihak sepakat untuk menyusun draft proposal kerjasama yang akan diselesaikan dalam waktu tiga bulan ke depan.`,
-    date: "25 Jan 2026",
-    author: "Admin",
-    category: "Kerjasama",
-    featured: false,
-    tags: ["kunjungan", "universitas kyoto", "kerjasama"],
-  },
-  {
-    id: 8,
-    title: "Pelatihan LaTeX untuk Mahasiswa Baru",
-    slug: "pelatihan-latex-2026",
-    excerpt:
-      "Lab AAP mengadakan pelatihan penulisan dokumen ilmiah menggunakan LaTeX untuk mahasiswa baru S1 Matematika.",
-    content: `Sebagai bagian dari program pembinaan mahasiswa, Lab AAP mengadakan pelatihan LaTeX selama 3 hari untuk membekali mahasiswa dengan keterampilan penulisan dokumen akademik profesional.
-
-Pelatihan ini diikuti oleh 60 mahasiswa baru S1 Matematika ITS dan mencakup materi dasar LaTeX, penulisan formula matematika, pembuatan tabel dan grafik, serta manajemen referensi dengan BibTeX.
-
-Para instruktur dari Lab AAP juga membagikan template tugas akhir dan paper yang dapat langsung digunakan oleh mahasiswa. "LaTeX adalah skill esensial bagi setiap matematikawan. Semakin dini mereka belajar, semakin baik," kata Andi Pratama selaku koordinator pelatihan.`,
-    date: "20 Jan 2026",
-    author: "Admin",
-    category: "Kegiatan",
-    featured: false,
-    tags: ["pelatihan", "LaTeX", "mahasiswa"],
-  },
 ];
 
-// --- RESEARCH PROJECTS DATA ---
 export const researchProjects: ResearchProject[] = [
   {
     id: 1,
-    title: "Analisis Spektral Operator Schrödinger pada Ruang Hilbert",
-    pi: "Prof. Dr. Ahmad Wijaya, M.Si.",
-    team: ["Dr. Budi Santoso, M.Sc.", "Andi Pratama, M.Si."],
-    funding: "Kemenristekdikti",
-    amount: "Rp 500.000.000",
-    period: "2024 - 2026",
-    status: "Ongoing",
+    title: "Aplikasi Fixed Point di Ruang Metrik Quasi",
+    pi: "Dr. mont. Kistosil Fahim, S.Si., M.Si.",
+    team: ["Prof. Dr. Drs. Mahmud Yunus, M.Si.", "Dr. Sunarsini, S.Si., M.Si."],
+    funding: "Dana Lokal ITS",
+    amount: "Hibah Internal ITS",
+    period: "2023",
+    status: "Completed",
     category: "Analisis",
     abstract:
-      "Penelitian ini mengkaji sifat spektral operator Schrödinger pada ruang Hilbert dengan potensial singular.",
+      "Kajian eksistensi dan ketunggalan titik tetap pada ruang metrik quasi beserta aplikasinya pada masalah nilai awal dan persamaan diferensial.",
   },
   {
     id: 2,
-    title: "Pengembangan Platform E-Learning Matematika Berbasis AI",
-    pi: "Dr. Citra Dewi, M.Si.",
-    team: ["Dr. Eko Susanto, M.Pd.", "Dewi Anggraini, M.Si."],
-    funding: "ITS",
-    amount: "Rp 200.000.000",
-    period: "2025 - 2027",
-    status: "Ongoing",
-    category: "Pembelajaran",
+    title:
+      "Machine Learning and FBA in Predicting the Complexity of The Metabolic Network of Type 2 Diabetes Mellitus",
+    pi: "Dr. mont. Kistosil Fahim, S.Si., M.Si.",
+    team: [],
+    funding: "Dana Lokal ITS",
+    amount: "Hibah Internal ITS",
+    period: "2023",
+    status: "Completed",
+    category: "Terapan",
     abstract:
-      "Pengembangan platform pembelajaran matematika adaptif berbasis AI untuk personalisasi materi dan asesmen.",
+      "Integrasi analisis keseimbangan fluks (Flux Balance Analysis) dan pemelajaran mesin untuk memprediksi kompleksitas jaringan metabolik diabetes melitus tipe 2.",
   },
   {
     id: 3,
-    title: "Teori Representasi Grup Kuantum dan Aplikasinya",
-    pi: "Dr. Budi Santoso, M.Sc.",
-    team: ["Dr. Dimas Prasetyo, M.Sc."],
-    funding: "LPDP",
-    amount: "Rp 350.000.000",
-    period: "2023 - 2025",
-    status: "Ongoing",
+    title: "Dimensi Metrik Nonlokal Graf Korona Lingkungan",
+    pi: "Prof. Dr. Dra. Rinurwati, M.Si.",
+    team: ["Dr. Dian Winda Setyawati, S.Si., M.Si.", "Soleha, S.Si., M.Si."],
+    funding: "Dana Lokal ITS",
+    amount: "Hibah Internal ITS",
+    period: "2023",
+    status: "Completed",
     category: "Aljabar",
     abstract:
-      "Studi tentang representasi grup kuantum dan deformasi aljabar Lie dengan aplikasi dalam fisika matematika.",
+      "Penentuan dimensi metrik nonlokal dan karakterisasi himpunan pembeda pada keluarga graf hasil operasi korona lingkungan.",
   },
   {
     id: 4,
-    title: "Model Matematika Penyebaran Penyakit Endemik di Indonesia",
-    pi: "Dr. Eko Susanto, M.Pd.",
-    team: ["Prof. Dr. Ahmad Wijaya, M.Si.", "Siti Rahayu, M.Si."],
-    funding: "Kemenkes RI",
-    amount: "Rp 400.000.000",
-    period: "2024 - 2026",
-    status: "Ongoing",
+    title:
+      "Desain Kendali Mobil Tanpa Awak Menggunakan Satisfiability Modulo Theory untuk Mendukung Kemandirian Bangsa",
+    pi: "Dr. Dieky Adzkiya, S.Si., M.Si.",
+    team: ["Muhammad Syifa'ul Mufid, S.Si., M.Si., D.Phil."],
+    funding: "Lembaga Dalam Negeri",
+    amount: "Hibah Nasional",
+    period: "2022 - 2023",
+    status: "Completed",
     category: "Terapan",
     abstract:
-      "Pengembangan model matematika untuk memprediksi dan menganalisis penyebaran penyakit endemik di Indonesia.",
+      "Sintesis dan verifikasi pengontrol kendaraan otonom berbasis Satisfiability Modulo Theories (SMT) untuk menjamin kepatuhan spesifikasi keselamatan.",
   },
   {
     id: 5,
-    title: "Aljabar Operator pada Ruang Banach",
-    pi: "Prof. Dr. Ahmad Wijaya, M.Si.",
-    team: ["Dr. Dimas Prasetyo, M.Sc."],
-    funding: "DIKTI",
-    amount: "Rp 300.000.000",
-    period: "2021 - 2023",
+    title:
+      "Verifikasi Formal Model Software Rekam Medis Elektronis Berwaktu (RME+)",
+    pi: "Dr. Dieky Adzkiya, S.Si., M.Si.",
+    team: ["Muhammad Syifa'ul Mufid, S.Si., M.Si., D.Phil."],
+    funding: "Lembaga Dalam Negeri",
+    amount: "Hibah Nasional",
+    period: "2023",
     status: "Completed",
-    category: "Analisis",
+    category: "Terapan",
     abstract:
-      "Kajian tentang struktur aljabar operator pada ruang Banach dengan fokus pada spektrum dan sifat topologis.",
+      "Pemodelan dan verifikasi formal properti kebebasan deadlock pada perangkat lunak rekam medis elektronis berwaktu.",
   },
   {
     id: 6,
-    title: "Pengembangan Kurikulum Matematika Berbasis Kompetensi",
-    pi: "Dr. Citra Dewi, M.Si.",
-    team: ["Dr. Eko Susanto, M.Pd."],
-    funding: "Kemendikbud",
-    amount: "Rp 150.000.000",
-    period: "2022 - 2023",
+    title:
+      "Analisis Kendali Optimal Linear Quadratic Regulator Model Matematika Penyakit Mulut dan Kuku pada Sapi Ternak",
+    pi: "Prof. Dr. Drs. Mahmud Yunus, M.Si.",
+    team: [],
+    funding: "Lembaga Dalam Negeri",
+    amount: "Hibah Nasional",
+    period: "2023",
     status: "Completed",
-    category: "Pembelajaran",
+    category: "Terapan",
     abstract:
-      "Pengembangan kurikulum matematika SMA yang berorientasi pada kompetensi dengan pendekatan kontekstual.",
+      "Formulasi model epidemiologi dan perancangan strategi kendali optimal untuk menekan penyebaran penyakit mulut dan kuku pada populasi ternak.",
+  },
+  {
+    id: 7,
+    title: "Dimensi Bi-Metrik dan Dimensi Metrik Sisi Komplemen Graf Korona",
+    pi: "Prof. Dr. Dra. Rinurwati, M.Si.",
+    team: [],
+    funding: "Dana Lokal ITS",
+    amount: "Hibah Internal ITS",
+    period: "2022",
+    status: "Completed",
+    category: "Aljabar",
+    abstract:
+      "Analisis dimensi bi-metrik serta dimensi metrik sisi pada komplemen graf hasil perumuman operasi k-korona.",
+  },
+  {
+    id: 8,
+    title: "Pemetaan Aproksimasi pada Grup",
+    pi: "Dr. Dian Winda Setyawati, S.Si., M.Si.",
+    team: ["Soleha, S.Si., M.Si."],
+    funding: "Dana Lokal ITS",
+    amount: "Hibah Internal ITS",
+    period: "2021",
+    status: "Completed",
+    category: "Aljabar",
+    abstract:
+      "Studi sifat aljabar pemetaan aproksimasi bawah dan atas yang diinduksi oleh relasi ekuivalensi pada struktur grup.",
+  },
+  {
+    id: 9,
+    title: "Konstruksi Graf Cayley atas Grup Permutasi",
+    pi: "Soleha, S.Si., M.Si.",
+    team: ["Dr. Dian Winda Setyawati, S.Si., M.Si."],
+    funding: "Dana Lokal ITS",
+    amount: "Hibah Internal ITS",
+    period: "2021",
+    status: "Completed",
+    category: "Aljabar",
+    abstract:
+      "Konstruksi dan analisis sifat simetri serta konektivitas graf Cayley yang dibangkitkan oleh subhimpunan grup permutasi.",
+  },
+  {
+    id: 10,
+    title:
+      "Teorema Titik Tetap Bersama untuk Dua Pemetaan pada Ruang Metrik Cone Lengkap",
+    pi: "Dr. Sunarsini, S.Si., M.Si.",
+    team: [],
+    funding: "Dana Lokal ITS",
+    amount: "Hibah Internal ITS",
+    period: "2021",
+    status: "Completed",
+    category: "Analisis",
+    abstract:
+      "Pembuktian syarat cukup eksistensi titik tetap bersama dua pemetaan diri kontraktif pada ruang metrik cone lengkap.",
+  },
+  {
+    id: 11,
+    title:
+      "Konvergensi Barisan dan Teorema Kontraktif Banach pada Ruang b-Metrik Rectangular",
+    pi: "Dr. Sunarsini, S.Si., M.Si.",
+    team: [],
+    funding: "Dana Departemen",
+    amount: "Hibah Departemen",
+    period: "2018",
+    status: "Completed",
+    category: "Analisis",
+    abstract:
+      "Kajian konvergensi barisan Cauchy dan perumuman prinsip kontraksi Banach dalam struktur ruang b-metrik rectangular.",
+  },
+  {
+    id: 12,
+    title:
+      "Abstraksi Berhingga pada Petri Net dan Aplikasinya pada Sistem Antrian",
+    pi: "Dr. Dieky Adzkiya, S.Si., M.Si.",
+    team: ["Prof. Dr. Subiono, M.Sc."],
+    funding: "Dana Lokal ITS",
+    amount: "Hibah Lokal",
+    period: "2017",
+    status: "Completed",
+    category: "Aljabar",
+    abstract:
+      "Penyusunan abstraksi berhingga sistem kejadian diskrit berbasis Petri net dan aljabar max-plus untuk analisis sistem antrian.",
   },
 ];
 
-// --- GALLERY DATA ---
 export const galleryItems: GalleryItem[] = [
   {
     id: 1,
     title: "Seminar Nasional Matematika 2025",
     description:
-      "Seminar Nasional Matematika dengan tema 'Matematika untuk Indonesia Maju' yang dihadiri oleh 200+ peserta dari seluruh Indonesia.",
+      "Seminar Nasional Matematika di Departemen Matematika ITS yang dihadiri akademisi dan peneliti dari berbagai perguruan tinggi.",
     date: "15 Nov 2025",
     category: "Seminar",
     images: [
@@ -630,43 +756,9 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 2,
-    title: "Workshop LaTeX 2026",
+    title: "Pelatihan Pengajaran Matematika MGMP Sidoarjo",
     description:
-      "Pelatihan LaTeX untuk mahasiswa baru S1 Matematika ITS, diikuti oleh 60 peserta.",
-    date: "20 Jan 2026",
-    category: "Workshop",
-    images: ["/images/gallery/latex-1.jpg", "/images/gallery/latex-2.jpg"],
-  },
-  {
-    id: 3,
-    title: "Kunjungan Universitas Kyoto",
-    description:
-      "Kunjungan delegasi dari Graduate School of Mathematics, Kyoto University.",
-    date: "25 Jan 2026",
-    category: "Kunjungan",
-    images: [
-      "/images/gallery/kyoto-1.jpg",
-      "/images/gallery/kyoto-2.jpg",
-      "/images/gallery/kyoto-3.jpg",
-    ],
-  },
-  {
-    id: 4,
-    title: "Penandatanganan MoU dengan University of Tokyo",
-    description:
-      "Penandatanganan MoU kerjasama riset antara Lab AAP ITS dengan University of Tokyo.",
-    date: "15 Feb 2026",
-    category: "Kerjasama",
-    images: [
-      "/images/gallery/mou-tokyo-1.jpg",
-      "/images/gallery/mou-tokyo-2.jpg",
-    ],
-  },
-  {
-    id: 5,
-    title: "Workshop Pembelajaran Matematika Berbasis Teknologi",
-    description:
-      "Workshop untuk guru-guru matematika se-Jawa Timur tentang pemanfaatan teknologi dalam pembelajaran.",
+      "Pengabdian masyarakat pemanfaatan teknologi informasi dan AI dalam pengajaran matematika untuk guru SMA/MA.",
     date: "20 Feb 2026",
     category: "Workshop",
     images: [
@@ -675,274 +767,137 @@ export const galleryItems: GalleryItem[] = [
     ],
   },
   {
-    id: 6,
-    title: "Wisuda Mahasiswa Lab AAP",
-    description: "Perayaan kelulusan mahasiswa S2 dan S3 Lab AAP periode 2025.",
+    id: 3,
+    title: "Pelatihan LaTeX Mahasiswa Matematika ITS",
+    description:
+      "Pelatihan penulisan ilmiah menggunakan LaTeX dan manajemen bibliografi BibTeX untuk mahasiswa.",
+    date: "20 Jan 2026",
+    category: "Workshop",
+    images: ["/images/gallery/latex-1.jpg", "/images/gallery/latex-2.jpg"],
+  },
+  {
+    id: 4,
+    title: "Kolokium Riset Pascasarjana Lab AAP",
+    description:
+      "Presentasi perkembangan riset tesis dan disertasi bidang analisis, aljabar, dan pembelajaran matematika.",
     date: "10 Oct 2025",
     category: "Akademik",
     images: ["/images/gallery/wisuda-1.jpg", "/images/gallery/wisuda-2.jpg"],
   },
 ];
 
-// --- DOWNLOAD DATA ---
 export const downloadItems: DownloadItem[] = [
   {
     id: 1,
-    title: "Panduan Penulisan Tugas Akhir",
+    title: "Roadmap Penelitian Analisis & Aljabar",
     description:
-      "Panduan lengkap penulisan tugas akhir untuk mahasiswa S1 Departemen Matematika ITS.",
-    category: "Panduan Akademik",
+      "Dokumen peta jalan penelitian Laboratorium Analisis, Aljabar, dan Pembelajaran Matematika ITS.",
+    category: "Dokumen Resmi",
     fileType: "PDF",
-    fileSize: "2.5 MB",
-    date: "Jan 2026",
-    url: "#",
+    fileSize: "PDF ITS",
+    date: "Resmi ITS",
+    url: "https://www.its.ac.id/matematika/wp-content/uploads/sites/42/2018/08/Roadmap-Analisis-Aljabar.pdf",
   },
   {
     id: 2,
-    title: "Template LaTeX Tugas Akhir",
+    title: "Roadmap Pengabdian Lab AAP",
     description:
-      "Template LaTeX resmi untuk penulisan tugas akhir sesuai pedoman ITS.",
+      "Peta jalan pengabdian masyarakat Laboratorium Analisis, Aljabar, dan Pembelajaran Matematika ITS.",
+    category: "Dokumen Resmi",
+    fileType: "PDF",
+    fileSize: "PDF ITS",
+    date: "Resmi ITS",
+    url: "https://www.its.ac.id/matematika/wp-content/uploads/sites/42/2018/08/Road-Map-Laboratorium-Analisi-Aljabar-dan-Pembelajaran-Matematika.pdf",
+  },
+  {
+    id: 3,
+    title: "Staff Handbook Departemen Matematika ITS",
+    description:
+      "Buku panduan profil dosen, kepakaran, dan struktur laboratorium Departemen Matematika ITS.",
+    category: "Panduan Akademik",
+    fileType: "PDF",
+    fileSize: "PDF ITS",
+    date: "Des 2026",
+    url: "https://www.its.ac.id/matematika/wp-content/uploads/sites/42/2026/12/Staff-Handbook-Mathematics-ITS.pdf",
+  },
+  {
+    id: 4,
+    title: "Template LaTeX Tugas Akhir & Paper",
+    description:
+      "Template LaTeX penulisan karya ilmiah sesuai pedoman Departemen Matematika ITS.",
     category: "Template",
     fileType: "ZIP",
     fileSize: "1.2 MB",
     date: "Jan 2026",
     url: "#",
   },
-  {
-    id: 3,
-    title: "Template LaTeX Paper/Jurnal",
-    description:
-      "Template LaTeX untuk penulisan paper yang dapat disubmit ke jurnal ilmiah.",
-    category: "Template",
-    fileType: "ZIP",
-    fileSize: "850 KB",
-    date: "Des 2025",
-    url: "#",
-  },
-  {
-    id: 4,
-    title: "Panduan Penggunaan Lab AAP",
-    description: "Peraturan dan panduan penggunaan fasilitas Laboratorium AAP.",
-    category: "Panduan Akademik",
-    fileType: "PDF",
-    fileSize: "500 KB",
-    date: "Nov 2025",
-    url: "#",
-  },
-  {
-    id: 5,
-    title: "Formulir Pendaftaran Riset",
-    description:
-      "Formulir pendaftaran untuk bergabung dalam proyek riset Lab AAP.",
-    category: "Formulir",
-    fileType: "DOCX",
-    fileSize: "120 KB",
-    date: "Oct 2025",
-    url: "#",
-  },
-  {
-    id: 6,
-    title: "Formulir Permohonan Magang",
-    description:
-      "Formulir permohonan magang di Lab AAP bagi mahasiswa luar ITS.",
-    category: "Formulir",
-    fileType: "PDF",
-    fileSize: "200 KB",
-    date: "Oct 2025",
-    url: "#",
-  },
-  {
-    id: 7,
-    title: "Prosiding Seminar Nasional 2025",
-    description:
-      "Kumpulan paper yang dipresentasikan pada Seminar Nasional Matematika 2025.",
-    category: "Publikasi",
-    fileType: "PDF",
-    fileSize: "15 MB",
-    date: "Dec 2025",
-    url: "#",
-  },
-  {
-    id: 8,
-    title: "Kurikulum S2 Matematika 2025",
-    description: "Dokumen kurikulum program studi S2 Matematika ITS terbaru.",
-    category: "Panduan Akademik",
-    fileType: "PDF",
-    fileSize: "1.8 MB",
-    date: "Aug 2025",
-    url: "#",
-  },
-  {
-    id: 9,
-    title: "Modul Pelatihan MATLAB",
-    description:
-      "Modul pelatihan MATLAB untuk komputasi matematika dasar dan lanjut.",
-    category: "Modul",
-    fileType: "PDF",
-    fileSize: "5 MB",
-    date: "Sep 2025",
-    url: "#",
-  },
-  {
-    id: 10,
-    title: "Modul Pelatihan Python untuk Matematika",
-    description:
-      "Modul pelatihan Python (NumPy, SciPy, SymPy) untuk aplikasi matematika.",
-    category: "Modul",
-    fileType: "PDF",
-    fileSize: "4.2 MB",
-    date: "Sep 2025",
-    url: "#",
-  },
 ];
 
-// --- ALUMNI DATA ---
 export const alumniData: AlumniMember[] = [
   {
     id: 1,
-    name: "Dr. Rahmat Hidayat",
-    graduationYear: 2024,
+    name: "Dr. Mohamad Ilham Dwi Firmansyah, S.Mat., M.Mat.",
+    graduationYear: 2025,
     degree: "S3",
-    thesisTitle: "Analisis Operator Fredholm pada Ruang Sobolev",
-    supervisor: "Prof. Dr. Ahmad Wijaya",
+    thesisTitle:
+      "Transformasi Wavelet Kuantum dan Jalan Acak Kuantum atas Aljabar Max-Plus",
+    supervisor: "Prof. Dr. Subiono, M.Sc.",
     currentPosition: "Dosen",
-    currentInstitution: "Universitas Airlangga",
+    currentInstitution: "Departemen Matematika ITS",
   },
   {
     id: 2,
-    name: "Dr. Novi Puspita",
-    graduationYear: 2023,
-    degree: "S3",
-    thesisTitle: "Teori Homologi pada Aljabar Komutatif",
-    supervisor: "Dr. Budi Santoso",
-    currentPosition: "Dosen",
-    currentInstitution: "Universitas Brawijaya",
+    name: "Nirmala Mega Rosyidah, M.Mat.",
+    graduationYear: 2024,
+    degree: "S2",
+    thesisTitle: "The Complement-Edge Dimension of Corona Graphs",
+    supervisor: "Prof. Dr. Dra. Rinurwati, M.Si.",
+    currentPosition: "Peneliti / Akademisi",
+    currentInstitution: "Alumni Pascasarjana ITS",
   },
   {
     id: 3,
-    name: "Yusuf Maulana, M.Si.",
-    graduationYear: 2024,
+    name: "Imam Fauzi, M.Mat.",
+    graduationYear: 2025,
     degree: "S2",
     thesisTitle:
-      "Metode Galerkin untuk Persamaan Diferensial Parsial Nonlinear",
-    supervisor: "Dr. Eko Susanto",
-    currentPosition: "Data Scientist",
-    currentInstitution: "Tokopedia",
-  },
-  {
-    id: 4,
-    name: "Anisa Fitri, M.Si.",
-    graduationYear: 2024,
-    degree: "S2",
-    thesisTitle: "Pengembangan Media Pembelajaran Matematika Berbasis AR",
-    supervisor: "Dr. Citra Dewi",
-    currentPosition: "Guru Matematika",
-    currentInstitution: "SMA Negeri 1 Surabaya",
-  },
-  {
-    id: 5,
-    name: "Adi Nugroho, M.Si.",
-    graduationYear: 2023,
-    degree: "S2",
-    thesisTitle: "Optimisasi Portofolio dengan Pendekatan Mean-Variance",
-    supervisor: "Dr. Dimas Prasetyo",
-    currentPosition: "Quantitative Analyst",
-    currentInstitution: "Bank Mandiri",
-  },
-  {
-    id: 6,
-    name: "Putri Ramadhani, M.Si.",
-    graduationYear: 2023,
-    degree: "S2",
-    thesisTitle: "Analisis Kestabilan Model SIR dengan Vaksinasi",
-    supervisor: "Dr. Eko Susanto",
-    currentPosition: "Research Assistant",
-    currentInstitution: "BRIN",
-  },
-  {
-    id: 7,
-    name: "Dr. Hendra Saputra",
-    graduationYear: 2022,
-    degree: "S3",
-    thesisTitle: "Teori Fixed Point pada Ruang Metrik Generaliasi",
-    supervisor: "Prof. Dr. Ahmad Wijaya",
-    currentPosition: "Dosen",
-    currentInstitution: "Universitas Negeri Surabaya",
-  },
-  {
-    id: 8,
-    name: "Rina Wulandari, M.Si.",
-    graduationYear: 2022,
-    degree: "S2",
-    thesisTitle: "Efektivitas Pendekatan Realistic Mathematics Education",
-    supervisor: "Dr. Citra Dewi",
-    currentPosition: "Dosen",
-    currentInstitution: "STKIP PGRI Sidoarjo",
-  },
-  {
-    id: 9,
-    name: "Bima Aditya, M.Si.",
-    graduationYear: 2022,
-    degree: "S2",
-    thesisTitle: "Dekomposisi Matriks untuk Sistem Rekomendasi",
-    supervisor: "Dr. Dimas Prasetyo",
-    currentPosition: "ML Engineer",
-    currentInstitution: "Gojek",
-  },
-  {
-    id: 10,
-    name: "Sari Indah, M.Si.",
-    graduationYear: 2021,
-    degree: "S2",
-    thesisTitle: "Pemodelan Matematika Penyebaran COVID-19 di Jawa Timur",
-    supervisor: "Dr. Eko Susanto",
-    currentPosition: "Statistician",
-    currentInstitution: "BPS Jawa Timur",
+      "Model Kendali Prediktif Sistem Lini Produksi Berbasis Aljabar Max-Plus",
+    supervisor: "Dr. Dieky Adzkiya, S.Si., M.Si.",
+    currentPosition: "Analis Sistem",
+    currentInstitution: "Alumni Pascasarjana ITS",
   },
 ];
 
-// --- FAQ DATA ---
 export const faqData: FAQ[] = [
   {
     question: "Bagaimana cara mendaftar sebagai mahasiswa S2/S3 di Lab AAP?",
     answer:
-      "Silakan mendaftar melalui sistem penerimaan mahasiswa baru ITS dan pilih program studi Matematika. Setelah diterima, Anda dapat memilih Lab AAP sebagai laboratorium penelitian. Untuk informasi lebih lanjut, hubungi Departemen Matematika.",
+      "Silakan mendaftar melalui sistem penerimaan mahasiswa baru ITS dan pilih program studi Matematika. Setelah diterima, Anda dapat memilih topik dan pembimbing dari Laboratorium AAP.",
   },
   {
-    question: "Apakah Lab AAP menerima mahasiswa magang?",
+    question: "Apakah Lab AAP menerima mahasiswa magang atau riset bersama?",
     answer:
-      "Ya, kami menerima mahasiswa magang dari berbagai universitas. Silakan kirim proposal magang ke email labaap@its.ac.id minimal 2 bulan sebelum periode magang yang diinginkan.",
+      "Ya, Laboratorium AAP menerima kolaborasi riset, kunjungan peneliti, dan bimbingan magang akademik. Hubungi sekretariat Departemen Matematika ITS atau dosen terkait melalui email resmi @its.ac.id.",
   },
   {
-    question: "Bagaimana cara berkolaborasi riset dengan Lab AAP?",
+    question: "Apa saja fokus penelitian utama Lab AAP ITS?",
     answer:
-      "Kirimkan proposal kerjasama atau hubungi kami melalui form kontak. Tim kami akan mengevaluasi dan merespons dalam 1-2 minggu. Kerjasama dapat berupa joint research, visiting researcher, atau co-supervision.",
+      "Riset Lab AAP meliputi Analisis Matematika (analisis real, analisis fungsional, SPDE, teorema titik tetap), Aljabar (aljabar max-plus dan tropikal, teori graf, aproksimasi, logika fuzzy), Verifikasi Formal, serta Pembelajaran Matematika.",
   },
   {
-    question: "Apakah tersedia kesempatan untuk visiting researcher?",
+    question: "Di mana lokasi Laboratorium AAP ITS?",
     answer:
-      "Ya, kami welcome visiting researcher. Silakan hubungi kami untuk informasi lebih lanjut mengenai fasilitas, akomodasi, dan persyaratan administratif.",
-  },
-  {
-    question: "Apa saja bidang riset yang menjadi fokus Lab AAP?",
-    answer:
-      "Lab AAP fokus pada empat bidang: Analisis Matematika (analisis fungsional, teori operator, PDE), Aljabar (teori grup, ring, modul), Pembelajaran Matematika (didaktik, teknologi pembelajaran), dan Matematika Terapan (pemodelan, optimisasi).",
-  },
-  {
-    question: "Bagaimana cara mengakses fasilitas laboratorium?",
-    answer:
-      "Fasilitas laboratorium tersedia untuk dosen, peneliti, dan mahasiswa yang terdaftar di Lab AAP. Kunjungi kami pada jam operasional (Senin-Jumat, 08:00-16:00 WIB) atau hubungi admin untuk reservasi ruangan.",
+      "Laboratorium AAP berlokasi di Gedung F dan Gedung T Lantai 2, Departemen Matematika, Fakultas Sains dan Analitika Data (FSAD), Kampus ITS Sukolilo, Surabaya.",
   },
 ];
 
-// --- CONTACT INFO ---
 export const contactInfo = [
   {
     icon: "MapPin" as const,
     title: "Alamat",
     details: [
       "Laboratorium AAP, Gedung F Lt. 2",
-      "Departemen Matematika, FMKSD",
+      "Departemen Matematika, FSAD ITS",
       "Institut Teknologi Sepuluh Nopember",
       "Kampus ITS Sukolilo, Surabaya 60111",
     ],
@@ -950,12 +905,12 @@ export const contactInfo = [
   {
     icon: "Phone" as const,
     title: "Telepon",
-    details: ["+62 31 5943351", "+62 31 5936399 ext. 1234"],
+    details: ["+62 31 5943351", "+62 31 5936399"],
   },
   {
     icon: "Mail" as const,
     title: "Email",
-    details: ["labaap@its.ac.id", "matematika@its.ac.id"],
+    details: ["fahim@its.ac.id", "matematika@its.ac.id"],
   },
   {
     icon: "Clock" as const,
@@ -964,7 +919,6 @@ export const contactInfo = [
   },
 ];
 
-// --- NAVIGATION ---
 export const navigation = [
   { name: "Beranda", href: "/" },
   {

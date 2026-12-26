@@ -7,15 +7,11 @@ import {
   ChevronLeft,
   ChevronRight,
   X,
-  Grid3X3,
-  LayoutList,
   ImageIcon,
-  ZoomIn,
 } from "lucide-react";
 import { galleryItems } from "@/lib/data";
 import PageHero from "@/components/ui/PageHero";
 import Breadcrumb from "@/components/ui/Breadcrumb";
-import SectionHeader from "@/components/ui/SectionHeader";
 import SearchFilter from "@/components/ui/SearchFilter";
 
 export default function GaleriPage() {
@@ -24,11 +20,10 @@ export default function GaleriPage() {
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [currentAlbum, setCurrentAlbum] = useState<number | null>(null);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
-  const [viewMode, setViewMode] = useState<"grid" | "list">("grid");
 
   const categories = [
     "Semua",
-    ...new Set(galleryItems.map((item) => item.category)),
+    ...Array.from(new Set(galleryItems.map((item) => item.category))),
   ];
 
   const filtered = galleryItems.filter((item) => {
@@ -56,33 +51,30 @@ export default function GaleriPage() {
     (item) => item.id === currentAlbum,
   );
 
-  const navigateImage = (direction: "prev" | "next") => {
-    if (!currentAlbumData) return;
-    const total = currentAlbumData.images.length;
-    if (direction === "next") {
-      setCurrentImageIndex((prev) => (prev + 1) % total);
-    } else {
-      setCurrentImageIndex((prev) => (prev - 1 + total) % total);
-    }
-  };
+  const navigateImage = useCallback(
+    (direction: "prev" | "next") => {
+      if (!currentAlbumData) return;
+      const total = currentAlbumData.images.length;
+      if (direction === "next") {
+        setCurrentImageIndex((prev) => (prev + 1) % total);
+      } else {
+        setCurrentImageIndex((prev) => (prev - 1 + total) % total);
+      }
+    },
+    [currentAlbumData],
+  );
 
-  // Keyboard navigation for lightbox
-  const handleKeyDown = useCallback(
-    (e: KeyboardEvent) => {
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
       if (!lightboxOpen) return;
       if (e.key === "Escape") closeLightbox();
       if (e.key === "ArrowLeft") navigateImage("prev");
       if (e.key === "ArrowRight") navigateImage("next");
-    },
-    [lightboxOpen, currentAlbumData],
-  );
-
-  useEffect(() => {
+    };
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [handleKeyDown]);
+  }, [lightboxOpen, navigateImage]);
 
-  // Lock body scroll when lightbox is open
   useEffect(() => {
     if (lightboxOpen) {
       document.body.style.overflow = "hidden";
@@ -98,227 +90,122 @@ export default function GaleriPage() {
     <>
       <PageHero
         title="Galeri Kegiatan"
-        subtitle="Dokumentasi kegiatan, seminar, workshop, dan momen penting di Laboratorium AAP."
-        icon={Camera}
+        subtitle="Dokumentasi seminar, lokakarya, kunjungan akademik, dan kegiatan riset di Laboratorium AAP."
       />
+      <Breadcrumb items={[{ label: "Galeri" }]} />
 
-      <section className="section-padding">
-        <div className="container-custom">
-          <Breadcrumb items={[{ label: "Galeri" }]} />
-
-          {/* Controls */}
-          <div className="flex flex-col md:flex-row gap-4 mb-8 items-start md:items-center justify-between">
-            <div className="flex-1 w-full md:max-w-md">
-              <SearchFilter
-                searchQuery={searchQuery}
-                onSearchChange={setSearchQuery}
-                placeholder="Cari kegiatan..."
-                categories={categories}
-                activeCategory={activeCategory}
-                onCategoryChange={setActiveCategory}
-              />
-            </div>
-            <div className="flex gap-2">
-              <button
-                onClick={() => setViewMode("grid")}
-                className={`p-2 rounded-lg ${
-                  viewMode === "grid"
-                    ? "bg-its-blue text-white"
-                    : "bg-gray-100 text-gray-600"
-                }`}
-              >
-                <Grid3X3 className="w-5 h-5" />
-              </button>
-              <button
-                onClick={() => setViewMode("list")}
-                className={`p-2 rounded-lg ${
-                  viewMode === "list"
-                    ? "bg-its-blue text-white"
-                    : "bg-gray-100 text-gray-600"
-                }`}
-              >
-                <LayoutList className="w-5 h-5" />
-              </button>
-            </div>
+      <section className="section-padding bg-canvas">
+        <div className="container-custom space-y-8">
+          <div className="max-w-2xl">
+            <SearchFilter
+              searchQuery={searchQuery}
+              onSearchChange={setSearchQuery}
+              placeholder="Cari album kegiatan..."
+              categories={categories}
+              activeCategory={activeCategory}
+              onCategoryChange={setActiveCategory}
+            />
           </div>
 
-          {/* Stats */}
-          <div className="flex gap-6 mb-8 text-sm text-gray-500">
-            <span>{filtered.length} album</span>
-            <span>
-              {filtered.reduce((sum, item) => sum + item.images.length, 0)} foto
-            </span>
-          </div>
+          <p className="text-xs text-ink-muted tabular-nums">
+            {filtered.length} album —{" "}
+            {filtered.reduce((sum, item) => sum + item.images.length, 0)} foto
+          </p>
 
-          {/* Grid View */}
-          {viewMode === "grid" ? (
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {filtered.map((album) => (
-                <div
-                  key={album.id}
-                  className="card group cursor-pointer"
-                  onClick={() => openLightbox(album.id, 0)}
-                >
-                  {/* Image placeholder */}
-                  <div className="relative h-48 bg-gradient-to-br from-its-blue/5 to-its-lightblue/10 flex items-center justify-center overflow-hidden">
-                    <div className="text-center">
-                      <ImageIcon className="w-12 h-12 text-its-blue/30 mx-auto mb-2" />
-                      <span className="text-sm text-gray-400">
-                        {album.images.length} foto
-                      </span>
-                    </div>
-                    <div className="absolute inset-0 bg-its-blue/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                      <span className="text-white font-medium">
-                        Lihat Album
-                      </span>
-                    </div>
-                  </div>
-                  <div className="p-5">
-                    <div className="flex items-center gap-2 mb-2">
-                      <span className="text-xs font-medium bg-its-blue/10 text-its-blue px-2 py-0.5 rounded-full">
-                        {album.category}
-                      </span>
-                    </div>
-                    <h3 className="font-bold text-gray-900 dark:text-white mb-1 group-hover:text-its-blue transition-colors">
-                      {album.title}
-                    </h3>
-                    <p className="text-gray-600 dark:text-gray-300 text-sm line-clamp-2 mb-3">
-                      {album.description}
-                    </p>
-                    <div className="flex items-center gap-1 text-xs text-gray-400">
-                      <Calendar className="w-3 h-3" />
-                      {album.date}
-                    </div>
-                  </div>
-                </div>
-              ))}
+          {filtered.length === 0 ? (
+            <div className="py-16 border-y border-line text-center text-sm text-ink-muted">
+              Tidak ada album yang cocok dengan filter tersebut.
             </div>
           ) : (
-            /* List View */
-            <div className="space-y-4">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 border-t border-l border-line bg-surface">
               {filtered.map((album) => (
-                <div
+                <button
                   key={album.id}
-                  className="bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 rounded-xl p-5 flex gap-6 items-center cursor-pointer hover:shadow-md transition-shadow group"
+                  type="button"
                   onClick={() => openLightbox(album.id, 0)}
+                  className="text-left border-r border-b border-line p-6 hover:bg-subtle/60 transition-colors flex flex-col justify-between gap-4 group"
                 >
-                  <div className="w-24 h-24 flex-shrink-0 bg-gradient-to-br from-its-blue/5 to-its-lightblue/10 rounded-xl flex items-center justify-center">
-                    <ImageIcon className="w-8 h-8 text-its-blue/30" />
-                  </div>
-                  <div className="flex-1">
-                    <div className="flex items-center gap-2 mb-1">
-                      <span className="text-xs font-medium bg-its-blue/10 text-its-blue dark:text-blue-400 px-2 py-0.5 rounded-full">
-                        {album.category}
-                      </span>
-                      <span className="text-xs text-gray-400">
-                        {album.date}
+                  <div className="space-y-4 w-full">
+                    <div className="h-40 rounded-md bg-subtle border border-line flex flex-col items-center justify-center gap-2 text-ink-muted">
+                      <ImageIcon className="w-8 h-8 opacity-50" />
+                      <span className="text-xs font-mono tabular-nums">
+                        {album.images.length} dokumentasi
                       </span>
                     </div>
-                    <h3 className="font-bold text-gray-900 dark:text-white group-hover:text-its-blue transition-colors">
-                      {album.title}
-                    </h3>
-                    <p className="text-gray-600 dark:text-gray-300 text-sm mt-1">
-                      {album.description}
-                    </p>
+                    <div className="space-y-1.5">
+                      <div className="flex items-center justify-between text-xs text-ink-muted">
+                        <span className="font-medium text-crimson dark:text-ice">
+                          {album.category}
+                        </span>
+                        <span className="inline-flex items-center gap-1 font-mono tabular-nums">
+                          <Calendar className="w-3 h-3" />
+                          {album.date}
+                        </span>
+                      </div>
+                      <h2 className="font-serif text-lg font-semibold text-ink group-hover:text-indigo-brand dark:group-hover:text-ice transition-colors">
+                        {album.title}
+                      </h2>
+                      <p className="text-sm text-ink-muted line-clamp-2">
+                        {album.description}
+                      </p>
+                    </div>
                   </div>
-                  <div className="text-sm text-gray-400 flex-shrink-0">
-                    {album.images.length} foto
-                  </div>
-                </div>
+                </button>
               ))}
-            </div>
-          )}
-
-          {filtered.length === 0 && (
-            <div className="text-center py-16">
-              <Camera className="w-16 h-16 text-gray-300 mx-auto mb-4" />
-              <h3 className="text-xl font-semibold text-gray-600 mb-2">
-                Tidak ada album ditemukan
-              </h3>
-              <p className="text-gray-500">
-                Coba ubah filter atau kata kunci pencarian.
-              </p>
             </div>
           )}
         </div>
       </section>
 
-      {/* Lightbox */}
       {lightboxOpen && currentAlbumData && (
         <div
-          className="fixed inset-0 z-[100] bg-black/95 flex flex-col items-center justify-center"
+          className="fixed inset-0 z-[100] bg-indigo-deep/95 flex flex-col items-center justify-center"
           onClick={(e) => {
             if (e.target === e.currentTarget) closeLightbox();
           }}
         >
-          {/* Top bar */}
-          <div className="absolute top-0 left-0 right-0 flex items-center justify-between px-6 py-4 bg-gradient-to-b from-black/60 to-transparent z-10">
+          <div className="absolute top-0 left-0 right-0 flex items-center justify-between px-6 py-4 border-b border-white/10">
             <div>
-              <h3 className="text-white font-semibold">
+              <h3 className="text-white font-serif font-semibold">
                 {currentAlbumData.title}
               </h3>
-              <p className="text-gray-400 text-sm">
+              <p className="text-white/60 text-xs font-mono tabular-nums">
                 {currentImageIndex + 1} / {currentAlbumData.images.length}
               </p>
             </div>
             <button
               onClick={closeLightbox}
-              className="text-white hover:text-gray-300 transition-colors p-2 hover:bg-white/10 rounded-full"
-              aria-label="Tutup"
+              className="text-white/80 hover:text-white p-2 rounded-md border border-white/20"
+              aria-label="Tutup pratinjau"
             >
-              <X className="w-7 h-7" />
+              <X className="w-5 h-5" />
             </button>
           </div>
 
-          {/* Main image area */}
           <div className="flex-1 flex items-center justify-center w-full px-16">
-            <div className="w-full max-w-4xl max-h-[70vh] min-h-[300px] bg-gray-800 rounded-xl flex items-center justify-center">
-              <div className="text-center">
-                <ImageIcon className="w-20 h-20 text-gray-600 mx-auto mb-3" />
-                <p className="text-gray-400">
-                  {currentAlbumData.title} - Foto {currentImageIndex + 1}
-                </p>
-              </div>
+            <div className="w-full max-w-3xl h-80 bg-white/5 border border-white/15 rounded-md flex flex-col items-center justify-center gap-3">
+              <Camera className="w-12 h-12 text-white/40" />
+              <p className="text-white/80 text-sm">
+                {currentAlbumData.title} — Foto {currentImageIndex + 1}
+              </p>
             </div>
           </div>
 
-          {/* Thumbnail strip */}
-          {currentAlbumData.images.length > 1 && (
-            <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent py-4 px-6">
-              <div className="flex justify-center gap-2 overflow-x-auto pb-2">
-                {currentAlbumData.images.map((_, idx) => (
-                  <button
-                    key={idx}
-                    onClick={() => setCurrentImageIndex(idx)}
-                    className={`w-14 h-14 rounded-lg flex-shrink-0 flex items-center justify-center transition-all ${
-                      idx === currentImageIndex
-                        ? "ring-2 ring-its-gold bg-gray-600 scale-110"
-                        : "bg-gray-700 hover:bg-gray-600 opacity-60 hover:opacity-100"
-                    }`}
-                  >
-                    <ImageIcon className="w-6 h-6 text-gray-400" />
-                  </button>
-                ))}
-              </div>
-            </div>
-          )}
-
-          {/* Navigation arrows */}
           {currentAlbumData.images.length > 1 && (
             <>
               <button
                 onClick={() => navigateImage("prev")}
-                className="absolute left-4 top-1/2 -translate-y-1/2 bg-white/10 hover:bg-white/25 text-white rounded-full p-4 transition-all hover:scale-110 backdrop-blur-sm"
+                className="absolute left-4 top-1/2 -translate-y-1/2 bg-white/10 hover:bg-white/20 text-white rounded-md p-3 border border-white/20"
                 aria-label="Foto sebelumnya"
               >
-                <ChevronLeft className="w-6 h-6" />
+                <ChevronLeft className="w-5 h-5" />
               </button>
               <button
                 onClick={() => navigateImage("next")}
-                className="absolute right-4 top-1/2 -translate-y-1/2 bg-white/10 hover:bg-white/25 text-white rounded-full p-4 transition-all hover:scale-110 backdrop-blur-sm"
+                className="absolute right-4 top-1/2 -translate-y-1/2 bg-white/10 hover:bg-white/20 text-white rounded-md p-3 border border-white/20"
                 aria-label="Foto berikutnya"
               >
-                <ChevronRight className="w-6 h-6" />
+                <ChevronRight className="w-5 h-5" />
               </button>
             </>
           )}

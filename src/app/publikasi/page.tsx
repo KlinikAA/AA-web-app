@@ -1,105 +1,108 @@
-import {
-  FileText,
-  ExternalLink,
-  Download,
-  Calendar,
-  User,
-  BookOpen,
-} from "lucide-react";
-import Link from "next/link";
-import { publications } from "@/lib/data";
+import { ExternalLink } from "lucide-react";
+import { citationsSyncedAt, getPublicationStats } from "@/lib/data";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import PageHero from "@/components/ui/PageHero";
 import PublikasiContent from "@/components/publikasi/PublikasiContent";
 
 export const metadata = {
-  title: "Publikasi - Lab AAP ITS",
+  title: "Publikasi — Lab AAP ITS",
   description:
-    "Publikasi Ilmiah Laboratorium Analisis, Aljabar, dan Pembelajaran Matematika ITS",
+    "Arsip Publikasi Ilmiah Laboratorium Analisis, Aljabar, dan Pembelajaran Matematika ITS",
 };
 
-const stats = [
-  { label: "Total Publikasi", value: 50 },
-  { label: "Jurnal Q1", value: 25 },
-  { label: "Jurnal Q2", value: 20 },
-  { label: "Konferensi", value: 30 },
-];
-
 export default function PublikasiPage() {
+  const stats = getPublicationStats();
+
+  const summary = [
+    { label: "Total Terarsip", value: stats.total },
+    { label: "Jurnal Q1", value: stats.q1 },
+    { label: "Jurnal Q2", value: stats.q2 },
+    { label: "Tahun Terbaru", value: stats.latestYear },
+  ];
+
+  const externalProfiles = [
+    {
+      name: "Google Scholar",
+      description: "Indeks sitasi dan profil peneliti Lab AAP",
+      href: "https://scholar.google.com",
+    },
+    {
+      name: "Scopus",
+      description: "Daftar artikel terindeks jurnal internasional bereputasi",
+      href: "https://www.scopus.com",
+    },
+    {
+      name: "ORCID",
+      description: "Identitas permanen peneliti dan sinkronisasi DOI otomatis",
+      href: "https://orcid.org",
+    },
+  ];
+
   return (
     <>
-      {/* Hero Section */}
       <PageHero
-        badge="Publikasi"
         title="Publikasi Ilmiah"
-        subtitle="Karya ilmiah tim peneliti Lab AAP yang dipublikasikan di jurnal nasional dan internasional bereputasi."
+        subtitle="Arsip artikel jurnal dan prosiding konferensi tim peneliti Laboratorium AAP. Setiap entri dilengkapi tautan DOI dan ekspor sitasi BibTeX."
       />
       <Breadcrumb items={[{ label: "Publikasi" }]} />
 
-      {/* Stats */}
-      <section className="py-12 bg-white dark:bg-gray-900 border-b dark:border-gray-700">
-        <div className="container-custom">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-            {stats.map((stat, index) => (
-              <div key={index}>
-                <p className="text-3xl font-bold text-its-blue mb-1">
-                  {stat.value}+
-                </p>
-                <p className="text-gray-600 dark:text-gray-300 text-sm">
-                  {stat.label}
-                </p>
+      <section className="bg-surface border-b border-line">
+        <div className="container-custom py-8">
+          <dl className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            {summary.map((item) => (
+              <div key={item.label} className="border-l border-line pl-4">
+                <dt className="text-xs text-ink-muted">{item.label}</dt>
+                <dd className="font-serif text-2xl sm:text-3xl font-semibold text-indigo-brand dark:text-ice tabular-nums mt-1">
+                  {item.value}
+                </dd>
               </div>
             ))}
-          </div>
+          </dl>
+          {citationsSyncedAt && (
+            <p className="text-xs text-ink-muted mt-5 font-mono">
+              Sinkronisasi DOI/ORCID terakhir:{" "}
+              {new Date(citationsSyncedAt).toLocaleDateString("id-ID", {
+                day: "numeric",
+                month: "long",
+                year: "numeric",
+              })}
+            </p>
+          )}
         </div>
       </section>
 
-      {/* Client-side interactive filters + publication list */}
       <PublikasiContent />
 
-      {/* External Links */}
-      <section className="section-padding bg-gray-50 dark:bg-gray-800">
+      <section className="section-padding bg-canvas border-t border-line">
         <div className="container-custom">
-          <div className="text-center mb-12">
-            <h2 className="heading-2 mb-4">Profil Publikasi</h2>
-            <p className="text-gray-600 dark:text-gray-300 text-lg">
-              Kunjungi profil publikasi tim kami di platform akademik.
-            </p>
-          </div>
-          <div className="grid md:grid-cols-3 gap-8 max-w-3xl mx-auto">
-            <a
-              href="https://scholar.google.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="card p-8 text-center hover:-translate-y-2 transition-transform duration-300 group"
-            >
-              <BookOpen className="h-12 w-12 mx-auto mb-4 text-its-blue group-hover:text-its-lightblue transition-colors" />
-              <h3 className="font-semibold text-gray-900 dark:text-white">
-                Google Scholar
-              </h3>
-            </a>
-            <a
-              href="https://scopus.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="card p-8 text-center hover:-translate-y-2 transition-transform duration-300 group"
-            >
-              <ExternalLink className="h-12 w-12 mx-auto mb-4 text-its-blue group-hover:text-its-lightblue transition-colors" />
-              <h3 className="font-semibold text-gray-900 dark:text-white">
-                Scopus
-              </h3>
-            </a>
-            <a
-              href="https://orcid.org"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="card p-8 text-center hover:-translate-y-2 transition-transform duration-300 group"
-            >
-              <User className="h-12 w-12 mx-auto mb-4 text-its-blue group-hover:text-its-lightblue transition-colors" />
-              <h3 className="font-semibold text-gray-900 dark:text-white">
-                ORCID
-              </h3>
-            </a>
+          <h2 className="heading-2 mb-3">Indeks & Basis Data Akademik</h2>
+          <p className="text-ink-muted text-sm sm:text-base mb-8 max-w-[65ch]">
+            Telusuri rekam jejak publikasi lengkap peneliti Lab AAP melalui
+            platform indeksasi ilmiah internasional.
+          </p>
+          <div className="grid md:grid-cols-3 border-t border-l border-line bg-surface">
+            {externalProfiles.map((profile) => (
+              <a
+                key={profile.name}
+                href={profile.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-6 border-r border-b border-line hover:bg-subtle/60 transition-colors flex flex-col justify-between gap-4 group"
+              >
+                <div>
+                  <h3 className="font-serif text-lg font-semibold text-ink group-hover:text-indigo-brand dark:group-hover:text-ice transition-colors mb-1.5">
+                    {profile.name}
+                  </h3>
+                  <p className="text-sm text-ink-muted leading-relaxed">
+                    {profile.description}
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-1.5 text-xs font-medium text-crimson dark:text-ice">
+                  Buka basis data
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </span>
+              </a>
+            ))}
           </div>
         </div>
       </section>

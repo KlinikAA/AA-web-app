@@ -1,16 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import {
-  Mail,
-  Phone,
-  MapPin,
-  Clock,
-  Send,
-  CheckCircle,
-  ChevronDown,
-} from "lucide-react";
-import Link from "next/link";
+import { Mail, Phone, MapPin, Clock, Send, ChevronDown } from "lucide-react";
 import { contactInfo as contactData, faqData } from "@/lib/data";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import PageHero from "@/components/ui/PageHero";
@@ -23,35 +14,31 @@ const contactInfo = contactData.map((item) => ({
   details: item.details,
 }));
 
-function FAQAccordionItem({
-  question,
-  answer,
-}: {
-  question: string;
-  answer: string;
-}) {
+function FAQItem({ question, answer }: { question: string; answer: string }) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="card overflow-hidden">
+    <div className="border-b border-line">
       <button
+        type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className="w-full flex items-center justify-between p-6 text-left hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors"
+        className="w-full flex items-center justify-between py-4 text-left gap-4"
+        aria-expanded={isOpen}
       >
-        <h3 className="font-semibold text-gray-900 dark:text-white pr-4">
+        <span className="font-serif font-medium text-base text-ink">
           {question}
-        </h3>
+        </span>
         <ChevronDown
-          className={`h-5 w-5 text-its-blue dark:text-its-lightblue shrink-0 transition-transform duration-300 ${isOpen ? "rotate-180" : ""}`}
+          className={`h-4 w-4 text-ink-muted shrink-0 transition-transform duration-200 ${
+            isOpen ? "rotate-180" : ""
+          }`}
         />
       </button>
-      <div
-        className={`overflow-hidden transition-all duration-300 ease-in-out ${isOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"}`}
-      >
-        <p className="px-6 pb-6 text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
+      {isOpen && (
+        <p className="pb-5 text-sm text-ink-muted leading-relaxed max-w-[68ch]">
           {answer}
         </p>
-      </div>
+      )}
     </div>
   );
 }
@@ -68,9 +55,8 @@ export default function KontakPage() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle form submission
     setIsSubmitted(true);
-    setTimeout(() => setIsSubmitted(false), 3000);
+    setTimeout(() => setIsSubmitted(false), 4000);
   };
 
   const handleChange = (
@@ -83,73 +69,63 @@ export default function KontakPage() {
 
   return (
     <>
-      {/* Hero Section */}
       <PageHero
-        badge="Kontak"
-        title="Hubungi Kami"
-        subtitle="Kami siap membantu menjawab pertanyaan Anda tentang riset, kerjasama, atau informasi lainnya."
+        title="Kontak & Lokasi"
+        subtitle="Informasi korespondensi, alamat kampus, serta formulir komunikasi untuk keperluan kolaborasi riset, bimbingan, dan kunjungan akademik."
       />
       <Breadcrumb items={[{ label: "Kontak" }]} />
 
-      {/* Contact Info Cards */}
-      <section className="section-padding bg-white dark:bg-gray-900">
-        <div className="container-custom">
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
-            {contactInfo.map((item, index) => (
+      <section className="section-padding bg-surface border-b border-line">
+        <div className="container-custom space-y-14">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-line">
+            {contactInfo.map((item) => (
               <div
-                key={index}
-                className="card p-6 text-center hover:-translate-y-2 transition-transform duration-300"
+                key={item.title}
+                className="p-6 border-r border-b border-line bg-canvas/40 space-y-2.5"
               >
-                <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-its-blue flex items-center justify-center">
-                  <item.icon className="h-8 w-8 text-white" />
+                <div className="flex items-center gap-2 text-indigo-brand dark:text-ice">
+                  <item.icon className="h-4 w-4" />
+                  <h2 className="font-serif font-semibold text-base text-ink">
+                    {item.title}
+                  </h2>
                 </div>
-                <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">
-                  {item.title}
-                </h3>
-                <div className="space-y-1">
-                  {item.details.map((detail, i) => (
-                    <p
-                      key={i}
-                      className="text-gray-600 dark:text-gray-300 text-sm"
-                    >
-                      {detail}
-                    </p>
+                <div className="space-y-1 text-sm text-ink-muted">
+                  {item.details.map((detail) => (
+                    <p key={detail}>{detail}</p>
                   ))}
                 </div>
               </div>
             ))}
           </div>
 
-          {/* Contact Form and Map */}
-          <div className="grid lg:grid-cols-2 gap-12">
-            {/* Form */}
-            <div>
-              <h2 className="heading-3 mb-6">Kirim Pesan</h2>
-              <p className="text-gray-600 dark:text-gray-300 mb-8">
-                Isi formulir di bawah ini dan kami akan segera merespons pesan
-                Anda.
+          <div className="grid lg:grid-cols-12 gap-12">
+            <div className="lg:col-span-7">
+              <h2 className="heading-2 mb-3">Kirim Pesan</h2>
+              <p className="text-sm text-ink-muted mb-6">
+                Gunakan formulir berikut untuk menghubungi sekretariat
+                Laboratorium AAP.
               </p>
 
               {isSubmitted ? (
-                <div className="card p-8 bg-green-50 border-green-200 text-center">
-                  <CheckCircle className="h-16 w-16 mx-auto text-green-500 mb-4" />
-                  <h3 className="text-xl font-semibold text-green-700 mb-2">
-                    Pesan Terkirim!
+                <div className="p-6 bg-subtle border border-line rounded-md space-y-2">
+                  <h3 className="font-serif text-lg font-semibold text-ink">
+                    Pesan dicatat
                   </h3>
-                  <p className="text-green-600">
-                    Terima kasih telah menghubungi kami. Kami akan segera
-                    merespons pesan Anda.
+                  <p className="text-sm text-ink-muted">
+                    Terima kasih telah menghubungi Laboratorium AAP. Tim kami
+                    akan menindaklanjuti pesan Anda melalui alamat email yang
+                    dicantumkan.
                   </p>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className="space-y-6">
-                  <div className="grid md:grid-cols-2 gap-6">
+                <form onSubmit={handleSubmit} className="space-y-4">
+                  <div className="grid sm:grid-cols-2 gap-4">
                     <div>
                       <label
                         htmlFor="name"
-                        className="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-2"
+                        className="block text-xs font-medium text-ink mb-1.5"
                       >
-                        Nama Lengkap *
+                        Nama Lengkap
                       </label>
                       <input
                         type="text"
@@ -158,16 +134,16 @@ export default function KontakPage() {
                         required
                         value={formData.name}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 border border-gray-200 dark:border-gray-600 dark:bg-gray-800 dark:text-white rounded-lg focus:ring-2 focus:ring-its-blue focus:border-transparent outline-none transition-all"
-                        placeholder="Masukkan nama lengkap"
+                        className="w-full px-3.5 py-2.5 text-sm border border-line bg-canvas text-ink rounded-md focus:border-indigo-brand dark:focus:border-ice outline-none"
+                        placeholder="Nama lengkap dan gelar (opsional)"
                       />
                     </div>
                     <div>
                       <label
                         htmlFor="email"
-                        className="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-2"
+                        className="block text-xs font-medium text-ink mb-1.5"
                       >
-                        Email *
+                        Alamat Email
                       </label>
                       <input
                         type="email"
@@ -176,41 +152,40 @@ export default function KontakPage() {
                         required
                         value={formData.email}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 border border-gray-200 dark:border-gray-600 dark:bg-gray-800 dark:text-white rounded-lg focus:ring-2 focus:ring-its-blue focus:border-transparent outline-none transition-all"
-                        placeholder="email@domain.com"
+                        className="w-full px-3.5 py-2.5 text-sm border border-line bg-canvas text-ink rounded-md focus:border-indigo-brand dark:focus:border-ice outline-none"
+                        placeholder="nama@institusi.ac.id"
                       />
                     </div>
                   </div>
 
-                  <div className="grid md:grid-cols-2 gap-6">
+                  <div className="grid sm:grid-cols-2 gap-4">
                     <div>
                       <label
                         htmlFor="category"
-                        className="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-2"
+                        className="block text-xs font-medium text-ink mb-1.5"
                       >
-                        Kategori
+                        Keperluan
                       </label>
                       <select
                         id="category"
                         name="category"
                         value={formData.category}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 border border-gray-200 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-its-blue focus:border-transparent outline-none transition-all bg-white dark:bg-gray-800 dark:text-white"
+                        className="w-full px-3.5 py-2.5 text-sm border border-line bg-canvas text-ink rounded-md focus:border-indigo-brand dark:focus:border-ice outline-none"
                       >
-                        <option value="">Pilih Kategori</option>
-                        <option value="riset">Kerjasama Riset</option>
+                        <option value="">Pilih kategori</option>
+                        <option value="riset">Kerja Sama Riset</option>
                         <option value="akademik">Informasi Akademik</option>
-                        <option value="mahasiswa">Pendaftaran Mahasiswa</option>
+                        <option value="mahasiswa">Bimbingan / Magang</option>
                         <option value="umum">Pertanyaan Umum</option>
-                        <option value="lainnya">Lainnya</option>
                       </select>
                     </div>
                     <div>
                       <label
                         htmlFor="subject"
-                        className="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-2"
+                        className="block text-xs font-medium text-ink mb-1.5"
                       >
-                        Subjek *
+                        Subjek
                       </label>
                       <input
                         type="text"
@@ -219,8 +194,8 @@ export default function KontakPage() {
                         required
                         value={formData.subject}
                         onChange={handleChange}
-                        className="w-full px-4 py-3 border border-gray-200 dark:border-gray-600 dark:bg-gray-800 dark:text-white rounded-lg focus:ring-2 focus:ring-its-blue focus:border-transparent outline-none transition-all"
-                        placeholder="Subjek pesan"
+                        className="w-full px-3.5 py-2.5 text-sm border border-line bg-canvas text-ink rounded-md focus:border-indigo-brand dark:focus:border-ice outline-none"
+                        placeholder="Ringkasan topik pesan"
                       />
                     </div>
                   </div>
@@ -228,90 +203,80 @@ export default function KontakPage() {
                   <div>
                     <label
                       htmlFor="message"
-                      className="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-2"
+                      className="block text-xs font-medium text-ink mb-1.5"
                     >
-                      Pesan *
+                      Pesan
                     </label>
                     <textarea
                       id="message"
                       name="message"
                       required
-                      rows={6}
+                      rows={5}
                       value={formData.message}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 border border-gray-200 dark:border-gray-600 dark:bg-gray-800 dark:text-white rounded-lg focus:ring-2 focus:ring-its-blue focus:border-transparent outline-none transition-all resize-none"
-                      placeholder="Tulis pesan Anda..."
+                      className="w-full px-3.5 py-2.5 text-sm border border-line bg-canvas text-ink rounded-md focus:border-indigo-brand dark:focus:border-ice outline-none resize-none"
+                      placeholder="Tuliskan pesan Anda secara ringkas dan jelas..."
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="btn-primary inline-flex items-center"
+                    className="btn-primary inline-flex items-center gap-2"
                   >
-                    <Send className="h-5 w-5 mr-2" />
+                    <Send className="h-4 w-4" />
                     Kirim Pesan
                   </button>
                 </form>
               )}
             </div>
 
-            {/* Map */}
-            <div>
-              <h2 className="heading-3 mb-6">Lokasi</h2>
-              <p className="text-gray-600 dark:text-gray-300 mb-8">
-                Kunjungi kami di kampus ITS Sukolilo, Surabaya.
-              </p>
-              <div className="card overflow-hidden">
-                <div className="aspect-square bg-gray-200">
-                  <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.6088729618947!2d112.79456731477407!3d-7.2819959947959955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fa10ea2ae883%3A0xbe22c55d60ef09c7!2sInstitut%20Teknologi%20Sepuluh%20Nopember!5e0!3m2!1sen!2sid!4v1645000000000!5m2!1sen!2sid"
-                    width="100%"
-                    height="100%"
-                    style={{ border: 0, minHeight: "400px" }}
-                    allowFullScreen
-                    loading="lazy"
-                    referrerPolicy="no-referrer-when-downgrade"
-                  />
+            <div className="lg:col-span-5 space-y-5">
+              <h2 className="heading-2 mb-3">Akses & Petunjuk Arah</h2>
+              <div className="p-6 bg-canvas border border-line rounded-md space-y-4">
+                <div>
+                  <h3 className="font-serif text-base font-semibold text-ink mb-1">
+                    Gedung F Lantai 2 (Ruang F.201 – F.205)
+                  </h3>
+                  <p className="text-sm text-ink-muted leading-relaxed">
+                    Departemen Matematika, Fakultas Sains dan Analitika Data
+                    (FSAD / FMKSD), Institut Teknologi Sepuluh Nopember, Kampus
+                    ITS Sukolilo, Surabaya 60111.
+                  </p>
                 </div>
-              </div>
 
-              <div className="mt-8 p-6 bg-gray-50 dark:bg-gray-800 rounded-xl">
-                <h3 className="font-semibold text-gray-900 dark:text-white mb-4">
-                  Petunjuk Arah
-                </h3>
-                <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-300">
-                  <li>
-                    • Dari Terminal Purabaya: Naik bus kota jurusan ITS atau
-                    taksi (~30 menit)
-                  </li>
-                  <li>
-                    • Dari Bandara Juanda: Naik taksi atau ojol (~45 menit)
-                  </li>
-                  <li>
-                    • Di dalam kampus: Menuju Gedung FMKSD, Departemen
-                    Matematika Lantai 2
-                  </li>
-                </ul>
+                <dl className="divide-y divide-line border-t border-line pt-2 text-sm">
+                  <div className="py-2.5">
+                    <dt className="text-xs text-ink-muted">Koordinat Kampus</dt>
+                    <dd className="font-mono text-xs text-ink tabular-nums mt-0.5">
+                      7.2820° S, 112.7946° E
+                    </dd>
+                  </div>
+                  <div className="py-2.5">
+                    <dt className="text-xs text-ink-muted">Dari Terminal Purabaya</dt>
+                    <dd className="text-ink-muted text-xs mt-0.5">
+                      Transportasi daring atau bus kota arah Sukolilo (±30 menit).
+                    </dd>
+                  </div>
+                  <div className="py-2.5">
+                    <dt className="text-xs text-ink-muted">Dari Bandara Juanda</dt>
+                    <dd className="text-ink-muted text-xs mt-0.5">
+                      Taksi bandara atau transportasi daring (±45 menit).
+                    </dd>
+                  </div>
+                </dl>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* FAQ Accordion */}
-      <section className="section-padding bg-gray-50 dark:bg-gray-800">
-        <div className="container-custom">
-          <div className="text-center mb-12">
-            <h2 className="heading-2 mb-4">Pertanyaan Umum</h2>
-            <p className="text-gray-600 dark:text-gray-300 text-lg">
-              Beberapa pertanyaan yang sering ditanyakan.
-            </p>
-          </div>
-
-          <div className="max-w-3xl mx-auto space-y-3">
-            {faqData.map((faq, index) => (
-              <FAQAccordionItem
-                key={index}
+      <section className="section-padding bg-canvas">
+        <div className="container-custom max-w-3xl">
+          <h2 className="heading-2 mb-6">Pertanyaan Umum</h2>
+          <div className="border-t border-line">
+            {faqData.map((faq) => (
+              <FAQItem
+                key={faq.question}
                 question={faq.question}
                 answer={faq.answer}
               />

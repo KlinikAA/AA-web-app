@@ -21,37 +21,36 @@ export default function SearchFilter({
 }: SearchFilterProps) {
   return (
     <div className="space-y-4">
-      {/* Search */}
       <div className="relative">
-        <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400" />
+        <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-ink-muted" />
         <input
           type="text"
           value={searchQuery}
           onChange={(e) => onSearchChange(e.target.value)}
           placeholder={placeholder}
-          className="w-full pl-12 pr-12 py-3 rounded-xl border border-gray-200 focus:border-its-blue focus:ring-2 focus:ring-its-blue/20 outline-none transition-all"
+          className="w-full pl-10 pr-10 py-2.5 rounded-md border border-line bg-surface text-ink placeholder:text-ink-muted text-sm focus:border-indigo-brand dark:focus:border-ice outline-none transition-colors"
         />
         {searchQuery && (
           <button
             onClick={() => onSearchChange("")}
-            className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
+            className="absolute right-3 top-1/2 -translate-y-1/2 text-ink-muted hover:text-ink"
+            aria-label="Hapus kata kunci"
           >
-            <X className="w-5 h-5" />
+            <X className="w-4 h-4" />
           </button>
         )}
       </div>
 
-      {/* Category filters */}
       {categories && onCategoryChange && (
         <div className="flex flex-wrap gap-2">
           {categories.map((cat) => (
             <button
               key={cat}
               onClick={() => onCategoryChange(cat)}
-              className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
+              className={`px-3.5 py-1.5 rounded-md text-xs sm:text-sm font-medium border transition-colors ${
                 activeCategory === cat
-                  ? "bg-its-blue text-white shadow-md"
-                  : "bg-gray-100 text-gray-600 hover:bg-gray-200"
+                  ? "bg-indigo-brand text-white border-indigo-brand dark:bg-ice dark:text-indigo-deep dark:border-ice"
+                  : "bg-surface text-ink-muted border-line hover:text-ink hover:border-indigo-brand/40"
               }`}
             >
               {cat}

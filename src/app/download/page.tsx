@@ -1,32 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import {
-  Download,
-  FileText,
-  File,
-  Calendar,
-  Search,
-  ExternalLink,
-  FolderOpen,
-  HardDrive,
-} from "lucide-react";
+import { Download, FileText } from "lucide-react";
 import { downloadItems } from "@/lib/data";
 import PageHero from "@/components/ui/PageHero";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import SearchFilter from "@/components/ui/SearchFilter";
-
-const fileTypeIcons: Record<string, string> = {
-  PDF: "📄",
-  ZIP: "📦",
-  DOCX: "📝",
-};
-
-const fileTypeColors: Record<string, string> = {
-  PDF: "bg-red-100 text-red-700",
-  ZIP: "bg-purple-100 text-purple-700",
-  DOCX: "bg-blue-100 text-blue-700",
-};
 
 export default function DownloadPage() {
   const [activeCategory, setActiveCategory] = useState("Semua");
@@ -34,7 +13,7 @@ export default function DownloadPage() {
 
   const categories = [
     "Semua",
-    ...new Set(downloadItems.map((item) => item.category)),
+    ...Array.from(new Set(downloadItems.map((item) => item.category))),
   ];
 
   const filtered = downloadItems.filter((item) => {
@@ -46,7 +25,6 @@ export default function DownloadPage() {
     return matchCategory && matchSearch;
   });
 
-  // Group by category
   const grouped = filtered.reduce(
     (acc, item) => {
       if (!acc[item.category]) acc[item.category] = [];
@@ -59,119 +37,104 @@ export default function DownloadPage() {
   return (
     <>
       <PageHero
-        title="Pusat Download"
-        subtitle="Download template, formulir, panduan, modul, dan dokumen penting lainnya."
-        icon={FolderOpen}
+        title="Dokumen & Template"
+        subtitle="Arsip template LaTeX, panduan tugas akhir, formulir riset, serta modul komputasi matematika untuk civitas akademika."
       />
+      <Breadcrumb items={[{ label: "Download" }]} />
 
-      <section className="section-padding">
-        <div className="container-custom">
-          <Breadcrumb items={[{ label: "Download" }]} />
-
-          {/* Stats */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10">
-            {[
-              {
-                icon: FileText,
-                label: "Total Dokumen",
-                value: downloadItems.length,
-              },
-              {
-                icon: FolderOpen,
-                label: "Kategori",
-                value: new Set(downloadItems.map((d) => d.category)).size,
-              },
-              {
-                icon: HardDrive,
-                label: "Format",
-                value: new Set(downloadItems.map((d) => d.fileType)).size,
-              },
-              {
-                icon: Download,
-                label: "Terbaru",
-                value: downloadItems.filter((d) => d.date.includes("2026"))
-                  .length,
-              },
-            ].map((stat, i) => (
-              <div
-                key={i}
-                className="bg-white border border-gray-100 rounded-xl p-4 text-center"
-              >
-                <stat.icon className="w-6 h-6 text-its-blue mx-auto mb-2" />
-                <div className="text-2xl font-bold text-gray-900">
-                  {stat.value}
-                </div>
-                <div className="text-xs text-gray-500">{stat.label}</div>
-              </div>
-            ))}
+      <section className="section-padding bg-canvas">
+        <div className="container-custom space-y-10">
+          <div className="max-w-2xl">
+            <SearchFilter
+              searchQuery={searchQuery}
+              onSearchChange={setSearchQuery}
+              placeholder="Cari panduan, template LaTeX, atau modul..."
+              categories={categories}
+              activeCategory={activeCategory}
+              onCategoryChange={setActiveCategory}
+            />
           </div>
 
-          {/* Search & Filter */}
-          <SearchFilter
-            searchQuery={searchQuery}
-            onSearchChange={setSearchQuery}
-            placeholder="Cari dokumen..."
-            categories={categories}
-            activeCategory={activeCategory}
-            onCategoryChange={setActiveCategory}
-          />
-
-          {/* Results */}
-          <div className="mt-10 space-y-10">
-            {activeCategory === "Semua" ? (
-              Object.entries(grouped).map(([category, items]) => (
+          {filtered.length === 0 ? (
+            <div className="py-16 border-y border-line text-center text-sm text-ink-muted">
+              Tidak ada dokumen yang cocok dengan pencarian Anda.
+            </div>
+          ) : (
+            <div className="space-y-10">
+              {Object.entries(grouped).map(([category, items]) => (
                 <div key={category}>
-                  <h3 className="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
-                    <FolderOpen className="w-5 h-5 text-its-blue" />
-                    {category}
-                    <span className="text-sm font-normal text-gray-400">
+                  <h2 className="heading-3 mb-4">
+                    {category}{" "}
+                    <span className="text-sm font-mono font-normal text-ink-muted tabular-nums">
                       ({items.length})
                     </span>
-                  </h3>
-                  <div className="grid md:grid-cols-2 gap-4">
+                  </h2>
+                  <div className="divide-y divide-line border-y border-line bg-surface">
                     {items.map((item) => (
-                      <DownloadCard key={item.id} item={item} />
+                      <div
+                        key={item.id}
+                        className="p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+                      >
+                        <div className="flex items-start gap-3.5 min-w-0">
+                          <FileText className="w-5 h-5 text-indigo-brand dark:text-ice shrink-0 mt-0.5" />
+                          <div className="min-w-0">
+                            <h3 className="font-medium text-ink text-base">
+                              {item.title}
+                            </h3>
+                            <p className="text-sm text-ink-muted mt-0.5 max-w-[65ch]">
+                              {item.description}
+                            </p>
+                            <div className="flex flex-wrap items-center gap-3 mt-2 text-xs text-ink-muted font-mono">
+                              <span
+                                className={`px-2 py-0.5 rounded font-medium ${
+                                  item.fileType === "PDF"
+                                    ? "bg-crimson/10 text-crimson dark:bg-crimson/20 dark:text-red-300"
+                                    : "bg-subtle border border-line text-ink-muted"
+                                }`}
+                              >
+                                {item.fileType}
+                              </span>
+                              <span>{item.fileSize}</span>
+                              <span>{item.date}</span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <a
+                          href={item.url}
+                          className="btn-secondary inline-flex items-center justify-center gap-2 text-xs sm:text-sm shrink-0"
+                        >
+                          <Download className="w-4 h-4" />
+                          Unduh
+                        </a>
+                      </div>
                     ))}
                   </div>
                 </div>
-              ))
-            ) : (
-              <div className="grid md:grid-cols-2 gap-4">
-                {filtered.map((item) => (
-                  <DownloadCard key={item.id} item={item} />
-                ))}
-              </div>
-            )}
-          </div>
-
-          {filtered.length === 0 && (
-            <div className="text-center py-16">
-              <File className="w-16 h-16 text-gray-300 mx-auto mb-4" />
-              <h3 className="text-xl font-semibold text-gray-600 mb-2">
-                Tidak ada dokumen ditemukan
-              </h3>
-              <p className="text-gray-500">
-                Coba ubah filter atau kata kunci pencarian.
-              </p>
+              ))}
             </div>
           )}
 
-          {/* Notice */}
-          <div className="mt-12 bg-blue-50 border border-blue-100 rounded-xl p-6">
-            <h4 className="font-semibold text-blue-800 mb-2">
-              📋 Catatan Penting
-            </h4>
-            <ul className="text-blue-700 text-sm space-y-1">
+          <div className="bg-surface border border-line rounded-md p-6">
+            <h3 className="font-serif text-base font-semibold text-ink mb-2">
+              Ketentuan Penggunaan Dokumen
+            </h3>
+            <ul className="text-sm text-ink-muted space-y-1.5 list-disc list-inside">
               <li>
-                • Semua dokumen hanya untuk keperluan akademik di lingkungan
-                ITS.
+                Seluruh dokumen disediakan untuk keperluan akademik di
+                lingkungan Departemen Matematika ITS.
               </li>
               <li>
-                • Template sesuai standar terbaru Departemen Matematika ITS.
+                Template LaTeX disesuaikan dengan pedoman penulisan ilmiah
+                terbaru.
               </li>
               <li>
-                • Untuk pertanyaan, hubungi admin Lab AAP melalui halaman{" "}
-                <a href="/kontak" className="underline font-medium">
+                Apabila berkas tidak tersedia atau membutuhkan versi terbaru,
+                hubungi admin melalui halaman{" "}
+                <a
+                  href="/kontak"
+                  className="text-indigo-brand dark:text-ice underline underline-offset-4"
+                >
                   Kontak
                 </a>
                 .
@@ -181,46 +144,5 @@ export default function DownloadPage() {
         </div>
       </section>
     </>
-  );
-}
-
-function DownloadCard({ item }: { item: (typeof downloadItems)[number] }) {
-  return (
-    <div className="bg-white border border-gray-100 rounded-xl p-5 hover:shadow-md transition-shadow group">
-      <div className="flex gap-4">
-        <div className="flex-shrink-0 w-12 h-12 rounded-lg bg-gray-50 flex items-center justify-center text-2xl">
-          {fileTypeIcons[item.fileType] || "📄"}
-        </div>
-        <div className="flex-1 min-w-0">
-          <h4 className="font-semibold text-gray-900 group-hover:text-its-blue transition-colors mb-1">
-            {item.title}
-          </h4>
-          <p className="text-gray-500 text-sm line-clamp-2 mb-3">
-            {item.description}
-          </p>
-          <div className="flex items-center gap-3 text-xs text-gray-400">
-            <span
-              className={`px-2 py-0.5 rounded font-medium ${
-                fileTypeColors[item.fileType] || "bg-gray-100 text-gray-600"
-              }`}
-            >
-              {item.fileType}
-            </span>
-            <span>{item.fileSize}</span>
-            <span className="flex items-center gap-1">
-              <Calendar className="w-3 h-3" />
-              {item.date}
-            </span>
-          </div>
-        </div>
-        <a
-          href={item.url}
-          className="flex-shrink-0 self-center w-10 h-10 rounded-lg bg-its-blue/10 text-its-blue flex items-center justify-center hover:bg-its-blue hover:text-white transition-colors"
-          title="Download"
-        >
-          <Download className="w-5 h-5" />
-        </a>
-      </div>
-    </div>
   );
 }

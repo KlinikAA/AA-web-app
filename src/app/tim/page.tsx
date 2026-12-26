@@ -1,48 +1,41 @@
-import { Mail, ExternalLink, BookOpen, GraduationCap } from "lucide-react";
 import Link from "next/link";
-import { leadership, researchers, students } from "@/lib/data";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import PageHero from "@/components/ui/PageHero";
 import TimContent from "@/components/tim/TimContent";
 
 export const metadata = {
-  title: "Tim - Lab AAP ITS",
+  title: "Tim Peneliti — Lab AAP ITS",
   description:
-    "Tim Peneliti Laboratorium Analisis, Aljabar, dan Pembelajaran Matematika ITS",
+    "Direktori Pimpinan, Dosen Peneliti, dan Mahasiswa Pascasarjana Laboratorium AAP ITS",
 };
 
 export default function TimPage() {
   return (
     <>
-      {/* Hero Section */}
       <PageHero
-        badge="Tim Kami"
-        title="Tim Peneliti Lab AAP"
-        subtitle="Tim profesional dengan keahlian di berbagai bidang matematika yang berdedikasi untuk kemajuan ilmu pengetahuan."
+        title="Tim Peneliti"
+        subtitle="Pimpinan laboratorium, dosen peneliti, dan mahasiswa pascasarjana S2/S3 yang aktif di Laboratorium AAP. Pilih nama peneliti untuk membuka daftar publikasi dan bimbingan terkait."
       />
       <Breadcrumb items={[{ label: "Tim" }]} />
 
-      {/* Interactive Tab Content */}
       <TimContent />
 
-      {/* Join Us */}
-      <section className="section-padding bg-its-blue">
-        <div className="container-custom text-center">
-          <GraduationCap className="h-16 w-16 mx-auto text-its-gold mb-6" />
-          <h2 className="text-3xl font-bold text-white mb-4">
-            Bergabung dengan Kami
-          </h2>
-          <p className="text-gray-200 text-lg max-w-2xl mx-auto mb-8">
-            Kami selalu mencari mahasiswa berbakat dan berdedikasi untuk
-            bergabung dalam tim penelitian kami. Hubungi kami untuk informasi
-            lebih lanjut.
-          </p>
-          <Link
-            href="/kontak"
-            className="inline-flex items-center bg-white text-its-blue px-8 py-4 rounded-lg font-semibold hover:bg-its-gold hover:text-white transition-all"
-          >
-            Hubungi Kami
-          </Link>
+      <section className="section-padding bg-canvas border-t border-line">
+        <div className="container-custom">
+          <div className="max-w-2xl space-y-4">
+            <h2 className="heading-2">Penerimaan Mahasiswa Riset & Kolaborasi</h2>
+            <p className="text-sm sm:text-base text-ink-muted leading-relaxed">
+              Mahasiswa S1, S2, dan S3 Departemen Matematika ITS maupun peneliti
+              tamu yang berminat melakukan riset di bidang analisis, aljabar,
+              atau pembelajaran matematika dapat menghubungi koordinator
+              laboratorium.
+            </p>
+            <div className="pt-2">
+              <Link href="/kontak" className="btn-primary inline-block">
+                Hubungi Laboratorium
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
     </>

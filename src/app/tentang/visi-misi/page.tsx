@@ -1,10 +1,10 @@
-import { Eye, Target, CheckCircle, ArrowRight } from "lucide-react";
 import Link from "next/link";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import Breadcrumb from "@/components/ui/Breadcrumb";
 import PageHero from "@/components/ui/PageHero";
 
 export const metadata = {
-  title: "Visi & Misi - Lab AAP ITS",
+  title: "Visi & Misi — Lab AAP ITS",
   description:
     "Visi dan Misi Laboratorium Analisis, Aljabar, dan Pembelajaran Matematika ITS",
 };
@@ -13,46 +13,45 @@ const misiItems = [
   {
     title: "Penelitian Berkualitas",
     description:
-      "Melaksanakan penelitian berkualitas tinggi di bidang Analisis, Aljabar, dan Pembelajaran Matematika yang berkontribusi pada pengembangan ilmu pengetahuan.",
+      "Melaksanakan penelitian bermutu tinggi di bidang Analisis, Aljabar, dan Pembelajaran Matematika yang berkontribusi pada pengembangan ilmu pengetahuan.",
   },
   {
     title: "Pembinaan Mahasiswa",
     description:
-      "Membina dan menghasilkan lulusan yang kompeten, berkarakter, dan mampu bersaing di tingkat nasional maupun internasional.",
+      "Membina mahasiswa S1, S2, dan S3 agar menguasai metodologi riset matematika serta mampu berkarya di tingkat nasional maupun internasional.",
   },
   {
-    title: "Kerjasama",
+    title: "Kerja Sama Akademik",
     description:
-      "Menjalin dan mengembangkan kerjasama dengan institusi pendidikan dan penelitian dalam dan luar negeri.",
+      "Menjalin dan mengembangkan kolaborasi riset serta pertukaran akademisi dengan institusi pendidikan dan penelitian dalam dan luar negeri.",
   },
   {
     title: "Pengembangan Kurikulum",
     description:
-      "Memberikan kontribusi aktif pada pengembangan kurikulum dan metode pembelajaran matematika yang inovatif.",
+      "Berkontribusi aktif pada pengembangan kurikulum dan pendekatan pembelajaran matematika yang berbasis penalaran.",
   },
   {
     title: "Pengabdian Masyarakat",
     description:
-      "Mengabdi kepada masyarakat melalui penerapan ilmu matematika untuk memecahkan permasalahan nyata.",
+      "Mengabdi kepada masyarakat melalui penerapan ilmu matematika dan peningkatan literasi matematis untuk memecahkan persoalan nyata.",
   },
 ];
 
 const tujuan = [
-  "Menghasilkan publikasi ilmiah berkualitas di jurnal nasional dan internasional bereputasi",
-  "Memperoleh hibah penelitian dari berbagai sumber pendanaan",
-  "Mencetak lulusan yang berkompeten dan siap berkarya di berbagai bidang",
-  "Membangun jaringan kerjasama dengan universitas dan lembaga penelitian terkemuka",
-  "Menyelenggarakan kegiatan ilmiah seperti seminar, workshop, dan konferensi",
-  "Mengembangkan metode dan media pembelajaran matematika yang inovatif",
+  "Menghasilkan publikasi ilmiah bermutu di jurnal nasional dan internasional bereputasi.",
+  "Memperoleh hibah penelitian kompetitif dari berbagai sumber pendanaan.",
+  "Mencetak lulusan yang kompeten dan siap berkarya di lingkungan akademik maupun industri.",
+  "Membangun jejaring kerja sama dengan universitas dan lembaga penelitian terkemuka.",
+  "Menyelenggarakan kegiatan ilmiah berkala seperti seminar, lokakarya, dan kuliah tamu.",
+  "Mengembangkan metode dan media pembelajaran matematika yang terukur efektivitasnya.",
 ];
 
 export default function VisiMisiPage() {
   return (
     <>
       <PageHero
-        badge="Tentang Kami"
         title="Visi & Misi"
-        subtitle="Panduan dan arah pengembangan Laboratorium AAP dalam mencapai keunggulan di bidang matematika."
+        subtitle="Arah strategis dan mandat pengembangan riset Laboratorium Analisis, Aljabar, dan Pembelajaran Matematika ITS."
       />
       <Breadcrumb
         items={[
@@ -61,112 +60,85 @@ export default function VisiMisiPage() {
         ]}
       />
 
-      {/* Visi Section */}
-      <section className="section-padding bg-white dark:bg-gray-900">
-        <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
-            <div className="card p-12 bg-gradient-to-br from-its-blue to-its-lightblue text-white text-center">
-              <div className="w-20 h-20 mx-auto mb-8 rounded-full bg-white/20 flex items-center justify-center">
-                <Eye className="h-10 w-10" />
-              </div>
-              <h2 className="text-3xl font-bold mb-6">Visi</h2>
-              <p className="text-xl leading-relaxed text-gray-100">
-                "Menjadi pusat unggulan dalam penelitian matematika terutama di
-                bidang
-                <span className="text-its-gold font-semibold">
-                  {" "}
-                  Analisis, Aljabar, dan Pembelajaran Matematika{" "}
-                </span>
-                yang diakui secara nasional dan internasional, serta
-                berkontribusi pada kemajuan ilmu pengetahuan dan pendidikan
-                matematika di Indonesia."
-              </p>
-            </div>
+      <section className="section-padding bg-surface border-b border-line">
+        <div className="container-custom max-w-4xl">
+          <div className="p-8 sm:p-10 bg-indigo-deep text-white rounded-md space-y-4">
+            <h2 className="font-serif text-2xl font-semibold text-white">
+              Visi
+            </h2>
+            <p className="text-base sm:text-lg leading-relaxed text-white/90">
+              Menjadi pusat unggulan dalam penelitian matematika di bidang
+              Analisis, Aljabar, dan Pembelajaran Matematika yang diakui secara
+              nasional dan internasional, serta berkontribusi pada kemajuan ilmu
+              pengetahuan dan pendidikan matematika di Indonesia.
+            </p>
           </div>
         </div>
       </section>
 
-      {/* Misi Section */}
-      <section className="section-padding bg-gray-50 dark:bg-gray-800">
+      <section className="section-padding bg-canvas border-b border-line">
         <div className="container-custom">
-          <div className="text-center mb-16">
-            <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-its-gold flex items-center justify-center">
-              <Target className="h-10 w-10 text-white" />
-            </div>
-            <h2 className="heading-2 mb-4">Misi</h2>
-            <p className="text-gray-600 dark:text-gray-300 text-lg max-w-2xl mx-auto">
-              Langkah-langkah strategis yang kami lakukan untuk mencapai visi.
+          <div className="max-w-2xl mb-10">
+            <h2 className="heading-2 mb-2">Misi</h2>
+            <p className="text-sm sm:text-base text-ink-muted">
+              Langkah strategis yang dijalankan laboratorium untuk mewujudkan
+              visi jangka panjang.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <ol className="divide-y divide-line border-y border-line bg-surface">
             {misiItems.map((item, index) => (
-              <div
-                key={index}
-                className="card p-8 hover:-translate-y-2 transition-transform duration-300"
+              <li
+                key={item.title}
+                className="p-6 grid md:grid-cols-12 gap-3 md:gap-6 items-baseline"
               >
-                <div className="w-12 h-12 rounded-full bg-its-blue text-white flex items-center justify-center font-bold text-lg mb-6">
-                  {index + 1}
-                </div>
-                <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-3">
+                <span className="md:col-span-1 font-mono text-sm font-semibold text-crimson dark:text-ice tabular-nums">
+                  {index + 1}.
+                </span>
+                <h3 className="md:col-span-4 font-serif text-lg font-semibold text-ink">
                   {item.title}
                 </h3>
-                <p className="text-gray-600 dark:text-gray-300">
+                <p className="md:col-span-7 text-sm text-ink-muted leading-relaxed">
                   {item.description}
                 </p>
-              </div>
+              </li>
             ))}
-          </div>
+          </ol>
         </div>
       </section>
 
-      {/* Tujuan Section */}
-      <section className="section-padding bg-white dark:bg-gray-900">
-        <div className="container-custom">
-          <div className="max-w-4xl mx-auto">
-            <div className="text-center mb-12">
-              <h2 className="heading-2 mb-4">Tujuan</h2>
-              <p className="text-gray-600 dark:text-gray-300 text-lg">
-                Tujuan spesifik yang ingin dicapai oleh Lab AAP.
-              </p>
-            </div>
-
-            <div className="space-y-4">
-              {tujuan.map((item, index) => (
-                <div
-                  key={index}
-                  className="flex items-start space-x-4 p-6 bg-gray-50 dark:bg-gray-800 rounded-xl hover:bg-its-blue hover:text-white group transition-colors duration-300"
-                >
-                  <CheckCircle className="h-6 w-6 text-green-500 group-hover:text-its-gold flex-shrink-0 mt-0.5" />
-                  <span className="text-gray-700 dark:text-gray-200 group-hover:text-white">
-                    {item}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </div>
+      <section className="section-padding bg-surface border-b border-line">
+        <div className="container-custom max-w-4xl">
+          <h2 className="heading-2 mb-6">Tujuan</h2>
+          <ul className="divide-y divide-line border-y border-line">
+            {tujuan.map((item) => (
+              <li
+                key={item}
+                className="py-4 text-sm sm:text-base text-ink-muted leading-relaxed"
+              >
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      {/* Navigation */}
-      <section className="py-12 bg-gray-50 dark:bg-gray-800">
-        <div className="container-custom">
-          <div className="flex justify-between items-center">
-            <Link
-              href="/tentang"
-              className="btn-secondary inline-flex items-center"
-            >
-              <ArrowRight className="mr-2 h-5 w-5 rotate-180" />
-              Kembali ke Tentang
-            </Link>
-            <Link
-              href="/tentang/sejarah"
-              className="btn-primary inline-flex items-center"
-            >
-              Sejarah
-              <ArrowRight className="ml-2 h-5 w-5" />
-            </Link>
-          </div>
+      <section className="py-10 bg-canvas">
+        <div className="container-custom flex flex-wrap justify-between items-center gap-4">
+          <Link
+            href="/tentang"
+            className="inline-flex items-center gap-2 text-sm font-medium text-ink-muted hover:text-ink transition-colors"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Kembali ke Tentang
+          </Link>
+          <Link
+            href="/tentang/sejarah"
+            className="inline-flex items-center gap-2 text-sm font-medium text-indigo-brand dark:text-ice hover:underline underline-offset-4"
+          >
+            Sejarah Laboratorium
+            <ArrowRight className="h-4 w-4" />
+          </Link>
         </div>
       </section>
     </>

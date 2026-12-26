@@ -1,54 +1,31 @@
 import Link from "next/link";
 import Image from "next/image";
-import {
-  Mail,
-  Phone,
-  MapPin,
-  Facebook,
-  Twitter,
-  Instagram,
-  Linkedin,
-  Youtube,
-} from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
 
-const quickLinks = [
-  { name: "Beranda", href: "/" },
-  { name: "Tentang Kami", href: "/tentang" },
+const primaryLinks = [
+  { name: "Profil Laboratorium", href: "/tentang" },
   { name: "Bidang Riset", href: "/riset" },
+  { name: "Proyek Penelitian", href: "/riset/proyek" },
   { name: "Tim Peneliti", href: "/tim" },
-  { name: "Publikasi", href: "/publikasi" },
+  { name: "Publikasi Ilmiah", href: "/publikasi" },
+];
+
+const academicLinks = [
   { name: "Berita & Kegiatan", href: "/berita" },
-  { name: "Galeri", href: "/galeri" },
-  { name: "Download", href: "/download" },
-  { name: "Alumni", href: "/alumni" },
-  { name: "Kontak", href: "/kontak" },
-];
-
-const researchAreas = [
-  { name: "Analisis Matematika", href: "/riset#analisis" },
-  { name: "Aljabar", href: "/riset#aljabar" },
-  { name: "Pembelajaran Matematika", href: "/riset#pembelajaran" },
-  { name: "Matematika Terapan", href: "/riset#terapan" },
-];
-
-const socialLinks = [
-  { icon: Facebook, href: "#", label: "Facebook" },
-  { icon: Twitter, href: "#", label: "Twitter" },
-  { icon: Instagram, href: "#", label: "Instagram" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
-  { icon: Youtube, href: "#", label: "YouTube" },
+  { name: "Galeri Kegiatan", href: "/galeri" },
+  { name: "Dokumen & Template", href: "/download" },
+  { name: "Direktori Alumni", href: "/alumni" },
+  { name: "Kontak & Lokasi", href: "/kontak" },
 ];
 
 export default function Footer() {
   return (
-    <footer className="bg-its-blue text-white">
-      {/* Main footer */}
-      <div className="container-custom py-12 sm:py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
-          {/* About */}
-          <div>
-            <div className="flex items-center space-x-3 mb-6">
-              <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center p-1.5">
+    <footer className="bg-indigo-deep text-white border-t-2 border-crimson">
+      <div className="container-custom py-14">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+          <div className="lg:col-span-5 space-y-4">
+            <div className="flex items-center gap-3">
+              <div className="w-11 h-11 bg-white rounded-md flex items-center justify-center p-1.5 shrink-0">
                 <Image
                   src="/images/LogoAAP.svg"
                   alt="Logo Lab AAP"
@@ -58,39 +35,31 @@ export default function Footer() {
                 />
               </div>
               <div>
-                <h3 className="font-bold text-lg">Lab AAP</h3>
-                <p className="text-sm text-blue-200">Matematika ITS</p>
+                <h3 className="font-serif font-semibold text-lg leading-tight">
+                  Laboratorium AAP
+                </h3>
+                <p className="text-xs text-ice">
+                  Departemen Matematika — ITS Surabaya
+                </p>
               </div>
             </div>
-            <p className="text-blue-200 text-sm leading-relaxed mb-6">
-              Laboratorium Analisis, Aljabar, dan Pembelajaran Matematika adalah
-              pusat riset dan pengembangan ilmu matematika di Departemen
-              Matematika ITS yang berfokus pada penelitian fundamental dan
-              terapan.
+            <p className="text-white/75 text-sm leading-relaxed max-w-md">
+              Laboratorium Analisis, Aljabar, dan Pembelajaran Matematika
+              bernaung di bawah Departemen Matematika, Fakultas Sains dan
+              Analitika Data / FMKSD, Institut Teknologi Sepuluh Nopember.
             </p>
-            <div className="flex space-x-3">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-its-gold transition-colors"
-                  aria-label={social.label}
-                >
-                  <social.icon className="h-5 w-5" />
-                </a>
-              ))}
-            </div>
           </div>
 
-          {/* Quick Links */}
-          <div>
-            <h4 className="font-semibold text-lg mb-6">Tautan Cepat</h4>
-            <ul className="space-y-3">
-              {quickLinks.map((link) => (
-                <li key={link.name}>
+          <div className="lg:col-span-2">
+            <h4 className="font-serif font-semibold text-sm text-white mb-4">
+              Laboratorium
+            </h4>
+            <ul className="space-y-2.5">
+              {primaryLinks.map((link) => (
+                <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-blue-200 hover:text-its-gold transition-colors text-sm"
+                    className="text-white/75 hover:text-ice transition-colors text-sm"
                   >
                     {link.name}
                   </Link>
@@ -99,51 +68,51 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Research Areas */}
-          <div>
-            <h4 className="font-semibold text-lg mb-6">Bidang Riset</h4>
-            <ul className="space-y-3">
-              {researchAreas.map((area) => (
-                <li key={area.name}>
+          <div className="lg:col-span-2">
+            <h4 className="font-serif font-semibold text-sm text-white mb-4">
+              Akademik
+            </h4>
+            <ul className="space-y-2.5">
+              {academicLinks.map((link) => (
+                <li key={link.href}>
                   <Link
-                    href={area.href}
-                    className="text-blue-200 hover:text-its-gold transition-colors text-sm"
+                    href={link.href}
+                    className="text-white/75 hover:text-ice transition-colors text-sm"
                   >
-                    {area.name}
+                    {link.name}
                   </Link>
                 </li>
               ))}
             </ul>
           </div>
 
-          {/* Contact Info */}
-          <div>
-            <h4 className="font-semibold text-lg mb-6">Kontak</h4>
-            <ul className="space-y-4">
-              <li className="flex items-start space-x-3">
-                <MapPin className="h-5 w-5 text-its-gold flex-shrink-0 mt-0.5" />
-                <span className="text-blue-200 text-sm">
-                  Departemen Matematika, FMKSD
-                  <br />
-                  Institut Teknologi Sepuluh Nopember
+          <div className="lg:col-span-3">
+            <h4 className="font-serif font-semibold text-sm text-white mb-4">
+              Alamat & Kontak
+            </h4>
+            <ul className="space-y-3 text-sm text-white/75">
+              <li className="flex items-start gap-2.5">
+                <MapPin className="h-4 w-4 text-ice shrink-0 mt-1" />
+                <span>
+                  Gedung F Lt. 2, Departemen Matematika
                   <br />
                   Kampus ITS Sukolilo, Surabaya 60111
                 </span>
               </li>
-              <li className="flex items-center space-x-3">
-                <Phone className="h-5 w-5 text-its-gold flex-shrink-0" />
+              <li className="flex items-center gap-2.5">
+                <Phone className="h-4 w-4 text-ice shrink-0" />
                 <a
                   href="tel:+62315943351"
-                  className="text-blue-200 hover:text-its-gold transition-colors text-sm"
+                  className="hover:text-ice transition-colors tabular-nums"
                 >
                   +62 31 5943351
                 </a>
               </li>
-              <li className="flex items-center space-x-3">
-                <Mail className="h-5 w-5 text-its-gold flex-shrink-0" />
+              <li className="flex items-center gap-2.5">
+                <Mail className="h-4 w-4 text-ice shrink-0" />
                 <a
                   href="mailto:labaap@its.ac.id"
-                  className="text-blue-200 hover:text-its-gold transition-colors text-sm"
+                  className="hover:text-ice transition-colors"
                 >
                   labaap@its.ac.id
                 </a>
@@ -153,28 +122,31 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Bottom bar */}
       <div className="border-t border-white/10">
-        <div className="container-custom py-6">
-          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="text-blue-300 text-sm">
-              © {new Date().getFullYear()} Laboratorium AAP - Departemen
-              Matematika ITS. All rights reserved.
-            </p>
-            <div className="flex space-x-6 text-sm">
-              <Link
-                href="/privacy"
-                className="text-blue-300 hover:text-its-gold transition-colors"
-              >
-                Kebijakan Privasi
-              </Link>
-              <Link
-                href="/terms"
-                className="text-blue-300 hover:text-its-gold transition-colors"
-              >
-                Syarat & Ketentuan
-              </Link>
-            </div>
+        <div className="container-custom py-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-white/65">
+          <p>
+            © {new Date().getFullYear()} Laboratorium Analisis, Aljabar, dan
+            Pembelajaran Matematika — ITS Surabaya.
+          </p>
+          <div className="flex items-center gap-5">
+            <Link
+              href="/tentang"
+              className="hover:text-ice transition-colors"
+            >
+              Profil Lab
+            </Link>
+            <Link
+              href="/publikasi"
+              className="hover:text-ice transition-colors"
+            >
+              Arsip Publikasi
+            </Link>
+            <Link
+              href="/kontak"
+              className="hover:text-ice transition-colors"
+            >
+              Hubungi Kami
+            </Link>
           </div>
         </div>
       </div>

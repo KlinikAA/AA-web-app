@@ -44,3 +44,9 @@ next-env.d.ts
 !.vscode/extensions.json
 !.vscode/settings.json
 .idea/
+
+# AI Agent
+.claude/
+.codex/
+.agents/
+skills-lock.json

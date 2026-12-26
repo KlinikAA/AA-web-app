@@ -5,67 +5,25 @@ import { ArrowUp } from "lucide-react";
 
 export default function BackToTop() {
   const [isVisible, setIsVisible] = useState(false);
-  const [scrollProgress, setScrollProgress] = useState(0);
 
   useEffect(() => {
     const toggleVisibility = () => {
-      const scrollTop = window.scrollY;
-      const docHeight =
-        document.documentElement.scrollHeight - window.innerHeight;
-      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-
-      setIsVisible(scrollTop > 300);
-      setScrollProgress(progress);
+      setIsVisible(window.scrollY > 360);
     };
 
-    window.addEventListener("scroll", toggleVisibility);
+    window.addEventListener("scroll", toggleVisibility, { passive: true });
     return () => window.removeEventListener("scroll", toggleVisibility);
   }, []);
 
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
-
   if (!isVisible) return null;
-
-  const circumference = 2 * Math.PI * 20;
-  const strokeDashoffset =
-    circumference - (scrollProgress / 100) * circumference;
 
   return (
     <button
-      onClick={scrollToTop}
-      className="fixed bottom-8 right-8 z-50 group"
+      onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      className="fixed bottom-6 right-6 z-40 w-10 h-10 rounded-md bg-surface border border-line text-ink hover:bg-indigo-brand hover:text-white hover:border-indigo-brand dark:hover:bg-ice dark:hover:text-indigo-deep dark:hover:border-ice transition-colors flex items-center justify-center shadow-sm"
       aria-label="Kembali ke atas"
     >
-      <div className="relative w-12 h-12">
-        {/* Progress ring */}
-        <svg className="w-12 h-12 -rotate-90 absolute inset-0">
-          <circle
-            cx="24"
-            cy="24"
-            r="20"
-            strokeWidth="3"
-            fill="none"
-            className="stroke-gray-200"
-          />
-          <circle
-            cx="24"
-            cy="24"
-            r="20"
-            strokeWidth="3"
-            fill="none"
-            className="stroke-its-blue transition-all duration-150"
-            strokeDasharray={circumference}
-            strokeDashoffset={strokeDashoffset}
-            strokeLinecap="round"
-          />
-        </svg>
-        {/* Button */}
-        <div className="absolute inset-1 bg-its-blue text-white rounded-full flex items-center justify-center shadow-lg group-hover:bg-its-lightblue transition-colors">
-          <ArrowUp className="w-5 h-5" />
-        </div>
-      </div>
+      <ArrowUp className="w-4 h-4" />
     </button>
   );
 }

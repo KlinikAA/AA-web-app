@@ -1,0 +1,406 @@
+{
+  "orcids": [
+    {
+      "name": "Dr. mont. Kistosil Fahim, S.Si., M.Si.",
+      "orcid": "0000-0002-0531-4274",
+      "category": "Analisis"
+    },
+    {
+      "name": "Prof. Dr. Subiono, M.Sc.",
+      "orcid": "0000-0003-3258-8921",
+      "category": "Aljabar"
+    },
+    {
+      "name": "Prof. Dr. Drs. Mahmud Yunus, M.Si.",
+      "orcid": "0000-0001-8115-1676",
+      "category": "Analisis"
+    },
+    {
+      "name": "Prof. Dr. Dra. Rinurwati, M.Si.",
+      "orcid": "0000-0002-2452-2765",
+      "category": "Aljabar"
+    },
+    {
+      "name": "Dr. Dian Winda Setyawati, S.Si., M.Si.",
+      "orcid": "0000-0001-6146-0455",
+      "category": "Aljabar"
+    },
+    {
+      "name": "Dr. Dieky Adzkiya, S.Si., M.Si.",
+      "orcid": "0000-0002-4718-2871",
+      "category": "Aljabar"
+    },
+    {
+      "name": "Muhammad Syifa'ul Mufid, S.Si., M.Si., D.Phil.",
+      "orcid": "0000-0003-0817-1106",
+      "category": "Aljabar"
+    },
+    {
+      "name": "Dr. Sunarsini, S.Si., M.Si.",
+      "orcid": "0000-0002-5352-3820",
+      "category": "Analisis"
+    },
+    {
+      "name": "Dr. Mohamad Ilham Dwi Firmansyah, S.Mat., M.Mat.",
+      "orcid": "0009-0005-1368-9788",
+      "category": "Aljabar"
+    }
+  ],
+  "dois": [
+    {
+      "doi": "10.1007/s13370-026-01509-8",
+      "type": "Q2",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.1080/17442508.2025.2605337",
+      "type": "Q1",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.1007/s40435-026-02137-7",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.29020/nybg.ejpam.v19i1.6767",
+      "type": "Q1",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.1016/j.jmaa.2025.129885",
+      "type": "Q2",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.1109/JBHI.2025.3584067",
+      "type": "Q2",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.1007/s40819-025-01858-1",
+      "type": "Q1",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.1007/s40072-022-00250-0",
+      "type": "Q1",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.1007/s00245-021-09808-1",
+      "type": "Q1",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.3906/mat-2010-82",
+      "type": "Q1",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.12732/ijam.v34i5.1",
+      "type": "Q1",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.14736/kyb-2018-2-0243",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1007/s10626-016-0235-4",
+      "type": "Q1",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1007/s40819-025-01951-5",
+      "type": "Q1",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1007/s10626-025-00409-6",
+      "type": "Q1",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1007/978-981-97-2136-8_11",
+      "type": "Konferensi",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1063/5.0115770",
+      "type": "Konferensi",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1063/5.0118156",
+      "type": "Konferensi",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.18860/cauchy.v10i2.37278",
+      "type": "Nasional",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.12962/j26139960.v9i4.2323",
+      "type": "Nasional",
+      "category": "Pembelajaran"
+    },
+    {
+      "doi": "10.29020/nybg.ejpam.v18i2.5909",
+      "type": "Q1",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.14710/jfma.v4i1.10653",
+      "type": "Q1",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.1088/1742-6596/1821/1/012003",
+      "type": "Konferensi",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.1063/5.0302148",
+      "type": "Konferensi",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1142/S1793830922501804",
+      "type": "Q1",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1007/978-981-97-2136-8_25",
+      "type": "Konferensi",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1007/978-981-97-2136-8_29",
+      "type": "Konferensi",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1088/1742-6596/1821/1/012017",
+      "type": "Konferensi",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1088/1742-6596/1821/1/012011",
+      "type": "Konferensi",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1088/1742-6596/1836/1/012010",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1088/1742-6596/1836/1/012009",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.21660/2024.122.4243",
+      "type": "Q2",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.1063/5.0117975",
+      "type": "Konferensi",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.18860/cauchy.v11i1.40603",
+      "type": "Nasional",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.22342/jims.v32i1.1842",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1007/978-3-031-97985-9_44",
+      "type": "Konferensi",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.5391/IJFIS.2024.24.2.125",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1109/ICONNIC59854.2023.10467977",
+      "type": "Konferensi",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.2478/fcds-2021-0020",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1007/s00200-020-00421-3",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.12962/limits.v18i1.7705",
+      "type": "Nasional",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.32604/cmc.2026.082012",
+      "type": "Q2",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.19139/soic-2310-5070-3920",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.4028/p-Q9NpkH",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.11591/ijece.v15i1.pp870-882",
+      "type": "Q2",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.1080/21642583.2024.2316166",
+      "type": "Q2",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.1007/978-981-97-2136-8_21",
+      "type": "Konferensi",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.34768/amcs-2023-0007",
+      "type": "Q1",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1109/ICAMIMIA60881.2023.10427890",
+      "type": "Konferensi",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.2991/978-94-6463-138-8_6",
+      "type": "Q2",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.1063/5.0131704",
+      "type": "Konferensi",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1109/TAC.2022.3229202",
+      "type": "Q1",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.30598/barekengvol16iss4pp1303-1312",
+      "type": "Nasional",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.11591/ijece.v12i6.pp5988-5997",
+      "type": "Q2",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.31764/jtam.v6i4.10944",
+      "type": "Nasional",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.1109/ISITIA56226.2022.9855281",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1016/j.ijepes.2021.107768",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.21580/square.2022.4.1.9480",
+      "type": "Q1",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1016/j.jksuci.2020.02.004",
+      "type": "Q1",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.2991/acsr.k.220202.011",
+      "type": "Q2",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1109/ICAMIMIA54022.2021.9807805",
+      "type": "Konferensi",
+      "category": "Analisis"
+    },
+    {
+      "doi": "10.1109/ICAMIMIA54022.2021.9807695",
+      "type": "Konferensi",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.1109/ICAMIMIA54022.2021.9807732",
+      "type": "Konferensi",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1109/TAC.2021.3090525",
+      "type": "Q1",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1080/21642583.2021.1873870",
+      "type": "Q2",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.1016/j.laa.2026.04.030",
+      "type": "Q1",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1109/ICoABCD67551.2025.11470725",
+      "type": "Konferensi",
+      "category": "Pembelajaran"
+    },
+    {
+      "doi": "10.37905/jjom.v7i1.30278",
+      "type": "Nasional",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1016/j.laa.2023.10.012",
+      "type": "Q1",
+      "category": "Aljabar"
+    },
+    {
+      "doi": "10.1109/ICONNIC59854.2023.10468007",
+      "type": "Konferensi",
+      "category": "Terapan"
+    },
+    {
+      "doi": "10.55730/1300-0098.3473",
+      "type": "Q1",
+      "category": "Aljabar"
+    }
+  ]
+}

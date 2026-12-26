@@ -1,247 +1,168 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+import { Mail, ExternalLink, Search } from "lucide-react";
 import {
-  Mail,
-  ExternalLink,
-  BookOpen,
-  Search,
-  Users,
-  GraduationCap,
-  Award,
-} from "lucide-react";
-import { leadership, researchers, students, type TeamMember } from "@/lib/data";
+  allMembers,
+  leadership,
+  researchers,
+  students,
+  getMemberPublications,
+  type TeamMember,
+} from "@/lib/data";
+import MemberAvatar from "@/components/ui/MemberAvatar";
 
 const tabs = [
-  {
-    id: "leadership",
-    label: "Pimpinan",
-    icon: Award,
-    count: leadership.length,
-  },
-  {
-    id: "researchers",
-    label: "Peneliti",
-    icon: Users,
-    count: researchers.length,
-  },
-  {
-    id: "students",
-    label: "Mahasiswa",
-    icon: GraduationCap,
-    count: students.length,
-  },
+  { id: "all", label: "Semua Dosen", count: allMembers.length },
+  { id: "leadership", label: "Pimpinan", count: leadership.length },
+  { id: "researchers", label: "Peneliti", count: researchers.length },
+  { id: "students", label: "Mahasiswa S2 & S3", count: students.length },
 ];
 
-function ResearcherCard({ person }: { person: TeamMember }) {
+function MemberCell({ person }: { person: TeamMember }) {
+  const pubCount = getMemberPublications(person).length;
+
   return (
-    <div className="card p-6 text-center hover:-translate-y-2 transition-transform duration-300">
-      <div className="w-24 h-24 mx-auto mb-4 rounded-full bg-gradient-to-br from-its-blue to-its-lightblue flex items-center justify-center">
-        <span className="text-3xl font-bold text-white">
-          {person.name.charAt(0)}
-        </span>
+    <div className="p-6 border-r border-b border-line bg-surface flex flex-col justify-between gap-5">
+      <div className="space-y-4">
+        <div className="flex items-start gap-4">
+          <MemberAvatar member={person} size="md" />
+          <div className="min-w-0">
+            <h3 className="font-serif text-lg font-semibold text-ink leading-snug">
+              <Link
+                href={`/tim/${person.slug}`}
+                className="hover:text-indigo-brand dark:hover:text-ice transition-colors"
+              >
+                {person.name}
+              </Link>
+            </h3>
+            <p className="text-xs font-medium text-crimson dark:text-ice mt-0.5">
+              {person.role}
+            </p>
+          </div>
+        </div>
+
+        <dl className="space-y-1.5 text-sm">
+          <div>
+            <dt className="text-xs text-ink-muted">Bidang Keahlian</dt>
+            <dd className="text-ink">{person.specialization}</dd>
+          </div>
+          <div>
+            <dt className="text-xs text-ink-muted">Pendidikan</dt>
+            <dd className="text-ink-muted text-xs">{person.education}</dd>
+          </div>
+        </dl>
       </div>
-      <h3 className="font-semibold text-gray-900 dark:text-white mb-1">
-        {person.name}
-      </h3>
-      <p className="text-its-blue text-sm font-medium mb-2">{person.role}</p>
-      <p className="text-gray-600 dark:text-gray-300 text-sm mb-4">
-        {person.specialization}
-      </p>
-      <p className="text-gray-500 dark:text-gray-400 text-xs mb-4">
-        {person.education}
-      </p>
-      <div className="flex justify-center gap-3">
-        <a
-          href={`mailto:${person.email}`}
-          className="w-10 h-10 flex items-center justify-center bg-gray-100 dark:bg-gray-700 rounded-full hover:bg-its-blue hover:text-white transition-colors"
-          aria-label={`Email ${person.name}`}
+
+      <div className="pt-4 border-t border-line flex flex-wrap items-center justify-between gap-3 text-xs">
+        <Link
+          href={`/tim/${person.slug}`}
+          className="font-medium text-indigo-brand dark:text-ice hover:underline underline-offset-4"
         >
-          <Mail className="h-5 w-5" />
-        </a>
-        {person.scholar && (
+          Profil & publikasi ({pubCount})
+        </Link>
+        <div className="flex items-center gap-3 text-ink-muted">
           <a
-            href={person.scholar}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-10 h-10 flex items-center justify-center bg-gray-100 dark:bg-gray-700 rounded-full hover:bg-its-blue hover:text-white transition-colors"
-            aria-label={`Google Scholar ${person.name}`}
+            href={`mailto:${person.email}`}
+            className="hover:text-ink transition-colors inline-flex items-center gap-1"
+            aria-label={`Email ${person.name}`}
           >
-            <BookOpen className="h-5 w-5" />
+            <Mail className="w-3.5 h-3.5" />
+            Email
           </a>
-        )}
+          {person.scholar && (
+            <a
+              href={person.scholar}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-ink transition-colors inline-flex items-center gap-1"
+              aria-label={`Scholar ${person.name}`}
+            >
+              Scholar
+              <ExternalLink className="w-3 h-3" />
+            </a>
+          )}
+        </div>
       </div>
     </div>
   );
 }
 
 export default function TimContent() {
-  const [activeTab, setActiveTab] = useState("leadership");
+  const [activeTab, setActiveTab] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
 
-  const filteredResearchers = researchers.filter(
-    (p) =>
-      searchQuery === "" ||
-      p.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      p.specialization.toLowerCase().includes(searchQuery.toLowerCase()),
-  );
+  const filterList = (list: TeamMember[]) =>
+    list.filter(
+      (p) =>
+        searchQuery === "" ||
+        p.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        p.specialization.toLowerCase().includes(searchQuery.toLowerCase()),
+    );
+
+  const filteredAll = filterList(allMembers);
+  const filteredResearchers = filterList(researchers);
 
   return (
     <>
-      {/* Tab Navigation */}
-      <section className="bg-white dark:bg-gray-900 border-b dark:border-gray-700 sticky top-16 z-30">
+      <section className="bg-surface border-b border-line sticky top-16 sm:top-[4.5rem] z-30">
         <div className="container-custom">
-          <div className="flex overflow-x-auto gap-1 py-2">
-            {tabs.map((tab) => (
-              <button
-                key={tab.id}
-                onClick={() => setActiveTab(tab.id)}
-                className={`flex items-center gap-2 px-5 py-3 rounded-lg text-sm font-medium whitespace-nowrap transition-all ${
-                  activeTab === tab.id
-                    ? "bg-its-blue text-white shadow-md"
-                    : "text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800"
-                }`}
-              >
-                <tab.icon className="h-4 w-4" />
-                {tab.label}
-                <span
-                  className={`text-xs px-2 py-0.5 rounded-full ${
-                    activeTab === tab.id
-                      ? "bg-white/20"
-                      : "bg-gray-200 dark:bg-gray-700"
+          <div className="flex overflow-x-auto gap-6">
+            {tabs.map((tab) => {
+              const active = activeTab === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  onClick={() => setActiveTab(tab.id)}
+                  className={`py-3.5 text-sm font-medium whitespace-nowrap border-b-2 transition-colors flex items-center gap-2 ${
+                    active
+                      ? "border-crimson text-ink dark:border-ice"
+                      : "border-transparent text-ink-muted hover:text-ink"
                   }`}
                 >
-                  {tab.count}
-                </span>
-              </button>
-            ))}
+                  <span>{tab.label}</span>
+                  <span className="text-xs font-mono text-ink-muted tabular-nums">
+                    ({tab.count})
+                  </span>
+                </button>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* Leadership Tab */}
-      {activeTab === "leadership" && (
-        <section className="section-padding bg-white dark:bg-gray-900">
+      {activeTab === "all" && (
+        <section className="section-padding bg-surface">
           <div className="container-custom">
-            <div className="text-center mb-16">
-              <h2 className="heading-2 mb-4">Pimpinan Laboratorium</h2>
-              <p className="text-gray-600 dark:text-gray-300 text-lg max-w-2xl mx-auto">
-                Kepemimpinan yang berpengalaman dalam riset dan akademik.
-              </p>
-            </div>
-
-            <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-              {leadership.map((person, index) => (
-                <div key={index} className="card overflow-hidden">
-                  <div className="aspect-[4/3] bg-gradient-to-br from-its-blue to-its-lightblue flex items-center justify-center">
-                    <span className="text-8xl font-bold text-white/30">
-                      {person.name.charAt(0)}
-                    </span>
-                  </div>
-                  <div className="p-8">
-                    <h3 className="text-xl font-semibold text-gray-900 dark:text-white mb-1">
-                      {person.name}
-                    </h3>
-                    <p className="text-its-blue font-medium mb-4">
-                      {person.role}
-                    </p>
-
-                    <div className="space-y-3 text-sm text-gray-600 dark:text-gray-300 mb-6">
-                      <p>
-                        <strong>Bidang:</strong> {person.specialization}
-                      </p>
-                      <p>
-                        <strong>Pendidikan:</strong> {person.education}
-                      </p>
-                    </div>
-
-                    <div className="flex items-center gap-4 mb-6">
-                      <div className="text-center">
-                        <p className="text-2xl font-bold text-its-blue">
-                          {person.publications}
-                        </p>
-                        <p className="text-xs text-gray-500 dark:text-gray-400">
-                          Publikasi
-                        </p>
-                      </div>
-                      <div className="text-center">
-                        <p className="text-2xl font-bold text-its-blue">
-                          {person.hIndex}
-                        </p>
-                        <p className="text-xs text-gray-500 dark:text-gray-400">
-                          h-Index
-                        </p>
-                      </div>
-                    </div>
-
-                    <div className="flex gap-3">
-                      <a
-                        href={`mailto:${person.email}`}
-                        className="flex-1 flex items-center justify-center gap-2 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 py-2 rounded-lg hover:bg-its-blue hover:text-white transition-colors text-sm"
-                      >
-                        <Mail className="h-4 w-4" />
-                        Email
-                      </a>
-                      <a
-                        href={person.scholar}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex-1 flex items-center justify-center gap-2 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 py-2 rounded-lg hover:bg-its-blue hover:text-white transition-colors text-sm"
-                      >
-                        <BookOpen className="h-4 w-4" />
-                        Scholar
-                      </a>
-                      <a
-                        href={person.scopus}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex-1 flex items-center justify-center gap-2 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 py-2 rounded-lg hover:bg-its-blue hover:text-white transition-colors text-sm"
-                      >
-                        <ExternalLink className="h-4 w-4" />
-                        Scopus
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* Researchers Tab */}
-      {activeTab === "researchers" && (
-        <section className="section-padding bg-gray-50 dark:bg-gray-800">
-          <div className="container-custom">
-            <div className="text-center mb-12">
-              <h2 className="heading-2 mb-4">Peneliti</h2>
-              <p className="text-gray-600 dark:text-gray-300 text-lg max-w-2xl mx-auto mb-8">
-                Tim peneliti dengan berbagai keahlian di bidang matematika.
-              </p>
-              {/* Search */}
-              <div className="max-w-md mx-auto relative">
-                <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+              <div className="max-w-2xl">
+                <h2 className="heading-2 mb-2">Dosen & Peneliti Lab AAP</h2>
+                <p className="text-sm sm:text-base text-ink-muted">
+                  Seluruh dosen aktif Laboratorium Analisis, Aljabar, dan
+                  Pembelajaran Matematika Departemen Matematika ITS.
+                </p>
+              </div>
+              <div className="relative w-full md:w-72">
+                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-ink-muted" />
                 <input
                   type="text"
-                  placeholder="Cari peneliti..."
+                  placeholder="Cari nama atau keahlian..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full pl-12 pr-4 py-3 border border-gray-200 dark:border-gray-600 dark:bg-gray-700 dark:text-white rounded-xl focus:ring-2 focus:ring-its-blue focus:border-transparent outline-none transition-all"
+                  className="w-full pl-9 pr-3 py-2 text-sm border border-line bg-canvas text-ink placeholder:text-ink-muted rounded-md focus:border-indigo-brand dark:focus:border-ice outline-none"
                 />
               </div>
             </div>
 
-            {filteredResearchers.length === 0 ? (
-              <div className="text-center py-12">
-                <Users className="h-16 w-16 mx-auto text-gray-300 dark:text-gray-600 mb-4" />
-                <p className="text-gray-500 dark:text-gray-400">
-                  Tidak ada peneliti yang cocok dengan pencarian.
-                </p>
+            {filteredAll.length === 0 ? (
+              <div className="py-12 border-y border-line text-center text-sm text-ink-muted">
+                Tidak ada dosen yang cocok dengan pencarian tersebut.
               </div>
             ) : (
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {filteredResearchers.map((person, index) => (
-                  <ResearcherCard key={index} person={person} />
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 border-t border-l border-line">
+                {filteredAll.map((person) => (
+                  <MemberCell key={person.slug} person={person} />
                 ))}
               </div>
             )}
@@ -249,98 +170,112 @@ export default function TimContent() {
         </section>
       )}
 
-      {/* Students Tab */}
-      {activeTab === "students" && (
-        <section className="section-padding bg-white dark:bg-gray-900">
+      {activeTab === "leadership" && (
+        <section className="section-padding bg-surface">
           <div className="container-custom">
-            <div className="text-center mb-16">
-              <h2 className="heading-2 mb-4">Mahasiswa Bimbingan</h2>
-              <p className="text-gray-600 dark:text-gray-300 text-lg max-w-2xl mx-auto">
-                Mahasiswa S2 dan S3 yang sedang menempuh studi di Lab AAP.
+            <div className="max-w-2xl mb-10">
+              <h2 className="heading-2 mb-2">Pimpinan Laboratorium</h2>
+              <p className="text-sm sm:text-base text-ink-muted">
+                Penanggung jawab kegiatan riset, pengelolaan fasilitas, dan
+                kerja sama akademik Laboratorium AAP.
               </p>
             </div>
 
-            <div className="max-w-4xl mx-auto">
-              {/* Card view for mobile, table for desktop */}
-              <div className="hidden md:block card overflow-hidden">
-                <table className="w-full">
-                  <thead className="bg-its-blue text-white">
-                    <tr>
-                      <th className="px-6 py-4 text-left text-sm font-semibold">
-                        Nama
-                      </th>
-                      <th className="px-6 py-4 text-left text-sm font-semibold">
-                        Jenjang
-                      </th>
-                      <th className="px-6 py-4 text-left text-sm font-semibold">
-                        Topik Penelitian
-                      </th>
-                      <th className="px-6 py-4 text-left text-sm font-semibold">
-                        Pembimbing
-                      </th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-gray-100 dark:divide-gray-700">
-                    {students.map((student, index) => (
-                      <tr
-                        key={index}
-                        className="hover:bg-gray-50 dark:hover:bg-gray-800"
-                      >
-                        <td className="px-6 py-4 text-sm text-gray-900 dark:text-white font-medium">
-                          {student.name}
-                        </td>
-                        <td className="px-6 py-4">
-                          <span
-                            className={`px-3 py-1 text-xs rounded-full ${
-                              student.level === "S3"
-                                ? "bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-400"
-                                : "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400"
-                            }`}
-                          >
-                            {student.level}
-                          </span>
-                        </td>
-                        <td className="px-6 py-4 text-sm text-gray-600 dark:text-gray-300">
-                          {student.topic}
-                        </td>
-                        <td className="px-6 py-4 text-sm text-gray-600 dark:text-gray-300">
-                          {student.supervisor}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+            <div className="grid md:grid-cols-2 border-t border-l border-line">
+              {leadership.map((person) => (
+                <MemberCell key={person.slug} person={person} />
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
-              {/* Mobile card view */}
-              <div className="md:hidden space-y-4">
-                {students.map((student, index) => (
-                  <div key={index} className="card p-5">
-                    <div className="flex items-start justify-between mb-2">
-                      <h3 className="font-semibold text-gray-900 dark:text-white">
-                        {student.name}
-                      </h3>
-                      <span
-                        className={`px-3 py-1 text-xs rounded-full ${
-                          student.level === "S3"
-                            ? "bg-purple-100 text-purple-700 dark:bg-purple-900/30 dark:text-purple-400"
-                            : "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400"
-                        }`}
-                      >
-                        {student.level}
-                      </span>
-                    </div>
-                    <p className="text-sm text-gray-600 dark:text-gray-300 mb-1">
-                      <span className="font-medium">Topik:</span>{" "}
-                      {student.topic}
-                    </p>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">
-                      <span className="font-medium">Pembimbing:</span>{" "}
-                      {student.supervisor}
-                    </p>
-                  </div>
+      {activeTab === "researchers" && (
+        <section className="section-padding bg-surface">
+          <div className="container-custom">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+              <div className="max-w-2xl">
+                <h2 className="heading-2 mb-2">Dosen & Peneliti</h2>
+                <p className="text-sm sm:text-base text-ink-muted">
+                  Anggota peneliti aktif pada bidang analisis, aljabar,
+                  pembelajaran matematika, dan matematika terapan.
+                </p>
+              </div>
+              <div className="relative w-full md:w-72">
+                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-ink-muted" />
+                <input
+                  type="text"
+                  placeholder="Cari nama atau keahlian..."
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  className="w-full pl-9 pr-3 py-2 text-sm border border-line bg-canvas text-ink placeholder:text-ink-muted rounded-md focus:border-indigo-brand dark:focus:border-ice outline-none"
+                />
+              </div>
+            </div>
+
+            {filteredResearchers.length === 0 ? (
+              <div className="py-12 border-y border-line text-center text-sm text-ink-muted">
+                Tidak ada peneliti yang cocok dengan pencarian tersebut.
+              </div>
+            ) : (
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 border-t border-l border-line">
+                {filteredResearchers.map((person) => (
+                  <MemberCell key={person.slug} person={person} />
                 ))}
               </div>
+            )}
+          </div>
+        </section>
+      )}
+
+      {activeTab === "students" && (
+        <section className="section-padding bg-surface">
+          <div className="container-custom">
+            <div className="max-w-2xl mb-10">
+              <h2 className="heading-2 mb-2">Mahasiswa Bimbingan S2 & S3</h2>
+              <p className="text-sm sm:text-base text-ink-muted">
+                Mahasiswa program magister dan doktor yang sedang menyusun tesis
+                atau disertasi di Laboratorium AAP.
+              </p>
+            </div>
+
+            <div className="overflow-x-auto border border-line rounded-md">
+              <table className="w-full text-left border-collapse">
+                <thead>
+                  <tr className="bg-subtle border-b border-line text-xs font-semibold text-ink">
+                    <th className="px-5 py-3.5">Nama</th>
+                    <th className="px-5 py-3.5">Jenjang</th>
+                    <th className="px-5 py-3.5">Topik Penelitian</th>
+                    <th className="px-5 py-3.5">Pembimbing</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line text-sm">
+                  {students.map((student) => (
+                    <tr key={student.name} className="hover:bg-subtle/50">
+                      <td className="px-5 py-3.5 font-medium text-ink">
+                        {student.name}
+                      </td>
+                      <td className="px-5 py-3.5">
+                        <span
+                          className={`px-2 py-0.5 text-xs rounded font-medium ${
+                            student.level === "S3"
+                              ? "bg-crimson/10 text-crimson dark:bg-crimson/20 dark:text-red-300"
+                              : "bg-subtle text-ink-muted border border-line"
+                          }`}
+                        >
+                          {student.level}
+                        </span>
+                      </td>
+                      <td className="px-5 py-3.5 text-ink-muted">
+                        {student.topic}
+                      </td>
+                      <td className="px-5 py-3.5 text-ink-muted">
+                        {student.supervisor}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </div>
         </section>

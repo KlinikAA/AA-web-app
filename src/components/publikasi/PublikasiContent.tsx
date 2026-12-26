@@ -2,20 +2,31 @@
 
 import { useState, useMemo } from "react";
 import {
-  FileText,
   ExternalLink,
   Search,
-  SlidersHorizontal,
   Copy,
   Check,
+  BookMarked,
+  ChevronDown,
+  ChevronUp,
 } from "lucide-react";
-import { publications, type Publication } from "@/lib/data";
+import { publications, formatBibTeX, type Publication } from "@/lib/data";
 
-function CopyDOIButton({ doi }: { doi: string }) {
+function CopyActionButton({
+  value,
+  label,
+  copiedLabel,
+  icon: Icon,
+}: {
+  value: string;
+  label: string;
+  copiedLabel: string;
+  icon: React.ElementType;
+}) {
   const [copied, setCopied] = useState(false);
 
   const handleCopy = () => {
-    navigator.clipboard.writeText(`https://doi.org/${doi}`);
+    navigator.clipboard.writeText(value);
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
@@ -23,36 +34,134 @@ function CopyDOIButton({ doi }: { doi: string }) {
   return (
     <button
       onClick={handleCopy}
-      className="inline-flex items-center gap-1 text-sm text-gray-500 dark:text-gray-400 hover:text-its-blue dark:hover:text-its-lightblue transition-colors"
-      title="Salin DOI"
+      className="inline-flex items-center gap-1.5 text-xs font-medium text-ink-muted hover:text-indigo-brand dark:hover:text-ice transition-colors"
     >
       {copied ? (
         <>
-          <Check className="h-4 w-4 text-green-500" />
-          <span className="text-green-500">Tersalin!</span>
+          <Check className="h-3.5 w-3.5 text-crimson dark:text-ice" />
+          <span className="text-crimson dark:text-ice">{copiedLabel}</span>
         </>
       ) : (
         <>
-          <Copy className="h-4 w-4" />
-          Salin DOI
+          <Icon className="h-3.5 w-3.5" />
+          {label}
         </>
       )}
     </button>
   );
 }
 
-const categories = ["Semua", "Analisis", "Aljabar", "Pembelajaran", "Terapan"];
-const types = ["Semua", "Q1", "Q2", "Q3", "Konferensi"];
-const years = ["Semua", "2025", "2024", "2023", "2022"];
+function PublicationRow({ pub }: { pub: Publication }) {
+  const [showAbstract, setShowAbstract] = useState(false);
+
+  return (
+    <article className="py-6 grid md:grid-cols-12 gap-4 items-start">
+      <div className="md:col-span-2 flex items-center md:flex-col md:items-start gap-2 pt-0.5">
+        <span className="font-mono text-sm font-semibold text-ink tabular-nums">
+          {pub.year}
+        </span>
+        <div className="flex flex-wrap gap-1.5">
+          <span
+            className={`px-2 py-0.5 text-xs rounded font-medium ${
+              pub.type === "Q1"
+                ? "bg-crimson/10 text-crimson dark:bg-crimson/20 dark:text-red-300"
+                : "bg-subtle text-ink-muted border border-line"
+            }`}
+          >
+            {pub.type}
+          </span>
+          <span className="px-2 py-0.5 text-xs rounded bg-subtle text-ink-muted border border-line">
+            {pub.category}
+          </span>
+        </div>
+      </div>
+
+      <div className="md:col-span-10 space-y-2">
+        <h3 className="font-serif text-lg sm:text-xl font-medium text-ink leading-snug">
+          {pub.title}
+        </h3>
+        <p className="text-sm text-ink-muted">{pub.authors.join(", ")}</p>
+        <p className="text-sm text-ink">
+          <span className="italic">{pub.journal}</span>
+          {pub.volume ? `, Vol. ${pub.volume}` : ""}
+          {pub.issue ? `(${pub.issue})` : ""}
+          {pub.pages ? `, pp. ${pub.pages}` : ""}
+        </p>
+
+        {showAbstract && pub.abstract && (
+          <p className="text-sm text-ink-muted leading-relaxed bg-subtle/60 border border-line rounded-md p-4 max-w-[70ch]">
+            {pub.abstract}
+          </p>
+        )}
+
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2 pt-1">
+          <a
+            href={`https://doi.org/${pub.doi}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 font-mono text-xs text-indigo-brand dark:text-ice hover:underline underline-offset-4"
+          >
+            DOI: {pub.doi}
+            <ExternalLink className="h-3 w-3" />
+          </a>
+          <CopyActionButton
+            value={`https://doi.org/${pub.doi}`}
+            label="Salin tautan DOI"
+            copiedLabel="DOI disalin"
+            icon={Copy}
+          />
+          <CopyActionButton
+            value={formatBibTeX(pub)}
+            label="Salin BibTeX"
+            copiedLabel="BibTeX disalin"
+            icon={BookMarked}
+          />
+          {pub.abstract && (
+            <button
+              onClick={() => setShowAbstract((prev) => !prev)}
+              className="inline-flex items-center gap-1 text-xs font-medium text-ink-muted hover:text-ink transition-colors"
+            >
+              {showAbstract ? "Tutup abstrak" : "Abstrak"}
+              {showAbstract ? (
+                <ChevronUp className="h-3.5 w-3.5" />
+              ) : (
+                <ChevronDown className="h-3.5 w-3.5" />
+              )}
+            </button>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+}
 
 export default function PublikasiContent() {
   const [activeCategory, setActiveCategory] = useState("Semua");
   const [activeType, setActiveType] = useState("Semua");
   const [activeYear, setActiveYear] = useState("Semua");
   const [searchQuery, setSearchQuery] = useState("");
-  const [showCount, setShowCount] = useState(6);
+  const [showCount, setShowCount] = useState(10);
+
+  const categories = useMemo(
+    () => ["Semua", ...Array.from(new Set(publications.map((p) => p.category)))],
+    [],
+  );
+  const types = useMemo(
+    () => ["Semua", ...Array.from(new Set(publications.map((p) => p.type)))],
+    [],
+  );
+  const years = useMemo(
+    () => [
+      "Semua",
+      ...Array.from(new Set(publications.map((p) => p.year.toString()))).sort(
+        (a, b) => Number(b) - Number(a),
+      ),
+    ],
+    [],
+  );
 
   const filtered = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
     return publications.filter((pub) => {
       const matchCategory =
         activeCategory === "Semua" || pub.category === activeCategory;
@@ -60,12 +169,11 @@ export default function PublikasiContent() {
       const matchYear =
         activeYear === "Semua" || pub.year.toString() === activeYear;
       const matchSearch =
-        searchQuery === "" ||
-        pub.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        pub.authors.some((a) =>
-          a.toLowerCase().includes(searchQuery.toLowerCase()),
-        ) ||
-        pub.journal.toLowerCase().includes(searchQuery.toLowerCase());
+        q === "" ||
+        pub.title.toLowerCase().includes(q) ||
+        pub.authors.some((a) => a.toLowerCase().includes(q)) ||
+        pub.journal.toLowerCase().includes(q) ||
+        pub.doi.toLowerCase().includes(q);
       return matchCategory && matchType && matchYear && matchSearch;
     });
   }, [activeCategory, activeType, activeYear, searchQuery]);
@@ -73,94 +181,74 @@ export default function PublikasiContent() {
   const visible = filtered.slice(0, showCount);
   const hasMore = showCount < filtered.length;
 
-  const activeFilterClass = "bg-its-blue text-white shadow-md";
-  const inactiveFilterClass =
-    "bg-white dark:bg-gray-700 text-gray-700 dark:text-gray-200 hover:bg-its-blue hover:text-white";
+  const chipClass = (active: boolean) =>
+    `px-3 py-1.5 text-xs font-medium rounded-md border transition-colors ${
+      active
+        ? "bg-indigo-brand text-white border-indigo-brand dark:bg-ice dark:text-indigo-deep dark:border-ice"
+        : "bg-surface text-ink-muted border-line hover:text-ink"
+    }`;
 
   return (
     <>
-      {/* Search + Filters */}
-      <section className="py-8 bg-gray-50 dark:bg-gray-800 border-b dark:border-gray-700">
-        <div className="container-custom">
-          {/* Search Bar */}
-          <div className="relative mb-6">
-            <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
+      <section className="py-6 bg-canvas border-b border-line">
+        <div className="container-custom space-y-5">
+          <div className="relative max-w-2xl">
+            <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-ink-muted" />
             <input
               type="text"
-              placeholder="Cari publikasi berdasarkan judul, penulis, atau jurnal..."
+              placeholder="Cari judul paper, nama penulis, jurnal, atau DOI..."
               value={searchQuery}
               onChange={(e) => {
                 setSearchQuery(e.target.value);
-                setShowCount(6);
+                setShowCount(10);
               }}
-              className="w-full pl-12 pr-4 py-3 border border-gray-200 dark:border-gray-600 dark:bg-gray-700 dark:text-white rounded-xl focus:ring-2 focus:ring-its-blue focus:border-transparent outline-none transition-all"
+              className="w-full pl-10 pr-4 py-2.5 text-sm border border-line bg-surface text-ink placeholder:text-ink-muted rounded-md focus:border-indigo-brand dark:focus:border-ice outline-none transition-colors"
             />
           </div>
 
-          <div className="flex items-center gap-2 mb-4 text-sm text-gray-500 dark:text-gray-400">
-            <SlidersHorizontal className="h-4 w-4" />
-            <span>Filter:</span>
-          </div>
-
-          <div className="flex flex-wrap gap-6">
-            <div>
-              <span className="text-sm text-gray-500 dark:text-gray-400 mr-2">
-                Kategori:
-              </span>
+          <div className="flex flex-wrap gap-x-8 gap-y-3 items-center">
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-xs text-ink-muted mr-1">Bidang:</span>
               {categories.map((cat) => (
                 <button
                   key={cat}
                   onClick={() => {
                     setActiveCategory(cat);
-                    setShowCount(6);
+                    setShowCount(10);
                   }}
-                  className={`px-4 py-2 text-sm rounded-full mr-2 mb-2 transition-all duration-200 ${
-                    activeCategory === cat
-                      ? activeFilterClass
-                      : inactiveFilterClass
-                  }`}
+                  className={chipClass(activeCategory === cat)}
                 >
                   {cat}
                 </button>
               ))}
             </div>
-            <div>
-              <span className="text-sm text-gray-500 dark:text-gray-400 mr-2">
-                Tipe:
-              </span>
+
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-xs text-ink-muted mr-1">Indeks:</span>
               {types.map((type) => (
                 <button
                   key={type}
                   onClick={() => {
                     setActiveType(type);
-                    setShowCount(6);
+                    setShowCount(10);
                   }}
-                  className={`px-4 py-2 text-sm rounded-full mr-2 mb-2 transition-all duration-200 ${
-                    activeType === type
-                      ? activeFilterClass
-                      : inactiveFilterClass
-                  }`}
+                  className={chipClass(activeType === type)}
                 >
                   {type}
                 </button>
               ))}
             </div>
-            <div>
-              <span className="text-sm text-gray-500 dark:text-gray-400 mr-2">
-                Tahun:
-              </span>
+
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-xs text-ink-muted mr-1">Tahun:</span>
               {years.map((year) => (
                 <button
                   key={year}
                   onClick={() => {
                     setActiveYear(year);
-                    setShowCount(6);
+                    setShowCount(10);
                   }}
-                  className={`px-4 py-2 text-sm rounded-full mr-2 mb-2 transition-all duration-200 ${
-                    activeYear === year
-                      ? activeFilterClass
-                      : inactiveFilterClass
-                  }`}
+                  className={`${chipClass(activeYear === year)} tabular-nums`}
                 >
                   {year}
                 </button>
@@ -168,26 +256,22 @@ export default function PublikasiContent() {
             </div>
           </div>
 
-          {/* Result count */}
-          <p className="mt-4 text-sm text-gray-500 dark:text-gray-400">
+          <p className="text-xs text-ink-muted tabular-nums">
             Menampilkan {visible.length} dari {filtered.length} publikasi
             {filtered.length !== publications.length &&
-              ` (total: ${publications.length})`}
+              ` (total arsip: ${publications.length})`}
           </p>
         </div>
       </section>
 
-      {/* Publications List */}
-      <section className="section-padding bg-white dark:bg-gray-900">
+      <section className="section-padding bg-surface">
         <div className="container-custom">
           {filtered.length === 0 ? (
-            <div className="text-center py-16">
-              <FileText className="h-16 w-16 mx-auto text-gray-300 dark:text-gray-600 mb-4" />
-              <h3 className="text-xl font-semibold text-gray-700 dark:text-gray-300 mb-2">
-                Tidak Ada Hasil
-              </h3>
-              <p className="text-gray-500 dark:text-gray-400">
-                Coba ubah filter atau kata kunci pencarian Anda.
+            <div className="py-16 border-y border-line text-center space-y-3">
+              <h3 className="heading-3">Publikasi tidak ditemukan</h3>
+              <p className="text-sm text-ink-muted">
+                Tidak ada entri yang cocok dengan kombinasi filter atau kata
+                kunci saat ini.
               </p>
               <button
                 onClick={() => {
@@ -196,103 +280,26 @@ export default function PublikasiContent() {
                   setActiveYear("Semua");
                   setSearchQuery("");
                 }}
-                className="mt-4 btn-primary text-sm"
+                className="btn-secondary mt-2"
               >
                 Reset Filter
               </button>
             </div>
           ) : (
-            <div className="space-y-6">
+            <div className="divide-y divide-line border-y border-line">
               {visible.map((pub) => (
-                <div
-                  key={pub.id}
-                  className="card p-6 hover:shadow-xl transition-shadow"
-                >
-                  <div className="flex flex-col lg:flex-row gap-6">
-                    <div className="flex-shrink-0">
-                      <div
-                        className={`w-16 h-16 rounded-xl flex items-center justify-center ${
-                          pub.type === "Q1"
-                            ? "bg-green-100 dark:bg-green-900/30"
-                            : pub.type === "Q2"
-                              ? "bg-blue-100 dark:bg-blue-900/30"
-                              : "bg-gray-100 dark:bg-gray-700"
-                        }`}
-                      >
-                        <FileText
-                          className={`h-8 w-8 ${
-                            pub.type === "Q1"
-                              ? "text-green-600"
-                              : pub.type === "Q2"
-                                ? "text-blue-600"
-                                : "text-gray-600 dark:text-gray-400"
-                          }`}
-                        />
-                      </div>
-                    </div>
-                    <div className="flex-1">
-                      <div className="flex flex-wrap gap-2 mb-3">
-                        <span
-                          className={`px-3 py-1 text-xs rounded-full font-medium ${
-                            pub.type === "Q1"
-                              ? "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400"
-                              : pub.type === "Q2"
-                                ? "bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400"
-                                : "bg-gray-100 text-gray-700 dark:bg-gray-700 dark:text-gray-300"
-                          }`}
-                        >
-                          {pub.type}
-                        </span>
-                        <span className="px-3 py-1 text-xs rounded-full bg-its-blue text-white">
-                          {pub.category}
-                        </span>
-                        <span className="px-3 py-1 text-xs rounded-full bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300">
-                          {pub.year}
-                        </span>
-                      </div>
-                      <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2 hover:text-its-blue transition-colors">
-                        {pub.title}
-                      </h3>
-                      <p className="text-sm text-gray-600 dark:text-gray-300 mb-3">
-                        {pub.authors.join(", ")}
-                      </p>
-                      <p className="text-sm text-its-blue mb-3">
-                        <em>{pub.journal}</em>, Vol. {pub.volume}
-                        {pub.issue && `(${pub.issue})`}, pp. {pub.pages}
-                      </p>
-                      <p className="text-sm text-gray-600 dark:text-gray-300 mb-4 line-clamp-2">
-                        {pub.abstract}
-                      </p>
-                      <div className="flex flex-wrap gap-3 items-center">
-                        <a
-                          href={`https://doi.org/${pub.doi}`}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 text-sm text-its-blue hover:text-its-lightblue transition-colors"
-                        >
-                          <ExternalLink className="h-4 w-4" />
-                          DOI: {pub.doi}
-                        </a>
-                        <span className="text-gray-300 dark:text-gray-600">
-                          |
-                        </span>
-                        <CopyDOIButton doi={pub.doi} />
-                      </div>
-                    </div>
-                  </div>
-                </div>
+                <PublicationRow key={pub.id} pub={pub} />
               ))}
             </div>
           )}
 
-          {/* Load More */}
           {hasMore && (
-            <div className="text-center mt-12">
+            <div className="mt-8">
               <button
-                onClick={() => setShowCount((prev) => prev + 6)}
+                onClick={() => setShowCount((prev) => prev + 10)}
                 className="btn-secondary"
               >
-                Muat Lebih Banyak ({filtered.length - showCount} lagi)
+                Tampilkan lebih banyak ({filtered.length - showCount} tersisa)
               </button>
             </div>
           )}

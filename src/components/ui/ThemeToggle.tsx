@@ -9,15 +9,15 @@ export default function ThemeToggle() {
   return (
     <button
       onClick={toggleTheme}
-      className="relative w-10 h-10 rounded-full flex items-center justify-center bg-gray-100 dark:bg-gray-700 hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors"
+      className="w-9 h-9 rounded-md border border-line bg-surface text-ink-muted hover:text-ink hover:bg-subtle transition-colors flex items-center justify-center"
       aria-label={
         theme === "light" ? "Aktifkan Mode Gelap" : "Aktifkan Mode Terang"
       }
     >
       {theme === "light" ? (
-        <Moon className="w-5 h-5 text-gray-700" />
+        <Moon className="w-4 h-4" />
       ) : (
-        <Sun className="w-5 h-5 text-yellow-400" />
+        <Sun className="w-4 h-4 text-ice" />
       )}
     </button>
   );

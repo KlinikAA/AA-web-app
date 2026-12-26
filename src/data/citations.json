@@ -1,0 +1,3204 @@
+{
+  "syncedAt": "2026-12-23T04:05:36.847Z",
+  "items": [
+    {
+      "title": "A novel fixed point theorem in quasi-metric spaces with applications to the Cauchy problem for nonhomogeneous equations",
+      "authors": [
+        "Kistosil Fahim",
+        "Ahmad Hisbu Zakiyudin",
+        "Mahmud Yunus"
+      ],
+      "journal": "Afrika Matematika",
+      "year": 2026,
+      "volume": "37",
+      "issue": "3",
+      "doi": "10.1007/s13370-026-01509-8",
+      "type": "Q2",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1000
+    },
+    {
+      "title": "A Schauder–Tychonoff fixed-point approach for nonlinear Lévy driven reaction–diffusion systems",
+      "authors": [
+        "Erika Hausenblas",
+        "Michael A. Högele",
+        "Kistosil Fahim"
+      ],
+      "journal": "Stochastics",
+      "year": 2026,
+      "volume": "98",
+      "issue": "5",
+      "pages": "730-777",
+      "doi": "10.1080/17442508.2025.2605337",
+      "type": "Q1",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1001
+    },
+    {
+      "title": "Application of Predictive Control Model on Flow Line Production System in Sugar Factory at Milling Station Using Max-Plus Algebra",
+      "authors": [
+        "Imam Fauzi",
+        "Fatmawati",
+        "Nenik Estuningsih",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Statistics, Optimization & Information Computing",
+      "year": 2026,
+      "volume": "16",
+      "issue": "6",
+      "pages": "6191-6220",
+      "doi": "10.19139/soic-2310-5070-3920",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "Efficient timing and synchronization are crucial elements in flow-line production systems, as delays in a single processing stage can propagate to subsequent operations. This study applies a Model Predictive Control (MPC) strategy to a sugar factory milling station modeled as a Max-Plus Linear (MPL) system. The main objective is to develop a mathematical representation of the milling production flow and determine feasible input-event time sequences under operational constraints. The 12-station milling production system is represented using constrained Max-Plus algebraic state equations. The MPC formulation is then constructed by incorporating input-spacing constraints, output deadlines, prediction horizons, and control horizons to minimize the makespan while suppressing Work-in-Process (WIP). The model was tested using realistic configurations for processing and transition time parameters. Computational results demonstrate that the MPC-MPL controller successfully generates input-time sequences that satisfy output deadline limits and operational constraints. Compared to the FIFO Baseline method, MPC reduces the makespan by up to ∼ 7.6% and decreases WIP accumulation in buffers/tanks by over 70%. These findings prove the applicability and robustness of the MPC-MPL framework as a structured solution for optimizing production scheduling in sugar milling operations.",
+      "id": 1002
+    },
+    {
+      "title": "Application of Reich-Perov &#120572;-Contractive Mapping in Vector Valued Metric Space",
+      "authors": [
+        "Sunarsini Sunarsini",
+        "Mahmud Yunus",
+        "Subiono Subiono"
+      ],
+      "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
+      "year": 2026,
+      "volume": "11",
+      "issue": "1",
+      "pages": "1187-1201",
+      "doi": "10.18860/cauchy.v11i1.41240",
+      "type": "Nasional",
+      "category": "Analisis",
+      "abstract": "This paper presents two new applications of a fixed point theorem for Reich–Perov α-contractive mappings in vector-valued metric spaces. As a new application, we first demon-strate the existence and uniqueness of a solution to the vector valued Volterra-Fredholm integral equation system. By constructing suitable integral operators, we show that they satisfy the α-contractive Reich-Perov condition. The second application concerns the determination of the fixed point for discrete recursive systems with coupled components, for which the existence of a unique solution is established.",
+      "id": 1003
+    },
+    {
+      "title": "Approximation Properties on a Set Based on Equivalence Relations and Dominance Relations",
+      "authors": [
+        "Dian Winda Setyawati",
+        "Soleha Soleha",
+        "Rinurwati Rinurwati"
+      ],
+      "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
+      "year": 2026,
+      "volume": "11",
+      "issue": "1",
+      "pages": "401-412",
+      "doi": "10.18860/cauchy.v11i1.40603",
+      "type": "Nasional",
+      "category": "Aljabar",
+      "abstract": "An equivalence relation on a set forms equivalence classes so that the concept of approximation is formed on that set (rough set). The concept of approximation on a set is developing very rapidly. Some papers replace the equivalence relation with other relations, one of which is the dominance relation. The symmetry property of the equivalence relation is replaced by the anti-symmetry property so that a dominance relation is formed. This paper reviews several papers related to approximation on a set $w.r.t$ equivalence and dominance relations by describing the approximation properties that hold in both relations in terms of the concept of 3 types of approximation on a set. This paper also provides the approximation properties that hold in the equivalence relation but do not hold in the dominance relations in terms of the concept of 3 types of approximation on a set. The main contribution of this paper is showing that the relationship between the concept of 3 types of approximation on a set $w.r.t$ the equivalence relation and the dominance relation.",
+      "id": 1004
+    },
+    {
+      "title": "ARCH-COMP19 Category Report: Hybrid Systems with Piecewise Constant Dynamics",
+      "authors": [
+        "Goran Frehse",
+        "Alessandro Abate",
+        "Dieky Adzkiya",
+        "Anna Becchi",
+        "Lei Bu",
+        "Alessandro Cimatti",
+        "Mirco Giacobbe",
+        "Alberto Griggio",
+        "Sergio Mover",
+        "Muhammad Syifa'ul Mufid",
+        "Idriss Riouak",
+        "Stefano Tonetta",
+        "Enea Zaffanella"
+      ],
+      "journal": "EPiC Series in Computing",
+      "year": 2026,
+      "volume": "61",
+      "pages": "1--13",
+      "doi": "10.29007/rjwn",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "This report presents the results of a friendly competition for formal verification of continuous and hybrid systems with piecewise constant dynamics. The friendly competition took place as part of the workshop Applied Verification for Continuous and Hybrid Systems (ARCH) in 2019. In this third edition, six tools have been applied to solve five different benchmark problems in the category for piecewise constant dynamics: BACH, Lyse, Hy- COMP, PHAVer/SX, PHAVerLite, and VeriSiMPL. Compared to last year, a new tool has participated (HyCOMP) and PHAVerLite has replaced PHAVer-lite. The result is a snap- shot of the current landscape of tools and the types of benchmarks they are particularly suited for. Due to the diversity of problems, we are not ranking tools, yet the presented results probably provide the most complete assessment of tools for the safety verification of continuous and hybrid systems with piecewise constant dynamics up to this date.",
+      "id": 1005
+    },
+    {
+      "title": "ARCH-COMP20 Category Report: Hybrid Systems with Piecewise Constant Dynamics and Bounded Model Checking",
+      "authors": [
+        "Lei Bu",
+        "Alessandro Abate",
+        "Dieky Adzkiya",
+        "Muhammad Syifa'Ul Mufid",
+        "Rajarshi Ray",
+        "Yuming Wu",
+        "Enea Zaffanella"
+      ],
+      "journal": "EPiC Series in Computing",
+      "year": 2026,
+      "volume": "74",
+      "pages": "1--15",
+      "doi": "10.29007/bhwx",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "This report presents the results of a friendly competition for formal verification of continuous and hybrid systems with piecewise constant dynamics. The friendly competition took place as part of the workshop Applied Verification for Continuous and Hybrid Systems (ARCH) in 2020. In this fourth edition, five tools have been applied to solve six different benchmark problems in the category for piecewise constant dynamics: BACH, PHAVerLite, PHAVer/SX, TROPICAL, and XSpeed. Compared to last year, we combine the HBMC and HPWC categories of ARCH-COMP 2019 to a new category PCDB (hybrid systems with Piecewise Constant bounds on the Dynamics (HPCD) and Bounded model checking (BMC) of HPCD systems). The result is a snapshot of the current landscape of tools and the types of benchmarks they are particularly suited for. Due to the diversity of problems, we are not ranking tools, yet the presented results probably provide the most complete assessment of tools for the safety verification of continuous and hybrid systems with piecewise constant dynamics up to this date.",
+      "id": 1006
+    },
+    {
+      "title": "Best Approximations on Quasi-Cone Metric Spaces",
+      "authors": [
+        "Kistosil Fahim",
+        "Ahmad Hisbu Zakiyudin",
+        "Nur Millatul Af-Idah",
+        "Felix Lyanto Setiawan",
+        "Ririana Annisatul Lathifah",
+        "Nur Izzah Nurdin",
+        "Tantri Tarisma"
+      ],
+      "journal": "European Journal of Pure and Applied Mathematics",
+      "year": 2026,
+      "volume": "19",
+      "issue": "1",
+      "pages": "6767",
+      "doi": "10.29020/nybg.ejpam.v19i1.6767",
+      "type": "Q1",
+      "category": "Analisis",
+      "abstract": "This paper focuses on the best approximation in quasi-cone metric spaces, a combination of quasi-metrics and cone metrics, which generalizes the notion of distance by allowing it to take values in an ordered Banach space. We explore the fundamental properties of best approximations in this setting, such as the best approximation sets and the Chebyshev sets.",
+      "id": 1007
+    },
+    {
+      "title": "Controllability and observability of linear q-state space systems",
+      "authors": [
+        "Dzaky Muhammad",
+        "Kistosil Fahim",
+        "Mahmud Yunus",
+        "Sunarsini Sunarsini"
+      ],
+      "journal": "International Journal of Dynamics and Control",
+      "year": 2026,
+      "volume": "14",
+      "issue": "6",
+      "doi": "10.1007/s40435-026-02137-7",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1008
+    },
+    {
+      "title": "Deadlock Verification of the Room Allocation Workflow in an EHR System Using UPPAAL",
+      "authors": [
+        "Acep Taryana",
+        "Dieky Adzkiya",
+        "Muhammad Syifa’ul Mufid",
+        "Imam Mukhlash"
+      ],
+      "journal": "Computers, Materials & Continua",
+      "year": 2026,
+      "volume": "89",
+      "issue": "1",
+      "pages": "1-10",
+      "doi": "10.32604/cmc.2026.082012",
+      "type": "Q2",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1009
+    },
+    {
+      "title": "Nonlocal-Adjacency Metric Dimension of Graphs",
+      "authors": [
+        "Rinurwati Rinurwati",
+        "Falda Isna Andini",
+        "Syaima Shafa Az Zahra",
+        "Soleha Soleha",
+        "Dian Winda Setyawati",
+        "Komar Baihaqi",
+        "Iis Herisman"
+      ],
+      "journal": "Journal of the Indonesian Mathematical Society",
+      "year": 2026,
+      "volume": "32",
+      "issue": "1",
+      "pages": "1842",
+      "doi": "10.22342/jims.v32i1.1842",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "Let $ T = \\{t_1, t_2, \\ldots, t_k\\} \\subseteq V(G)$ be an ordered subset of the vertex set of a graph G, and let $u \\in V(G)$ be a vertex in G. The adjacency metric representation of vertex u with respect to the set T is the k-vector $r_A(u \\mid T ) = (d_A(u, t_1), d_A(u, t_2), \\ldots, d_A(u, t_k))$. The set T is called a nonlocal-adjacency metric resolving set of the graph G if $r_A(u \\mid T ) \\ne r_A(w \\mid T )$ for every pair of vertices $u, v \\in G$ with u not adjacent to v. The minimum cardinality of a nonlocal-adjacency metric resolving set of G is called the nonlocal-adjacency metric dimension of G, denoted by $dim_{Anl}(G)$. In this paper, we present graphs obtained from the degree corona product of two graphs. The degree corona product of graphs G and H, denoted by $G \\odot_{\\deg} H$, is the graph constructed by taking a graph G and $\\sum_{i=1}^{|V(G)|} \\deg(v_i)$ copies $H_{ij}$ of graph H, and then connecting every vertex $v_i \\in V(G)$ to all vertices in $H_{ij}$ for every $j \\in \\{1, 2, \\ldots, \\deg(v_i)\\}$ and $i \\in \\{1, 2, \\ldots, |V(G)|\\}$. Furthermore, we determine and analyze the nonlocal-adjacency metric dimension of basic graphs $G_b \\in \\{P_n, C_n\\}$, centered graphs $G_c \\in \\{K_n, S_n, K_1 + P_n, K_1 + C_n, K_m + \\overline{K_n}\\}$, and the degree corona product graphs $G_c \\odot_{\\deg} K_1$. In addition, we provide upper bounds, characterizations of the nonlocal-adjacency metric dimension of graphs, and examples of applications of this concept.",
+      "id": 1010
+    },
+    {
+      "title": "On the maxmin-ω eigenspaces and their over-approximation by zones",
+      "authors": [
+        "Muhammad Syifa'ul Mufid",
+        "Ebrahim Patel",
+        "Sergeĭ Sergeev"
+      ],
+      "journal": "Linear Algebra and its Applications",
+      "year": 2026,
+      "volume": "744",
+      "pages": "1-29",
+      "doi": "10.1016/j.laa.2026.04.030",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1011
+    },
+    {
+      "title": "OPTIMAL CONTROL USING QUADRATIC-QUADRATIC REGULATOR (QQR) FOR MATHEMATICAL MODEL OF CATTLE FOOT AND MOUTH DISEASE (FMD)",
+      "authors": [
+        "Fadilah Akbar",
+        "Mardlijah Mardlijah",
+        "Mahmud Yunus"
+      ],
+      "journal": "BAREKENG: Jurnal Ilmu Matematika dan Terapan",
+      "year": 2026,
+      "volume": "20",
+      "issue": "3",
+      "pages": "2427-2446",
+      "doi": "10.30598/barekengvol20iss3pp2427-2446",
+      "type": "Nasional",
+      "category": "Terapan",
+      "abstract": "Foot and Mouth Disease (FMD), a prevalent disease among cattle in East Java, poses a serious threat to the livestock industry in the Province, Indonesia. Based on field observations, Revifr, the foot-and-mouth disease (FMD) virus, can disseminate via the air, direct contact, and carriers, resulting in decreased appetite and severe bleeding due to toenail loss from infected cattle. It is inevitable that losses will be incurred in the economic and food sectors due to the significant number of cattle that have perished as a result of this FMD infection outbreak. A mathematical model based on the SEIR (Susceptible, Exposed, Infected, and Recovered) model was developed to formulate an optimal strategy for mitigating the impact of FMD outbreaks. The analysis indicates that the model meets the well-posed criteria, thereby validating its use. The control design is presented as the vaccination and treatment of cattle using the Quadratic-Quadratic Regulator (QQR) method, a development of the Linear Quadratic Regulator (LQR). The results of the control design indicate that the optimal vaccination strategy should be administered to 45.93% of susceptible cattle, while treatment should be provided to 32.74% of infected cattle. The simulation results indicate that the QQR method is more optimal for managing FMD outbreaks in cattle. This is evident in its lower performance and cost, as well as its faster containment time when compared to the LQR method.",
+      "id": 1012
+    },
+    {
+      "title": "Quantum Integer Wavelet Transform Via Lifting Scheme Over Min-Max-Plus Algebra",
+      "authors": [
+        "Mohamad Ilham Dwi Firmansyah",
+        "Mahmud Yunus",
+        "Subiono"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2026,
+      "volume": "3238",
+      "issue": "1",
+      "pages": "012044",
+      "doi": "10.1088/1742-6596/3238/1/012044",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "Abstract A novel framework for quantum integer wavelet transforms over min–max–plus algebra, termed the QMMPLS-Wavelet, is proposed. This approach extends the advantages of integer-based wavelet transforms into the quantum domain by integrating quantum arithmetic operators derived from the Quantum Fourier Transform (QFT). A key contribution is the design of a new quantum operator capable of comparing three integers, which explicitly produces quantum states representing both minimum and maximum values. This operator is further combined with quantum full addition and subtraction to implement the predict and update steps in the lifting scheme. In addition, quantum circuits are developed for the decomposition (analysis) and reconstruction (synthesis) processes of the QMMPLS-Wavelet Type MaxLS. Complexity analysis shows efficiency in terms of the number of quantum gates, delay time, garbage output, and ancilla qubits, where the overall quantum complexity is O ( n 2 ) based on the number of quantum gates employed. The findings confirm the potential of the QMMPLS-Wavelet as an efficient quantum framework for signal processing while opening new avenues for the development of quantum algorithms based on max-plus algebra.",
+      "id": 1013
+    },
+    {
+      "title": "Wong-Zakai approximation for Landau-Lifshitz-Gilbert equation with anisotropy energy driven by geometric rough paths",
+      "authors": [
+        "Kistosil Fahim",
+        "Debopriya Mukherjee",
+        "Erika Hausenblas"
+      ],
+      "journal": "Journal of Mathematical Analysis and Applications",
+      "year": 2026,
+      "volume": "553",
+      "issue": "2",
+      "pages": "129885",
+      "doi": "10.1016/j.jmaa.2025.129885",
+      "type": "Q2",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1014
+    },
+    {
+      "title": "Classification of Diabetic Patients Using a Network Representation of Their Metabolism",
+      "authors": [
+        "Ari Kusumastuti",
+        "Mohammad Isa Irawan",
+        "Kistosil Fahim"
+      ],
+      "journal": "IEEE Journal of Biomedical and Health Informatics",
+      "year": 2025,
+      "volume": "29",
+      "issue": "12",
+      "pages": "9181-9194",
+      "doi": "10.1109/jbhi.2025.3584067",
+      "type": "Q2",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1015
+    },
+    {
+      "title": "Disordered discrete-time quantum walk over max-plus algebra",
+      "authors": [
+        "Mohamad Ilham Dwi Firmansyah",
+        "Muhammad Syifa’ul Mufid",
+        "Subiono",
+        "Bijan Davvaz"
+      ],
+      "journal": "Discrete Event Dynamic Systems",
+      "year": 2025,
+      "volume": "35",
+      "issue": "1",
+      "pages": "1-21",
+      "doi": "10.1007/s10626-025-00409-6",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1016
+    },
+    {
+      "title": "Energy of Intuitionistic Fuzzy Soft Set for Multi-criteria Decision-Making",
+      "authors": [
+        "Qonita Qurratu Aini",
+        "Imam Mukhlash",
+        "Fatia Fatimah",
+        "Dian Winda Setyawati"
+      ],
+      "journal": "Lecture Notes in Networks and Systems",
+      "year": 2025,
+      "pages": "399-406",
+      "doi": "10.1007/978-3-031-97985-9_44",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1017
+    },
+    {
+      "title": "Global Trends and Thematic Evolution of Machine Learning in Breast Cancer Research",
+      "authors": [
+        "Dian Yuliati",
+        "Mohammad Isa Irawan",
+        "Muhammad Syifa'ul Mufid"
+      ],
+      "journal": "2025 International Conference on Artificial Intelligence, Blockchain, Cloud Computing, and Data Analytics (ICoABCD)",
+      "year": 2025,
+      "pages": "1-7",
+      "doi": "10.1109/icoabcd67551.2025.11470725",
+      "type": "Konferensi",
+      "category": "Pembelajaran",
+      "abstract": "",
+      "id": 1018
+    },
+    {
+      "title": "Identify Solutions to Systems of Linear Latin for Square Equations over Maxmin-Ï‰",
+      "authors": [
+        "Nilatul 'Azizah",
+        "Muhammad Syifa'ul Mufid"
+      ],
+      "journal": "Jambura Journal of Mathematics",
+      "year": 2025,
+      "volume": "7",
+      "issue": "1",
+      "pages": "64-70",
+      "doi": "10.37905/jjom.v7i1.30278",
+      "type": "Nasional",
+      "category": "Aljabar",
+      "abstract": "Maxmin-\\omega algebra is a mathematical system that generalizes maxmin algebra by introducing the parameter \\omega (0 \\omega \\leq 1), which regulates the algebraic operations to enhance its applicability in optimization and decision-making processes. When \\omega=1, the system corresponds to the max operation, whereas for \\omega approaching 0, it behaves like the min operation. This research investigates the solution characteristics of a linear equation system in maxmin-\\omega algebra, specifically A \\otimes_{\\omega} \\textbf{x} = \\textbf{b}, where A is a Latin square matrix. Understanding these solutions is crucial for determining the conditions of existence and uniqueness, which will ultimately influence the development of more efficient solution methods for various applications. Furthermore, the study analyzes the impact of the value of \\omega and the matrix permutation structure on the solutions of the system. This study employs an analytical approach utilizing maxmin-\\omega algebra theory to determine solution existence and assess the impact of \\omega variations in linear equations with Latin square matrices. The results reveal that the solution existence heavily depends on the composition of matrix A and the vector \\textbf{b}. We show that in specific cases where the matrix \\( A \\) is a Latin square and the vector \\( \\mathbf{b} \\) satisfies certain constraints, the system has a unique solution in both the max-plus (\\(\\omega = 1\\)) and min-plus (\\(\\omega = \\frac{1}{n}\\)) approaches. Moreover, column permutations of A do not affect the existence of solutions. However, row and element permutations alter the system structure, meaning solutions are not always guaranteed.",
+      "id": 1019
+    },
+    {
+      "title": "Modified of Roots Finding Algorithm of High Degree Polynomials",
+      "authors": [
+        "Bandung Arry Sanjoyo",
+        "Mahmud Yunus",
+        "Nurul Hidayat"
+      ],
+      "journal": "CAUCHY: Jurnal Matematika Murni dan Aplikasi",
+      "year": 2025,
+      "volume": "10",
+      "issue": "2",
+      "pages": "1324-1348",
+      "doi": "10.18860/cauchy.v10i2.37278",
+      "type": "Nasional",
+      "category": "Analisis",
+      "abstract": "Although the Durand-Kerner method is widely used across various fields of computer science, especially in numerical computing, it continues to encounter challenges in locating roots of high-degree polynomials, such as issues with accuracies of roots of the polynomial zeros. Our initial tests and observations on several methods for finding polynomial roots revealed that the roots' accuracy starts to degrade noticeably for polynomials where the degree exceeds 10. Based on considerations of algebraic concepts involving polynomial vector spaces, we introduce an improvement of the Durand-Kerner algorithm aimed at improving root precision. This approach includes targeted refinements in coefficient evaluation, identification of root types, and iterative polishing techniques. We also conducted a comparative evaluation to assess its effectiveness against the original Durand Kerner method and MATLAB's roots() function. Overall, the enhanced algorithm delivers superior accuracy for complex roots—particularly in cases involving multiple zero or integer roots—outperforming both benchmarks, but its execution time increases substantially with polynomial degree.",
+      "id": 1020
+    },
+    {
+      "title": "Net laplacian spectra of signed wheel graph",
+      "authors": [
+        "Tantri Tarisma",
+        "Rinurwati Rinurwati",
+        "Ririana Annisatul",
+        "Nur Izzah Nurdin",
+        "Nur Millatul"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2025,
+      "volume": "3372",
+      "pages": "020002",
+      "doi": "10.1063/5.0302148",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1021
+    },
+    {
+      "title": "Optimisation of Multi-Agent Based Medical Diagnosis with Adaptive Particle Swarm and Firefly Algorithm in Healthcare Sector",
+      "authors": [
+        "Mochamad Misbachul Munir Ardy",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Engineering Headway",
+      "year": 2025,
+      "volume": "29",
+      "pages": "33-40",
+      "doi": "10.4028/p-q9npkh",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "This study develops a multi-agent medical diagnosis system using Adaptive Particle Swarm Optimization (APSO) and Firefly Algorithm (FA) for healthcare applications. The primary objective of this research is to enhance the precision and efficacy of medical diagnosis by leveraging the collective computational capacity of multi-agent systems. The system has been developed to address the inherent complexity of large and diverse medical datasets, thereby facilitating more accurate and rapid diagnosis recommendations. The primary case study in this research focuses on the diagnosis of diabetes. Adaptive Particle Swarm Optimization (APSO) is a meta-heuristic algorithm that has been shown to improve the performance of agents in a system, facilitating dynamic adaptation to changing data and environmental conditions. Concurrently, the Firefly Algorithm (FA) is employed to enhance the capacity to identify optimal solutions, emulating the natural behavior of fireflies. It is hypothesized that the integration of these two algorithms will overcome the shortcomings of each method when used separately. The findings indicated that the implementation of a multi-agent system utilizing APSO and FA resulted in a significant enhancement in performance when compared to conventional methodologies. The accuracy of diagnoses increased by up to 15%. The system's efficacy was assessed through the implementation of standard medical datasets, yielding promising results. These findings suggest that the system possesses considerable potential for implementation in authentic medical practice settings. This research paves the way for further development in the integration of artificial intelligence technologies in the healthcare field, particularly in medical decision support systems. Consequently, it is anticipated to effectuate a favorable transformation in the quality of healthcare on a global scale.",
+      "id": 1022
+    },
+    {
+      "title": "Pemanfaatan Teknologi Informasi dan Kecerdasan Buatan dalam Pengajaran Matematika MGMP SMA/MA Kabupaten Sidoarjo",
+      "authors": [
+        "Sunarsini Sunarsini",
+        "Subiono Subiono",
+        "Mahmud Yunus",
+        "Rinurwati Rinurwati",
+        "Komar Baihaqi",
+        "Sadjidon Sadjidon",
+        "Wahyu Fistia Doctorina",
+        "Iis Herisman"
+      ],
+      "journal": "Sewagati",
+      "year": 2025,
+      "volume": "9",
+      "issue": "4",
+      "pages": "873-884",
+      "doi": "10.12962/j26139960.v9i4.2323",
+      "type": "Nasional",
+      "category": "Pembelajaran",
+      "abstract": "Salah satu program kerja dari Musyawarah Guru Mata Pelajaran (MGMP) Matematika SMA/MA Kabupaten Sidoarjo Jawa Timur adalah pelatihan untuk guru-guru. Tim Pengabdian Kepada Masyarakat (ABMAS) dari Departemen Matematika ITS memberikan pelatihan, yaitu pemanfaatan teknologi informasi dan kecerdasan buatan dalam proses pembelajaran matematika, khususnya penggunaan Google Colab dan ChatGPT sebagai alat untuk memecahkan permasalahan/penyelesaian soal-soal Olimpiade Matematika dan Ujian Tulis Berbasis Komputer (UTBK). Kegiatan pelatihan ini telah disepakati dengan jadwal mengikuti program dari MGMP Matematika SMA/MA yang diadakan pada tanggal 5 dan 12 Februari 2024 dengan tempat pelaksanaan di SMAN 2 Sidoarjo Jawa Timur. Dalam sesi pelatihan, peserta diberikan materi mengenai teknik analisis dan visualisasi data matematika menggunakan Google Colab, serta cara menggunakan ChatGPT untuk memberikan umpan balik dan penjelasan konsep yang kompleks secara efektif. Melalui pendekatan interaktif dan praktis, pelatihan ini diharapkan dapat memberdayakan guru-guru untuk mengoptimalkan metode pengajaran mereka, sehingga mampu meningkatkan pemahaman siswa terhadap materi yang diajarkan. Target luaran dari pelatihan ini dapat tercapai dengan membuat modul sebagai sarana dalam pembelajaran dan mentransfer pada anak didiknya dengan baik sehingga berdampak positif pada kualitas pendidikan matematika di Kabupaten Sidoarjo.",
+      "id": 1023
+    },
+    {
+      "title": "Quantum Integer Wavelet Transform over Max-Plus Algebra",
+      "authors": [
+        "Mohamad Ilham Dwi Firmansyah",
+        "Mahmud Yunus",
+        "Subiono"
+      ],
+      "journal": "International Journal of Applied and Computational Mathematics",
+      "year": 2025,
+      "volume": "11",
+      "issue": "4",
+      "doi": "10.1007/s40819-025-01951-5",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1024
+    },
+    {
+      "title": "Stieltjes Limits in Continuous Function Spaces",
+      "authors": [
+        "Moch. Alifuddin",
+        "Mahmud Yunus",
+        "Mohamad Ilham Dwi Firmansyah",
+        "Indra Cahya Ramdani"
+      ],
+      "journal": "European Journal of Pure and Applied Mathematics",
+      "year": 2025,
+      "volume": "18",
+      "issue": "2",
+      "pages": "5909",
+      "doi": "10.29020/nybg.ejpam.v18i2.5909",
+      "type": "Q1",
+      "category": "Analisis",
+      "abstract": "The concept of limits in calculus was first discovered by Sir Isaac Newton and Gottfried Wilhelm Leibniz in the late 17th century. Both developed calculus with different but complementary approaches and notations. The Stieltjes limit is a generalization of the conventional limit, where the limiter is a function. This study defines the limit and Stieltjes limit on function-valued operators, which are bounded operators whose limiters are continuous functions. To support this definition, we first introduce the concepts of neighborhoods, continuous function operators, increasing operators, strictly increasing operators, decreasing operators, strictly decreasing operators, and their respective limits in function-valued operators. The results of this study reveal the necessary conditions and properties of limits and Stieltjes limits on function-valued operators, which share similarities with limits and Stieltjes limits in real-valued functions. These findings broaden our understanding of limit concepts in a more general context and provide new insights into operator analysis.",
+      "id": 1025
+    },
+    {
+      "title": "The $$q$$-Analogue of the Haar Wavelet Transform: A Novel Approach to Image Denoising",
+      "authors": [
+        "Kistosil Fahim",
+        "Dzaky Muhammad",
+        "Mahmud Yunus",
+        "Sunarsini"
+      ],
+      "journal": "International Journal of Applied and Computational Mathematics",
+      "year": 2025,
+      "volume": "11",
+      "issue": "2",
+      "doi": "10.1007/s40819-025-01858-1",
+      "type": "Q1",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1026
+    },
+    {
+      "title": "Timed concurrent system modeling and verification of home care plan",
+      "authors": [
+        "Acep Taryana",
+        "Dieky Adzkiya",
+        "Muhammad Syifa'ul Mufid",
+        "Imam Mukhlash"
+      ],
+      "journal": "International Journal of Electrical and Computer Engineering (IJECE)",
+      "year": 2025,
+      "volume": "15",
+      "issue": "1",
+      "pages": "870",
+      "doi": "10.11591/ijece.v15i1.pp870-882",
+      "type": "Q2",
+      "category": "Terapan",
+      "abstract": "A home care plan (HCP) can be integrated with an electronic medical records (EMR) system, serving as an example of a real-time system with concurrent processes. To ensure effective operation, HCPs must be free of software bugs. In this paper, we explore the modeling and verification of HCPs from the perspective of scheduling data operationalization. Specifically, we investigate how patients can obtain home services while preventing scheduling conflicts in the context of limited resources. Our goal is to develop and verify robust models for this purpose. We employ formalism to construct and validate the model, following these steps: i) develop requirements and specifications; ii) create a model with concurrent processes using timed automata; and iii) verify the model using UPPAAL tools. Our study focuses on HCP implementation at a regional general hospital in Banyumas District, Central Java, Indonesia. The results include models and specifications based on timed automata and timed computation tree logic (TCTL). We successfully verified a concurrent model that utilizes synchronized counter variables and a sender-receiver approach to analyze collision constraints arising from the synchronization of patient and resource plans.",
+      "id": 1027
+    },
+    {
+      "title": "A cryptography using lifting scheme integer wavelet transform over min-max-plus algebra",
+      "authors": [
+        "Mahmud Yunus",
+        "Mohamad Ilham Dwi Firmansyah",
+        "Subiono"
+      ],
+      "journal": "Kybernetika",
+      "year": 2024,
+      "pages": "576-602",
+      "doi": "10.14736/kyb-2024-5-0576",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1028
+    },
+    {
+      "title": "ASSESSING FOREST COVER CHANGE DETECTION AND CARBON STOCK IN EAST JAVA USING GIS",
+      "authors": [
+        "Wahyu Fistia Doctorina"
+      ],
+      "journal": "International Journal of GEOMATE",
+      "year": 2024,
+      "volume": "27",
+      "issue": "122",
+      "doi": "10.21660/2024.122.4243",
+      "type": "Q2",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1029
+    },
+    {
+      "title": "Control design of discrete-time unicycle model using satisfiability modulo theory",
+      "authors": [
+        "Dieky Adzkiya",
+        "Muhammad Syifa'ul Mufid",
+        "Febrianti Silviana Saputri",
+        "Alessandro Abate"
+      ],
+      "journal": "Systems Science & Control Engineering",
+      "year": 2024,
+      "volume": "12",
+      "issue": "1",
+      "doi": "10.1080/21642583.2024.2316166",
+      "type": "Q2",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1030
+    },
+    {
+      "title": "LTL Model Checking for Verification of Electronic Medical Record (EMR) Design",
+      "authors": [
+        "Acep Taryana",
+        "Dieky Adzkiya",
+        "Muhammad Syifa’ul Mufid",
+        "Imam Mukhlash",
+        "Alessandro Abate"
+      ],
+      "journal": "Springer Proceedings in Mathematics & Statistics",
+      "year": 2024,
+      "pages": "283-297",
+      "doi": "10.1007/978-981-97-2136-8_21",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1031
+    },
+    {
+      "title": "Multiplicative Sum Nano Zagreb Index of Various 2-Power Corona Graphs",
+      "authors": [
+        "Rinurwati",
+        "M. C. Fansury",
+        "A. H. G. K. Saefulloh",
+        "T. I. Haryadi"
+      ],
+      "journal": "Springer Proceedings in Mathematics & Statistics",
+      "year": 2024,
+      "pages": "417-432",
+      "doi": "10.1007/978-981-97-2136-8_29",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1032
+    },
+    {
+      "title": "Near-Generalized Approximations in Groups Based on a Set-Valued Mapping",
+      "authors": [
+        "Dian Winda Setyawati",
+        "Subiono Subiono",
+        "Davvaz Bijan"
+      ],
+      "journal": "INTERNATIONAL JOURNAL of FUZZY LOGIC and INTELLIGENT SYSTEMS",
+      "year": 2024,
+      "volume": "24",
+      "issue": "2",
+      "pages": "125-140",
+      "doi": "10.5391/ijfis.2024.24.2.125",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1033
+    },
+    {
+      "title": "Neutrosophic Soft Set for Forecasting Indonesian Bond Yields",
+      "authors": [
+        "Qonita Qurratu Aini",
+        "Imam Mukhlash",
+        "Kistosil Fahim",
+        "Jasmir",
+        "Fatia Fatimah"
+      ],
+      "journal": "Lecture Notes in Networks and Systems",
+      "year": 2024,
+      "pages": "690-698",
+      "doi": "10.1007/978-3-031-67192-0_77",
+      "type": "Konferensi",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1034
+    },
+    {
+      "title": "Nonlocal Edge Metric Dimension on Corona Multiproduct Graphs",
+      "authors": [
+        "Rinurwati",
+        "D. W. Setyawati",
+        "Soleha",
+        "I. Herisman",
+        "K. Baihaqi",
+        "Sadjidon",
+        "T. I. Haryadi"
+      ],
+      "journal": "Springer Proceedings in Mathematics & Statistics",
+      "year": 2024,
+      "pages": "353-360",
+      "doi": "10.1007/978-981-97-2136-8_25",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1035
+    },
+    {
+      "title": "Quantum K-Nearest Neighbors for Object Recognition",
+      "authors": [
+        "Ahmad Zaki Al Muntazhar",
+        "Dwi Ratna Sulistyaningrum",
+        "Subiono"
+      ],
+      "journal": "Springer Proceedings in Mathematics & Statistics",
+      "year": 2024,
+      "pages": "135-147",
+      "doi": "10.1007/978-981-97-2136-8_11",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1036
+    },
+    {
+      "title": "Solving linear equations over maxmin-ω systems",
+      "authors": [
+        "Muhammad Syifa'ul Mufid",
+        "Ebrahim Patel",
+        "Sergeĭ Sergeev"
+      ],
+      "journal": "Linear Algebra and its Applications",
+      "year": 2024,
+      "volume": "681",
+      "pages": "21-46",
+      "doi": "10.1016/j.laa.2023.10.012",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1037
+    },
+    {
+      "title": "The complement bimetric-dimension of corona graphs",
+      "authors": [
+        "Rinurwati",
+        "Jafna Kamalia Sundusia",
+        "Tri Irvan Haryadi",
+        "Fadillah Dian Maharani"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2024,
+      "volume": "3049",
+      "pages": "020029",
+      "doi": "10.1063/5.0193917",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1038
+    },
+    {
+      "title": "The complement-edge dimension of corona graphs",
+      "authors": [
+        "Rinurwati",
+        "Nirmala Mega Rosyidah"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2024,
+      "volume": "3049",
+      "pages": "020028",
+      "doi": "10.1063/5.0193916",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1039
+    },
+    {
+      "title": "Application of near approximations in Cayley graphs",
+      "authors": [
+        "Dian Winda Setyawati",
+        "Soleha",
+        "Subiono",
+        "Imam Mukhlash",
+        "Rinurwati",
+        "Bijan Davvaz"
+      ],
+      "journal": "Discrete Mathematics, Algorithms and Applications",
+      "year": 2023,
+      "volume": "15",
+      "issue": "08",
+      "doi": "10.1142/s1793830922501804",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "In this paper, we study near approximations in Cayley graphs, which are an extended study of rough approximations in Cayley graphs by using more than one equivalence relations. Furthermore, we introduce the notion of a near edge Cayley graphs, expanded to the near vertex pseudo-Cayley graphs and near pseudo-Cayley graphs. Some theorems dealing with the properties discussed are derived. We illustrate some examples especially in cyclic groups for simplification in graphs visualization.",
+      "id": 1040
+    },
+    {
+      "title": "Control Design of Autonomous Cars Using Satisfiability Modulo Theory",
+      "authors": [
+        "Megasepti Nur Hidayati",
+        "Febrianti Silviana Saputri",
+        "Muhammad Syifa’Ul Mufid",
+        "Dieky Adzkiya"
+      ],
+      "journal": "2023 International Conference on Advanced Mechatronics, Intelligent Manufacture and Industrial Automation (ICAMIMIA)",
+      "year": 2023,
+      "pages": "679-684",
+      "doi": "10.1109/icamimia60881.2023.10427890",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1041
+    },
+    {
+      "title": "Decentralized static output feedback controller design for linear interconnected systems",
+      "authors": [
+        "Helisyah Nur Fadhilah",
+        "Dieky Adzkiya",
+        "Didik Khusnul Arif",
+        "Guisheng Zhai"
+      ],
+      "journal": "International Journal of Applied Mathematics and Computer Science",
+      "year": 2023,
+      "volume": "33",
+      "issue": "1",
+      "doi": "10.34768/amcs-2023-0007",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1042
+    },
+    {
+      "title": "Estimating the Values of Malaria Spread Model Using the Ensemble Kalman Filter Method",
+      "authors": [
+        "Rina Safitria",
+        "Didik Khusnul Arif",
+        "Fatmawati",
+        "Muhammad Syifa'ul Mufid"
+      ],
+      "journal": "2023 1st International Conference on Advanced Engineering and Technologies (ICONNIC)",
+      "year": 2023,
+      "pages": "328-333",
+      "doi": "10.1109/iconnic59854.2023.10468007",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1043
+    },
+    {
+      "title": "Hierarchical Structure of Semi-double Track Railway Line Using Supervisory Control Petri Net",
+      "authors": [
+        "Tri Utomo",
+        "Subiono",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Advances in Physics Research",
+      "year": 2023,
+      "pages": "54-60",
+      "doi": "10.2991/978-94-6463-138-8_6",
+      "type": "Q2",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1044
+    },
+    {
+      "title": "Interpolation polynomials associated to linear recurrences",
+      "authors": [
+        "MUHAMMAD SYIFA'UL MUFID",
+        "LASZLO SZALAY"
+      ],
+      "journal": "Turkish Journal of Mathematics",
+      "year": 2023,
+      "volume": "47",
+      "issue": "7",
+      "pages": "1932-1943",
+      "doi": "10.55730/1300-0098.3473",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "Assume that $(G_n)_{n\\in\\mathbb{Z}}$ is an arbitrary real linear recurrence of order $k$. In this paper, we examine the classical question of polynomial interpolation, where the basic points are given by $(t,G_t)$ ($n_0\\le t\\le n_1$). The main result is an explicit formula depends on the explicit formula of $G_n$ and on the finite difference sequence of a specific sequence. It makes it possible to study the interpolation polynomials essentially by the zeros of the characteristic polynomial of $(G_n)$. During the investigations, we developed certain formulae related to the finite differences.",
+      "id": 1045
+    },
+    {
+      "title": "Konvergensi Barisan dan Kelengkapan pada Ruang Metrik Parsial Rectangular",
+      "authors": [
+        "Mohamad Ilham Dwi Firmansyah",
+        "Erna Apriliani",
+        "Mahmud Yunus"
+      ],
+      "journal": "Limits: Journal of Mathematics and Its Applications",
+      "year": 2023,
+      "volume": "20",
+      "issue": "1",
+      "pages": "1",
+      "doi": "10.12962/limits.v20i1.6376",
+      "type": "Nasional",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1046
+    },
+    {
+      "title": "Prediction of Yields Fluctuations on Indonesian Government Bonds Using Classification Model Based on Rough Sets and Fuzzy Rough Sets",
+      "authors": [
+        "Dewi Safitri",
+        "Imam Mukhlash",
+        "Dian Winda Setyawati",
+        "Winda Aprianti"
+      ],
+      "journal": "2023 1st International Conference on Advanced Engineering and Technologies (ICONNIC)",
+      "year": 2023,
+      "pages": "334-338",
+      "doi": "10.1109/iconnic59854.2023.10467977",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1047
+    },
+    {
+      "title": "Projection Onto Convex Sets Approach to Solve Homogeneous Self Dual Model of Portfolio Optimization",
+      "authors": [
+        "Subchan Subchan",
+        "Makoto Yamashita",
+        "Alvian Alif Hidayatullah",
+        "Sena Safarina",
+        "Mahmud Yunus"
+      ],
+      "journal": "2023 International Conference on Advanced Mechatronics, Intelligent Manufacture and Industrial Automation (ICAMIMIA)",
+      "year": 2023,
+      "pages": "667-672",
+      "doi": "10.1109/icamimia60881.2023.10427974",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1048
+    },
+    {
+      "title": "2022 Index IEEE Transactions on Automatic Control Vol. 67",
+      "authors": [],
+      "journal": "IEEE Transactions on Automatic Control",
+      "year": 2022,
+      "volume": "67",
+      "issue": "12",
+      "pages": "6993-7100",
+      "doi": "10.1109/tac.2022.3229202",
+      "type": "Q1",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1049
+    },
+    {
+      "title": "A cryptographic algorithm using wavelet transforms over max-plus algebra",
+      "authors": [
+        "Subiono",
+        "Joko Cahyono",
+        "Dieky Adzkiya",
+        "Bijan Davvaz"
+      ],
+      "journal": "Journal of King Saud University - Computer and Information Sciences",
+      "year": 2022,
+      "volume": "34",
+      "issue": "3",
+      "pages": "627-635",
+      "doi": "10.1016/j.jksuci.2020.02.004",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1050
+    },
+    {
+      "title": "An event-driven approach for resources planning in distributed power generation systems",
+      "authors": [
+        "Dierli M.R. Maschio",
+        "Bruno Duarte",
+        "André E. Lazzaretti",
+        "Jean-Marc S. Lafay",
+        "Dieky Adzkiya",
+        "Jean Patric da Costa",
+        "Marcelo Teixeira"
+      ],
+      "journal": "International Journal of Electrical Power & Energy Systems",
+      "year": 2022,
+      "volume": "137",
+      "pages": "107768",
+      "doi": "10.1016/j.ijepes.2021.107768",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1051
+    },
+    {
+      "title": "Computation of near approximations in groups with respect to the normal subgroups",
+      "authors": [
+        "Soleha",
+        "Subiono"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2022,
+      "volume": "2641",
+      "pages": "020008",
+      "doi": "10.1063/5.0115770",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1052
+    },
+    {
+      "title": "COVID-19 Predictions Using Regression Growth Model in Ireland and Israel",
+      "authors": [
+        "Wasim Raza",
+        "Dieky Adzkiya",
+        "Subchan Subchan",
+        "Saba Mehmood"
+      ],
+      "journal": "JTAM (Jurnal Teori dan Aplikasi Matematika)",
+      "year": 2022,
+      "volume": "6",
+      "issue": "4",
+      "pages": "1047",
+      "doi": "10.31764/jtam.v6i4.10944",
+      "type": "Nasional",
+      "category": "Terapan",
+      "abstract": "The World Health Organization (WHO) asserted the recently discovered severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), also known as COVID-19, a pandemic on March 11, 2020. Since the genesis and growth mechanisms of this virus are unclear and impossible to detect, there are still many uncertainties concerning it and no vaccination or effective treatment. The main goal is to halt its global spread. This paper employed a regression growth model with an extended Weibull function on the dynamics of COVID-19 to make predictions about its spread. Our findings demonstrate the viability of using this model to forecast the spread of the virus. Using a logistic growth regression model, the note tabulates the COVID-19-related final epidemic sizes for a few sites, including Ireland and Israel.",
+      "id": 1053
+    },
+    {
+      "title": "Decentralized Observer-based Controller Design for Linear Interconnected Systems",
+      "authors": [
+        "Helisyah Nur Fadhilah",
+        "Mardlijah",
+        "Didik Khusnul Arif",
+        "Guisheng Zhai",
+        "Dieky Adzkiya"
+      ],
+      "journal": "2022 International Seminar on Intelligent Technology and Its Applications (ISITIA)",
+      "year": 2022,
+      "pages": "250-255",
+      "doi": "10.1109/isitia56226.2022.9855281",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1054
+    },
+    {
+      "title": "Estimation of closed hotels and restaurants in Jakarta as impact of corona virus disease spread using adaptive neuro fuzzy inference system",
+      "authors": [
+        "Mohamad Yusak Anshori",
+        "Teay Shawyun",
+        "Dennis V. Madrigal",
+        "Dinita Rahmalia",
+        "Fajar Annas Susanto",
+        "Teguh Herlambang",
+        "Dieky Adzkiya"
+      ],
+      "journal": "IAES International Journal of Artificial Intelligence (IJ-AI)",
+      "year": 2022,
+      "volume": "11",
+      "issue": "2",
+      "pages": "462",
+      "doi": "10.11591/ijai.v11.i2.pp462-472",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "Corona virus disease (COVID-19) have become a world health problem because they have attacked many people worldwide. Because this virus has spread massively in almost all countries, including Indonesia, the Indonesian government made some policies and rules to close down the hotels and restaurants to avoid the spread of COVID-19. Because of that, estimation of the number of closed down restaurants and hotels in Jakarta is vital for avoiding COVID-19 spreads further to other people, either domestic or foreign. In this paper, the adaptive neuro-fuzzy inference system (ANFIS) is chosen as the estimation method. In estimating the number of closed restaurants and hotels using ANFIS, supporting variables such as the amount of casualties in Jakarta, the amount of casualties in Indonesia, and the amount of casualties in the world is required. As a result, ANFIS can estimate the amount of closed down restaurants and hotels approaching the target. The simulations are organized by partitioning the dataset into two parts: data of (80%) and data of testing (20%). According to ANFIS simulations, ANFIS can estimate the number of closed down restaurants and hotels in training data with optimal RMSE equals 0.5324 and testing data with optimal RMSE equals 5.3198.",
+      "id": 1055
+    },
+    {
+      "title": "Estimation of water momentum and propeller velocity in bow thruster model of autonomous surface vehicle using modified Kalman filter",
+      "authors": [
+        "Hendro Nurhadi",
+        "Mayga Kiki",
+        "Dieky Adzkiya",
+        "Teguh Herlambang"
+      ],
+      "journal": "International Journal of Electrical and Computer Engineering (IJECE)",
+      "year": 2022,
+      "volume": "12",
+      "issue": "6",
+      "pages": "5988",
+      "doi": "10.11591/ijece.v12i6.pp5988-5997",
+      "type": "Q2",
+      "category": "Terapan",
+      "abstract": "<span lang=\"EN-US\">Autonomous surface vehicle (ASV) is a vehicle in the form of an unmanned on-water surface vessel that can move automatically. As such, an automatic control system is essentially required. The bow thruster system functions as a propulsion control device in its operations. In this research, the water momentum and propeller velocity were estimated based on the dynamic bow thruster model. The estimation methods used is the Kalman filter (KF) and ensemble Kalman filter (EnKF). There are two scenarios: tunnel thruster condition and open-bladed thruster condition. The estimation results in the tunnel thruster condition showed that the root mean square error (RMSE) by the EnKF method was relatively smaller, that is, 0.7920 and 0.1352, while the estimation results in the open-bladed thruster condition showed that the RMSE by the KF method was relatively smaller, that is, 1.9957 and 2.0609.</span>",
+      "id": 1056
+    },
+    {
+      "title": "Fixed point theorems for two self-mappings with new contractive conditions in cone metric spaces",
+      "authors": [
+        "Sunarsini",
+        "E. Apriliani",
+        "M. Yunus"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2022,
+      "volume": "2641",
+      "pages": "020007",
+      "doi": "10.1063/5.0117975",
+      "type": "Konferensi",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1057
+    },
+    {
+      "title": "Magic and Antimagic Decomposition of Amalgamation of Cycles",
+      "authors": [
+        "Sigit Pancahayani",
+        "Annisa Rahmita Soemarsono",
+        "Dieky Adzkiya",
+        "Musyarofah"
+      ],
+      "journal": "Advances in Computer Science Research",
+      "year": 2022,
+      "volume": "96",
+      "doi": "10.2991/acsr.k.220202.011",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1058
+    },
+    {
+      "title": "Magnetohydrodynamic Effects in Mixed Convection Viscoelastic Fluid Flow at Lower Stagnation Point on a Sliced Sphere",
+      "authors": [
+        "Basuki Widodo",
+        "Tunjung Eviloka",
+        "Chairul Imron",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Springer Proceedings in Physics",
+      "year": 2022,
+      "pages": "197-211",
+      "doi": "10.1007/978-981-16-8903-1_20",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1059
+    },
+    {
+      "title": "Magnetohydrodynamics nano fluid flows through a vertical porous cylinder",
+      "authors": [
+        "Basuki Widodo",
+        "Isnainatul Mayagrafinda",
+        "Dieky Adzkiya"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2022,
+      "volume": "2641",
+      "pages": "030003",
+      "doi": "10.1063/5.0131704",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1060
+    },
+    {
+      "title": "MAGNETOHYDRODYNAMICS NANOFERRO FLUID FLOWS PASSING THROUGH A MAGNETIC POROUS SPHERE UNDER THERMAL RADIATION EFFECT",
+      "authors": [
+        "Basuki Widodo",
+        "Eirene Juwita Ningtyas Pamela",
+        "Dieky Adzkiya",
+        "Chairul Imron",
+        "Tri Rahayuningsih"
+      ],
+      "journal": "BAREKENG: Jurnal Ilmu Matematika dan Terapan",
+      "year": 2022,
+      "volume": "16",
+      "issue": "4",
+      "pages": "1303-1312",
+      "doi": "10.30598/barekengvol16iss4pp1303-1312",
+      "type": "Nasional",
+      "category": "Aljabar",
+      "abstract": "In the application of thermonuclear reactor cooling, temperature regulation relies on experiments based on practical experience. Therefore, the accuracy of this temperature setting is operator-dependent. So it is necessary to develop a mathematical model to solve these problems. The dimensional mathematical model therefore is generated using the conservation laws of mass, momentum, and energy. The dimensional mathematical model is further transformed into non-dimensional mathematical model by using non-dimensional variables. The non-dimensional mathematical model is simplified using the similarity equation by utilizing the stream function. The model obtained is a system of nonlinear ordinary differential equations. This system of equations is then solved using an implicit numerical method using Keller-Box scheme. This Keller-Box method has high accuracy and is more efficient. The numerical simulation results show that the velocity profile and temperature profile decrease as the magnetic parameter, porosity parameter, and the Prandtl number increases, respectively. Meanwhile, when the radiation parameter increases, the temperature profile also increases, but the radiation parameter does not affect the velocity profile.",
+      "id": 1061
+    },
+    {
+      "title": "On T-rough groups",
+      "authors": [
+        "Dian Winda Setyawati",
+        "Subiono"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2022,
+      "volume": "2641",
+      "pages": "020005",
+      "doi": "10.1063/5.0118156",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1062
+    },
+    {
+      "title": "Preface: 7th International Conference on Mathematics – Pure, Applied and Computation",
+      "authors": [],
+      "journal": "AIP Conference Proceedings",
+      "year": 2022,
+      "volume": "2641",
+      "pages": "010001",
+      "doi": "10.1063/12.0012435",
+      "type": "Konferensi",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1063
+    },
+    {
+      "title": "Profil Mikrorotasi dan Temperatur Aliran Magnetohidrodinamik Fluida Mikrokutub pada Bola Bermagnet",
+      "authors": [
+        "Mufatin Fauziyah",
+        "Basuki Widodo",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Square : Journal of Mathematics and Mathematics Education",
+      "year": 2022,
+      "volume": "4",
+      "issue": "1",
+      "pages": "1-7",
+      "doi": "10.21580/square.2022.4.1.9480",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "Fluida mikrokutub adalah fluida dengan struktur mikro, yang terdiri dari partikel kaku yang berorientasi secara acak pada media kental yang memiliki kemampuan mikrorotasi. Penelitian ini difokuskan pada profil mikrorotasi dan temperatur aliran magnetohidrodinamik fluida mikrokutub pada bola bermagnet. Model dari permasalahan dibangun persamaan dimensional yang terdiri dari persamaan kontinuitas, persamaan momentum, persamaan momentum angular, dan persamaan energi. Model berdimensi tersebut ditransformasikan ke model tak berdimensi menggunakan variabel tak berdimensi. Selanjutnya model tak berdimensi diubah menjadi persamaan similaritas dengan menggunakan variabel similaritas. Persamaan similaritas diselesaikan secara numerik menggunakan metode beda hingga dengan skema implisit Euler. Hasil simulasi menunjukkan temperatur fluida naik seiring dengan meningkatnya parameter bahan mikrokutub. Sebaliknya, temperatur semakin turun dengan bertambahnya bilangan Prandtl. Profil mikrorotasi turun saat parameter bahan mikrokutub lebih besar sampai titik tertentu, kemudian berbalik semakin naik. Profil mikrorotasi semakin meningkat seiring dengan bertambahnya bilangan Prandtl.",
+      "id": 1064
+    },
+    {
+      "title": "SMT-Based Reachability Analysis of High Dimensional Interval Max-Plus Linear Systems",
+      "authors": [
+        "Muhammad Syifaaul Mufid",
+        "Dieky Adzkiya",
+        "Alessandro Abate"
+      ],
+      "journal": "IEEE Transactions on Automatic Control",
+      "year": 2022,
+      "volume": "67",
+      "issue": "6",
+      "pages": "2700-2714",
+      "doi": "10.1109/tac.2021.3090525",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1065
+    },
+    {
+      "title": "Some approximation results for mild solutions of stochastic fractional order evolution equations driven by Gaussian noise",
+      "authors": [
+        "K. Fahim",
+        "E. Hausenblas",
+        "M. Kovács"
+      ],
+      "journal": "Stochastics and Partial Differential Equations: Analysis and Computations",
+      "year": 2022,
+      "volume": "11",
+      "issue": "3",
+      "pages": "1044-1088",
+      "doi": "10.1007/s40072-022-00250-0",
+      "type": "Q1",
+      "category": "Analisis",
+      "abstract": "Abstract We investigate the quality of space approximation of a class of stochastic integral equations of convolution type with Gaussian noise. Such equations arise, for example, when considering mild solutions of stochastic fractional order partial differential equations but also when considering mild solutions of classical stochastic partial differential equations. The key requirement for the equations is a smoothing property of the deterministic evolution operator which is typical in parabolic type problems. We show that if one has access to nonsmooth data estimates for the deterministic error operator together with its derivative of a space discretization procedure, then one obtains error estimates in pathwise Hölder norms with rates that can be read off the deterministic error rates. We illustrate the main result by considering a class of stochastic fractional order partial differential equations and space approximations performed by spectral Galerkin methods and finite elements. We also improve an existing result on the stochastic heat equation.",
+      "id": 1066
+    },
+    {
+      "title": "The complement bi-metric dimension of graphs",
+      "authors": [
+        "Jafna Kamalia Sundusia",
+        "Rinurwati"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2022,
+      "volume": "2641",
+      "pages": "020010",
+      "doi": "10.1063/5.0131825",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1067
+    },
+    {
+      "title": "The complement edge metric dimension of graphs",
+      "authors": [
+        "Nirmala Mega Rosyidah",
+        "Rinurwati"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2022,
+      "volume": "2641",
+      "pages": "020009",
+      "doi": "10.1063/5.0131823",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1068
+    },
+    {
+      "title": "A PARTICLE FILTER FOR NONLINEAR FILTERING WITH L\\'EVY JUMPS",
+      "authors": [
+        "E. Hausenblas",
+        "K. Fahim",
+        "P.W. Fernando"
+      ],
+      "journal": "International Journal of Apllied Mathematics",
+      "year": 2021,
+      "volume": "34",
+      "issue": "5",
+      "doi": "10.12732/ijam.v34i5.1",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1069
+    },
+    {
+      "title": "Bounds for metric dimensions of generalized neighborhood corona graphs",
+      "authors": [
+        "Rinurwati",
+        "S.E. Setiawan",
+        "Slamin"
+      ],
+      "journal": "Heliyon",
+      "year": 2021,
+      "volume": "7",
+      "issue": "7",
+      "pages": "e07433",
+      "doi": "10.1016/j.heliyon.2021.e07433",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1070
+    },
+    {
+      "title": "Common closed neighbourhood prime labeling",
+      "authors": [
+        "Rinurwati",
+        "A S Alfiyani"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2021,
+      "volume": "1836",
+      "issue": "1",
+      "pages": "012009",
+      "doi": "10.1088/1742-6596/1836/1/012009",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "Abstract Let G = ( V G ,E G ) be a connected graph of order n. A bijectiong: V G → {1,2,3,… ,n } is said to be prime labeling if for each two distinct vertices a,b ∈V c which a is adjacent to b, gcd(g(a),g(b)) = 1. A graph that satisfies the prime labeling is called a prime graph. Graph G is a neighbourhood prime graphif there is a bijection g: V G → {1,2,3, …,n} so that for each vertex a £ V G with deg(a) > 1, gcd{g(b): b £ N(a)} = 1. Graphs that have neighbourhood-prime labeling are called neighbourhood prime graphs. In this paper, we introduce a new variant of labelingas a development of prime labeling and neighbourhood prime labeling called common-closed-neighbourhood prime labeling. A bijection g: V G → {1,2,3, …,n} is said to be common closed neighbourhood prime labeling if for each two distinct vertices a,b ∈ V G which a is adjacent to b, gcd { g(c) : c ∈ N [ a,b ]} = 1, where N [ a,b ] = N [ a ] ∩ N [ b ]. A common-closed-neighbourhood prime graph is a graph that satisfies the common closed neighborhood prime labeling. Also, we studied an algorithm for some graphs which admits common closed neighbourhood prime labeling.",
+      "id": 1071
+    },
+    {
+      "title": "CONDITIONS ON UNIQUENESS OF LIMIT POINT AND COMPLETENESS IN CONE POLYGONAL METRIC SPACES",
+      "authors": [
+        "Sie, Evan Setiawan",
+        "Mahmud Yunus"
+      ],
+      "journal": "Journal of Fundamental Mathematics and Applications (JFMA)",
+      "year": 2021,
+      "volume": "4",
+      "issue": "1",
+      "pages": "133-138",
+      "doi": "10.14710/jfma.v4i1.10653",
+      "type": "Q1",
+      "category": "Analisis",
+      "abstract": "This paper discusses cone polygonal metric spaces. We analyze some characteristics derived from convergence and Cauchyness of sequences. Our result consists of some conditions on uniqueness of limit point and completeness in cone polygonal metric spaces.",
+      "id": 1072
+    },
+    {
+      "title": "Control design of motion of Autonomous Underwater Vehicle (AUV) with Active Ballast using Sliding Mode Control",
+      "authors": [
+        "Mardlijah",
+        "A Chandra",
+        "D Adzkiya"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2021,
+      "volume": "1821",
+      "issue": "1",
+      "pages": "012056",
+      "doi": "10.1088/1742-6596/1821/1/012056",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "Abstract Autonomous Underwater Vehicle (AUV) is an unmanned submarine that is currently being developed. In this research, a sliding mode controller will be designed to adjust the following motion of an AUV: surge, heave and yaw. We developed a mathematical model for an AUV with active ballast at a certain depth. The results showed that the hitting time for surge, heave, yaw motions is less than 12.7 seconds, 9.8 seconds and 6.9 seconds, respectively. Steady state error on surge, heave and yaw motion is less than 0.0003%, 0.0005% and 0.0003%. Finally, overshoot of the response of each motion is 0%.",
+      "id": 1073
+    },
+    {
+      "title": "Edge metric dimensions of neighbourhood corona graph containing dominant vertices",
+      "authors": [
+        "N M Rosyidah",
+        "Rinurwati"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2021,
+      "volume": "1821",
+      "issue": "1",
+      "pages": "012017",
+      "doi": "10.1088/1742-6596/1821/1/012017",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "Abstract Connected graph G = ( V ( G ), E ( G )) with V ( G ) = {υ 1 , υ 2 ,..υ n } and a graph H and an ordered set Z = { z 1 , z 2 ,…, z k } £ V ( G ) are given. The set Z , for which the representations of every two distinct edges e 1 , e 2 £ E ( G ) with respect to Z are distinct, is called edge resolving set. The edge resolving set with minimum cardinality is called edge metric basis for G, its cardinality is called edge metric dimension of G, and is denoted by e d im( G ). Let H 1 , H 2 ,…, H n be copies of graph H . The neighbourhood corona between G and H , G * H , is obtained by taking G and | V ( G )| copies of H, then making all vertices in the i th copy of H adjacent to all neighbours of v i £ V ( G ), with i £ { 1, 2,…, n }. In this paper, we determine and analyze edge metric dimensions of neighbourhood corona between G and H, edim( G * H ), where G is a graph containing dominant vertices, that is G £ { K n , S n , F n , W n } and is graph k 1 .",
+      "id": 1074
+    },
+    {
+      "title": "Energy Optimization on Wireless-networked Control Systems (W-NCSs) Using Linear Quadratic Gaussian (LQG)",
+      "authors": [
+        "Subchan Subchan",
+        "Zuhair Zuhair",
+        "Tahiyatul Asfihani",
+        "Dieky Adzkiya",
+        "Seungkeun Kim"
+      ],
+      "journal": "International Journal of Control, Automation and Systems",
+      "year": 2021,
+      "volume": "19",
+      "issue": "12",
+      "pages": "3853-3861",
+      "doi": "10.1007/s12555-020-0724-y",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1075
+    },
+    {
+      "title": "Fixed point theorems under Rhoades and Reich contractive conditions in complete cone metric spaces",
+      "authors": [
+        "Sunarsini",
+        "E Apriliani",
+        "M Yunus"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2021,
+      "volume": "1821",
+      "issue": "1",
+      "pages": "012003",
+      "doi": "10.1088/1742-6596/1821/1/012003",
+      "type": "Konferensi",
+      "category": "Analisis",
+      "abstract": "Abstract One of the extended metric space concepts is a cone metric space. The cone metric space was first proposed by Guang and Xian in 2007. In their research, they introduced Banach fixed point theorems in complete cone metric space, namely by analogizing the fixed point theorems in complete metric space. They add normal properties to the cone set. However, Rezapour in 2008 refuted Banach fixed point theorems in cone metric space by eliminating normal properties of the cone set. For this reason, we will investigate the existence and uniqueness of Rhoades and Reich contractive mappings in cone metric space by referring to the research of Guang and Rezapour.",
+      "id": 1076
+    },
+    {
+      "title": "Himpunan Fuzzy dan Rough Sets",
+      "authors": [
+        "Bijan Davvaz",
+        "Imam Mukhlash",
+        "Soleha Soleha"
+      ],
+      "journal": "Limits: Journal of Mathematics and Its Applications",
+      "year": 2021,
+      "volume": "18",
+      "issue": "1",
+      "pages": "79",
+      "doi": "10.12962/limits.v18i1.7705",
+      "type": "Nasional",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1077
+    },
+    {
+      "title": "Magnetohydrodynamic Effects in Mixed Convection Copper-Water Nano Fluid Flow at Lower Stagnation Point on a Sliced Sphere",
+      "authors": [
+        "Basuki Widodo",
+        "Adhi Surya Nugraha",
+        "Dieky Adzkiya",
+        "Mohd Zuki Salleh"
+      ],
+      "journal": "CFD Letters",
+      "year": 2021,
+      "volume": "13",
+      "issue": "12",
+      "pages": "21-31",
+      "doi": "10.37934/cfdl.13.12.2131",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "The study of simulation and applications of mathematics in fluid dynamics continues to grow along with the development of computer science and technology. One of them is Magnetohydrodynamics (MHD) which is closely related to its implementation in engineering and industry. And given the importance of magnetic fluid flow has attracted researchers to study and explore its benefits and uses in the industrial field, especially in convective flow and heat transfer processes. This paper therefore considers mathematical modeling on mixed convection MHD viscous fluid flow on the lower stagnation point of a magnetic sliced sphere. The study began with transforming the governing equations which are in dimensional partial differential equations to non-dimensional ordinary differential equations by using the similarity variable. The resulting similarity equations are then solved by the Keller-Box scheme. The characteristics and effects of the Prandtl number, the sliced angle, the magnetic parameter, and the mixed convection parameter are analyzed and discussed. The results depicted that the uniform magnetic field produced by Lorentz force and slicing on the sphere act as determining factors for the trend of nano fluid movement and controlling the cooling rate of the sphere surface. In addition, the viscosity depends on the copper particle volume fraction.",
+      "id": 1078
+    },
+    {
+      "title": "Metric and edge-metric dimensions of bobble-neighbourhood-corona graphs",
+      "authors": [
+        "Rinurwati",
+        "R E Nabila"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2021,
+      "volume": "1836",
+      "issue": "1",
+      "pages": "012010",
+      "doi": "10.1088/1742-6596/1836/1/012010",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "Abstract Resolving set in a graphG =(V(G), E(G)) is an ordered subset W of V(G) such that every vertex in V(G) has distinct representation with respect to W. Resolving set of G of minimum cardinality is called basis of G .Cardinality of basis of G is called metric dimension of G , dim(G). An ordered set W is called edge resolving set of G if every edge in E(G) has distinct edge-representation with respect to W. Edge-resolving sets in a graph Gof minimum cardinality is called edge-metric basis of G. Cardinality of edge-basis of G is called as edge-metric dimension of G, edim(G). Neighbourhood corona of G and H, G*H, is agraph obtained by taking graph G and |V (G)| graph H i with H i i = 1,2 ,…, |7(G)| is copy of H, then all vertices in H¡ are connected with neighbouring vertex of vertex v¡ in V (G). In this paper, we determine and analyse metric and edge-metric dimension of bobble-neighbourhood-corona, that is metric and edge-metric dimension of neighbourhood-corona of G and H, G*H, with H is trivial graph K 1 , and G £ {C n ,K n }.",
+      "id": 1079
+    },
+    {
+      "title": "Modelling and Verification of Cash Withdrawal Transaction in Automated Teller Machine Using Timed Automata",
+      "authors": [
+        "Ari Ramadhana Hendrawan",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2021,
+      "volume": "1821",
+      "issue": "1",
+      "pages": "012031",
+      "doi": "10.1088/1742-6596/1821/1/012031",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "Abstract This study was conducted to verify a system of Automated Teller Machine (ATM) which is a facility provided by a bank. Various transactions can be done by using ATM, including cash withdrawal, payment, and transfer. However, in spite of its function, ATM can also be a target of crime such as cash robbery and frauds. Therefore, the correctness of ATM and its security is essential and for that reason, formal verification is needed. Formal verification is a technique to ensure the model of a system to satisfy a certain specification. ATM has a time variable on its system. Therefore, timed automata can be used as a model of ATM. In this paper, an algorithm is constructed based on the ATM cash withdrawal steps. Next, we construct a timed automaton model and design nine specifications. Then, timed automaton were verified against these nine specifications using UPPAAL. From the verification results, it can be concluded that the security of the ATM system is guaranteed.",
+      "id": 1080
+    },
+    {
+      "title": "Modified Kalman filter-based model predictive control for ship heading control with probabilistic constraints",
+      "authors": [
+        "Subchan Subchan",
+        "Ahmad Maulana Syafii",
+        "Tahiyatul Asfihani",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Systems Science & Control Engineering",
+      "year": 2021,
+      "volume": "9",
+      "issue": "1",
+      "pages": "109-116",
+      "doi": "10.1080/21642583.2021.1873870",
+      "type": "Q2",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1081
+    },
+    {
+      "title": "Motion Control Design and Analysis of UR5 Collaborative Robots Using Fuzzy Logic Control (FLC) Method",
+      "authors": [
+        "Megasepti Nur Hidayati",
+        "Dieky Adzkiya",
+        "Hendro Nurhadi"
+      ],
+      "journal": "2021 International Conference on Advanced Mechatronics, Intelligent Manufacture and Industrial Automation (ICAMIMIA)",
+      "year": 2021,
+      "pages": "162-167",
+      "doi": "10.1109/icamimia54022.2021.9807732",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1082
+    },
+    {
+      "title": "Motion Control Design and Analysis of UR5 Collaborative Robots Using Proportional Integral Derivative (PID) Method",
+      "authors": [
+        "Slati Wahyuningtri",
+        "Dieky Adzkiya",
+        "Hendro Nurhadi"
+      ],
+      "journal": "2021 International Conference on Advanced Mechatronics, Intelligent Manufacture and Industrial Automation (ICAMIMIA)",
+      "year": 2021,
+      "pages": "157-161",
+      "doi": "10.1109/icamimia54022.2021.9807805",
+      "type": "Konferensi",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1083
+    },
+    {
+      "title": "Near Approximations in Modules",
+      "authors": [
+        "Bijan Davvaz",
+        "Dian Winda Setyawati",
+        "Soleha",
+        "Imam Mukhlash",
+        "Subiono"
+      ],
+      "journal": "Foundations of Computing and Decision Sciences",
+      "year": 2021,
+      "volume": "46",
+      "issue": "4",
+      "pages": "319-337",
+      "doi": "10.2478/fcds-2021-0020",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "Abstract Rough set theory is a mathematical approach to imperfect knowledge. The near set approach leads to partitions of ensembles of sample objects with measurable information content and an approach to feature selection. In this paper, we apply the previous results of Bagirmaz [Appl. Algebra Engrg. Comm. Comput., 30(4) (2019) 285-29] and [Davvaz et al., Near approximations in rings. AAECC (2020). https://doi.org/10.1007/s00200-020-00421-3 ] to module theory. We introduce the notion of near approximations in a module over a ring, which is an extended notion of a rough approximations in a module presented in [B. Davvaz and M. Mahdavipour, Roughness in modules, Information Sciences, 176 (2006) 3658-3674]. Then we define the lower and upper near submodules and investigate their properties.",
+      "id": 1084
+    },
+    {
+      "title": "On local metric dimensions of m-neighbourhood corona graphs",
+      "authors": [
+        "Rinurwati",
+        "S Wahyudi",
+        "Darmaji",
+        "R E Nabila"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2021,
+      "volume": "1872",
+      "issue": "1",
+      "pages": "012012",
+      "doi": "10.1088/1742-6596/1872/1/012012",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "Abstract For a nontrivial connected graph G , let V G be a vertex set { v 1 , v 2 , …, v n }, J be an index set {1,2, …, n }, and H be any graph. Representation r(x|Z) of a vertex x in V G with respect to an ordered subset Z = { z 1 , z 2 , …, z k } of V G is k -tuple ( d G ( x, z 1 ), d G ( x, z 2 ), …, d G ( x, z k )), with d G ( x, Z j ) is distance from x to z j for every j in J . If each of two adjacent vertices in V G has different representation, then Z is the local resolving set for G . Local base for G is resolving set Z with minimum number of vertices. Cardinality of base of G , is called the local metric dimension for G , dim l ( G ). For a positive integer m , an m -neighbourhood-corona of G and H, G * mH , is obtained by taking G and as many as | V G | graph mH j , where j ∈ {1, 2, …, | V G |} and H j is the j th copy of the graph H , then making each vertex on the mH j graph adjacent to the neighbours of vertex v j in G . This article provides the exact values and characteristics of the local metric dimensions of the graphs generated from the m- neighbourhood-corona operations of G and H graphs, dim l ( G * mH ), with G ∈ { P n , C n , K n , K s,t ; with s + t = n ≥2, and s and t be a positive integer number, and W n } and H=K 1 and their proofs. We gave dim l ( K n * mK 1 ) = n – 1, and dim l ( C n *mK 1 ) = 2; for odd n . Furthermore, dim l ( G*mK 1 ) = 1 if only if G ∈ { P n , C n for even n, K s , t ; s + t = n ≥ 2}. For a graph operating result W n , we gave dim l ( W n *mK 1 ) = n - 4, n ≥ 7.",
+      "id": 1085
+    },
+    {
+      "title": "Sliding Mode Control for Autonomous Vehicle Systems",
+      "authors": [
+        "Azizah Wahyantika",
+        "Dieky Adzkiya",
+        "Hendro Nurhadi"
+      ],
+      "journal": "2021 International Conference on Advanced Mechatronics, Intelligent Manufacture and Industrial Automation (ICAMIMIA)",
+      "year": 2021,
+      "pages": "177-181",
+      "doi": "10.1109/icamimia54022.2021.9807695",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1086
+    },
+    {
+      "title": "The Domination number of 2-neighbourhood-corona graphs",
+      "authors": [
+        "Darmaji",
+        "Rinurwati",
+        "S Wahyudi"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2021,
+      "volume": "1821",
+      "issue": "1",
+      "pages": "012011",
+      "doi": "10.1088/1742-6596/1821/1/012011",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "Abstract Given a simple graph G. Vertex set of G is V, and edge set of G is E. Domination set, denoted by S, that is subset of V such that every vertex in V which is not element of S has distance one to S. The least number of the elements of S is the domination number of the graph G, that is ϒ(G). Let G 1 and G 2 be a simple graph. G 1 has n 1 vertices, and has m 1 edges. G 2 has n 2 vertices, and has m 2 edges. We defined an operator called neighbourhood corona, denoted by a star ‘*’. Graph G 1 *G 2 is a new graph obtained by making ni copies of second graph and for each i make connecting all vertices in i-th copy of second graph G2 to neighbours of v i = 1, 2, …, n. Furthermore, new graph 2-neighbourhood corona G 1 *2G 2 , has n 1 copies of G 2 and for each i make connecting to all vertices of i th copy of G 2 to neighbours of v i , i = 1, 2, …, n. In this research, we determined ϒ(Gi*2G 2 ) where G 1 is a complete graph Kn or Cycle C n , and G 2 is K 1 or P 2 . Furthermore, we determined ϒ(G 1 *mG 2 ) due to domination number of complete graph K n and cycle C n . Since ϒ(K n ) = 1 then ϒ (K n *mK 1 ) = 1 + m. Furthermore, ϒ(K n *mP 2 ) = 1 + m. Since ϒ ( C n ) = [ n 3 ] then ϒ ( C n * m K 1 ) = [ n 3 ] + [ n 3 ] m = [ n 3 ] ( 1 + m ) = ϒ ( C n ) ( 1 + m ) . Furthermore, ϒ ( C n * m P 2 ) = [ n 3 ] + [ n 3 ] m = [ n 3 ] ( 1 + m ) = ϒ ( C n ) ( 1 + m ) .",
+      "id": 1087
+    },
+    {
+      "title": "The extension of step-N signatures",
+      "authors": [
+        "Kistosil FAHIM"
+      ],
+      "journal": "TURKISH JOURNAL OF MATHEMATICS",
+      "year": 2021,
+      "volume": "45",
+      "issue": "3",
+      "pages": "1345-1367",
+      "doi": "10.3906/mat-2010-82",
+      "type": "Q1",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1088
+    },
+    {
+      "title": "Wong–Zakai Approximation for Landau–Lifshitz–Gilbert Equation Driven by Geometric Rough Paths",
+      "authors": [
+        "Kistosil Fahim",
+        "Erika Hausenblas",
+        "Debopriya Mukherjee"
+      ],
+      "journal": "Applied Mathematics & Optimization",
+      "year": 2021,
+      "volume": "84",
+      "issue": "S2",
+      "pages": "1685-1730",
+      "doi": "10.1007/s00245-021-09808-1",
+      "type": "Q1",
+      "category": "Analisis",
+      "abstract": "Abstract We adapt Lyon’s rough path theory to study Landau–Lifshitz–Gilbert equations (LLGEs) driven by geometric rough paths in one dimension, with non-zero exchange energy only. We convert the LLGEs to a fully nonlinear time-dependent partial differential equation without rough paths term by a suitable transformation. Our point of interest is the regular approximation of the geometric rough path. We investigate the limit equation, the form of the correction term, and its convergence rate in controlled rough path spaces. The key ingredients for constructing the solution and its corresponding convergence results are the Doss–Sussmann transformation, maximal regularity property, and the geometric rough path theory.",
+      "id": 1089
+    },
+    {
+      "title": "Calculus of meet plus hyperalgebra (tropical semihyperrings)",
+      "authors": [
+        "B. Davvaz",
+        "S. Subiono",
+        "M. Al Tahan"
+      ],
+      "journal": "Communications in Algebra",
+      "year": 2020,
+      "volume": "48",
+      "issue": "5",
+      "pages": "2143-2159",
+      "doi": "10.1080/00927872.2019.1710178",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1090
+    },
+    {
+      "title": "Linearization of two-state thruster models",
+      "authors": [
+        "Dieky Adzkiya",
+        "Hendro Nurhadi",
+        "Teguh Herlambang"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2020,
+      "volume": "1490",
+      "issue": "1",
+      "pages": "012057",
+      "doi": "10.1088/1742-6596/1490/1/012057",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "Abstract A thruster is a device used for station keeping, attitude control, in the reaction control system, or long-duration, low-thrust acceleration. Thruster is one of the main components in autonomous surface vehicle. In this paper, we discuss the linearization of two-state thruster model by using the Jacobian method.",
+      "id": 1091
+    },
+    {
+      "title": "Missile Control Design for Moving Target using Model Predictive Control",
+      "authors": [
+        "Tahiyatul Asfihani",
+        "Mirzaq Khoirul Mufidah",
+        "Subchan Subchan",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2020,
+      "volume": "1490",
+      "issue": "1",
+      "pages": "012069",
+      "doi": "10.1088/1742-6596/1490/1/012069",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "Abstract In this paper, Model Predictive Control (MPC) is proposed to control a missile such that the missile reaches the moving target in minimum time. The dynamics of missile is a non-linear model. MPC is applied to linearized missile dynamics. In this study, we conduct some simulations, namely with state constraints and without state constraints. We also observe the influence of weights and prediction horizon to the time needed to reach the target. The simulation results show that the fastest time to reach the target is 20 seconds. This is achieved when the prediction horizon is 10 and the state constraints are present.",
+      "id": 1092
+    },
+    {
+      "title": "Near approximations in rings",
+      "authors": [
+        "Bijan Davvaz",
+        "Soleha",
+        "Dian Winda Setyawati",
+        "Imam Mukhlash",
+        "Rinurwati"
+      ],
+      "journal": "Applicable Algebra in Engineering, Communication and Computing",
+      "year": 2020,
+      "volume": "32",
+      "issue": "6",
+      "pages": "701-721",
+      "doi": "10.1007/s00200-020-00421-3",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1093
+    },
+    {
+      "title": "On spectra of square edge-corona graphs",
+      "authors": [
+        "S R Zulkarnain",
+        "Rinurwati"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2020,
+      "volume": "1538",
+      "issue": "1",
+      "pages": "012012",
+      "doi": "10.1088/1742-6596/1538/1/012012",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "Abstract Given two connected graphs, G and H. The Order and size of Gand H, are u and v, and m and n, respectively. Graph G square edge-corona H , denoted by G ⋄ 2 H and defined as G ⋄ 2 H : = ( G ⋄ H ) ⋄ H , that is a graph obtained from G, the first v -copies of H that is H h , with h ∈ {1,2,…, v ], and the second v (1 + 2n + m )-copies of H that is H hk , with h ∈ {1,2,…, v ] and k ∈ {1,2,…,1 + 2 n + m ] and joining the terminal vertices of e h ∈ E ( G ), with e h = i h j h and i h , j h ∈ V ( G ), to all vertices of H h , and then joining the terminal vertices of e k = r k s k , e k ∈ G ⋄ H, to all vertices of H hk . In this paper, the spectrum of the adjacency, Laplacian, and signless-Laplacian matrices of the graph G ⋄ 2 H will be analyzed further.",
+      "id": 1094
+    },
+    {
+      "title": "Sliding mode control design for autonomous surface vehicle motion under the influence of environmental factor",
+      "authors": [
+        "Hendro Nurhadi",
+        "Erna Apriliani",
+        "Teguh Herlambang",
+        "Dieky Adzkiya"
+      ],
+      "journal": "International Journal of Electrical and Computer Engineering (IJECE)",
+      "year": 2020,
+      "volume": "10",
+      "issue": "5",
+      "pages": "4789",
+      "doi": "10.11591/ijece.v10i5.pp4789-4797",
+      "type": "Q2",
+      "category": "Terapan",
+      "abstract": "Autonomous Surface Vehicle (ASV) is a vehicle that is operated in the water surface without any person in the vehicle. Since there is no person in the ASV, a motion controller is essentially needed. The control system is used to make sure that the water vehicle is moving at the desired speed. In this paper, we use a Touristant ASV with the following specifications: the length is 4 meters, the diameter is 1.625 meters, and the height is 1.027 meters. The main contribution of this paper is applying the Sliding Mode Control system to the Touristant ASV model under the influence of environmental factors. The environmental factors considered in this work are wind speed and wave height. The Touristant ASV model is nonlinear and uses three degree of freedom (DOF), namely surge, sway and yaw. The simulation results show that the performance of the closed-loop system by using the SMC method depends on the environmental factors. If environmental factors are higher, then the resulting error is also higher. The average error difference between those resulted from the simulation without environmental factors and those with the influence of environmental factors is 0.05% for surge, sway and yaw motions.",
+      "id": 1095
+    },
+    {
+      "title": "Sum Nano-Zagreb Index of Some Graph Operations",
+      "authors": [
+        "M C Fansury",
+        "Rinurwati"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2020,
+      "volume": "1490",
+      "issue": "1",
+      "pages": "012040",
+      "doi": "10.1088/1742-6596/1490/1/012040",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "Abstract In this paper, we defined a new invariant graph called Sum Nano-Zagreb index. Sum Nano-Zagreb index is defined by χ α N Z ( G ) = Σ u v ∈ E G ( d 2 ( u ) − d 2 ( v ) ) 1 / 2 . We determined the Sum Nano-Zagreb index of some graph operations, that is Cartesian, join, corona, edge corona and composition.",
+      "id": 1096
+    },
+    {
+      "title": "Symbolic Reachability Analysis of High Dimensional Max-Plus Linear Systems",
+      "authors": [
+        "Muhammad Syifa’ul Mufid",
+        "Dieky Adzkiya",
+        "Alessandro Abate"
+      ],
+      "journal": "IFAC-PapersOnLine",
+      "year": 2020,
+      "volume": "53",
+      "issue": "4",
+      "pages": "459-465",
+      "doi": "10.1016/j.ifacol.2021.04.060",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1097
+    },
+    {
+      "title": "Trajectory Estimation of Autonomous Surface Vehicle Using Extended Kalman Filter",
+      "authors": [
+        "T. Herlambang",
+        "D. Adzkiya",
+        "H. Nurhadi"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2020,
+      "volume": "1538",
+      "pages": "012035",
+      "doi": "10.1088/1742-6596/1538/1/012035",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1098
+    },
+    {
+      "title": "Unsteady magnetohydrodynamics mixed convection flow pass sliced magnetic sphere in nano fluid",
+      "authors": [
+        "O. Safitri",
+        "B. Widodo",
+        "D. Adzkiya",
+        "K. Kamiran"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2020,
+      "volume": "2242",
+      "pages": "030021",
+      "doi": "10.1063/5.0007933",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1099
+    },
+    {
+      "title": "Altitude Control Design of LSU-05 Aircraft Using Abstraction Method",
+      "authors": [
+        "Muhammad Afif Nasrul Anam",
+        "Dieky Adzkiya",
+        "Tahiyatul Asfihani"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1218",
+      "issue": "1",
+      "pages": "012027",
+      "doi": "10.1088/1742-6596/1218/1/012027",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "Abstract LAPAN Surveilance-05 (LSU-05) is a fixed wing type aircraft developed by LAPAN. This aircraft can be used for monitoring and mapping a very wide range of areas. In carrying out operational missions, the aircraft requires reliable control of autopilot to control flying altitudes, thus facilitating and able to support the mission and for aircraft safety. In the design of the control, we apply the abstraction method using software Pessoa. The design of the control with abstraction aims to design the control such that the closed loop system behavior satisfies the specifications in the form of simple temporal logic. In the experiments, we conduct two scenarios. For each scenario, we use different specification and different abstraction parameter.",
+      "id": 1100
+    },
+    {
+      "title": "Bounded Model Checking of Max-Plus Linear Systems via Predicate Abstractions",
+      "authors": [
+        "Muhammad Syifa’ul Mufid",
+        "Dieky Adzkiya",
+        "Alessandro Abate"
+      ],
+      "journal": "Lecture Notes in Computer Science",
+      "year": 2019,
+      "pages": "142-159",
+      "doi": "10.1007/978-3-030-29662-9_9",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1101
+    },
+    {
+      "title": "Centralized and decentralized $H_{\\infty}$ controller design for storey building systems using matrix inequality approach",
+      "authors": [
+        "Helisyah Nur Fadhilah",
+        "Didik Khusnul Arif",
+        "Fatmawati",
+        "Dieky Adzkiya",
+        "Guisheng Zhai"
+      ],
+      "journal": "2019 International Conference on Electrical Engineering and Informatics (ICEEI)",
+      "year": 2019,
+      "pages": "105-110",
+      "doi": "10.1109/iceei47359.2019.8988847",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1102
+    },
+    {
+      "title": "Closed Shop Scheduling Optimisation using Max-Plus Automata",
+      "authors": [
+        "Dian Ayu Merdekawati",
+        "Subiono"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1341",
+      "issue": "4",
+      "pages": "042015",
+      "doi": "10.1088/1742-6596/1341/4/042015",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "Abstract An appropriate scheduling system is needed in manufacturing activities to minimize production time and costs. Flow shop is one type of production flow that widely used in manufacturing. Based on the demand criteria, it has been known as a scheduling problem called closed shop. This scheduling emphasizes the make-to-stock (MTS) which produces a stock. We take the closed shop scheduling case studies from an existing literature and optimize scheduling using max-plus automata optimum. We compare the result with regular scheduling and the previous result in the literature. We show that the result of max-plus automata optimum scheduling are optimum compared than the existing regular scheduling and the existing previous result of the literature.",
+      "id": 1103
+    },
+    {
+      "title": "Design of Sliding Mode Control for Linearized Touristant ASV Model",
+      "authors": [
+        "Dieky Adzkiya",
+        "Hendro Nurhadi",
+        "Teguh Herlambang"
+      ],
+      "journal": "2019 International Conference on Advanced Mechatronics, Intelligent Manufacture and Industrial Automation (ICAMIMIA)",
+      "year": 2019,
+      "pages": "329-333",
+      "doi": "10.1109/icamimia47173.2019.9223397",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1104
+    },
+    {
+      "title": "Development of trigonometric visualization concepts to increase the study motivations of SMK students",
+      "authors": [
+        "Mohammad Isa Irawan",
+        "Imam Mukhlash",
+        "Dieky Adzkiya",
+        "Darmadi",
+        "Sanusi"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1218",
+      "issue": "1",
+      "pages": "012049",
+      "doi": "10.1088/1742-6596/1218/1/012049",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "Abstract The students of SMK Cendekia Madiun are not motivated to learn mathematics especially trigonometry because students do not understand the concepts. The alternative approach offered by the ITS and UNIPMA teams as a form of community service is to develop and apply visualization in learning. Activity implementation methods are adopted from research and development (R&D) methods, namely: initial analysis, development / implementation, and final analysis. The results of the activity addressed that visualization developed is quite effective to increase student’s learning motivation.",
+      "id": 1105
+    },
+    {
+      "title": "Estimation of Hydrodynamic Coefficients using Unscented Kalman Filter and Recursive Least Square",
+      "authors": [
+        "Subchan Subchan",
+        "Rachmat Wahyudi Ismail",
+        "Tahiyatul Asfihani",
+        "Dieky Adzkiya"
+      ],
+      "journal": "2019 IEEE 11th International Workshop on Computational Intelligence and Applications (IWCIA)",
+      "year": 2019,
+      "pages": "9-13",
+      "doi": "10.1109/iwcia47330.2019.8955002",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1106
+    },
+    {
+      "title": "Forecasting of Vannamei Shrimp Production Based on Weather Factors Using Radial Basis Function Neural Network Approach (Case Study: Lamongan District)",
+      "authors": [
+        "M U Albab",
+        "M I Irawan",
+        "D Adzkiya"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1373",
+      "issue": "1",
+      "pages": "012034",
+      "doi": "10.1088/1742-6596/1373/1/012034",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "Abstract One of the economic activity sectors that can be influenced by uncertain weather conditions is aquaculture production. In Lamongan, aquaculture production especially vannamei shrimp is very dependent on the ideal weather conditions. Uncertainty of the weather conditions can cause irregular harvesting to the production of vannamei shrimp. These trend changes can have an impact on the activities of production supply chain, namely the fulfillment of the entry quota of vannamei shrimp production from agents or distributors to exporters of vannamei shrimp to meet market demand. This marketing result can increase the original income of Lamongan area. To find out the development of the trend required a forecasting process and appropriate classification based on past data using artificial neural networks. One structure of artificial neural networks that can be predicting and classifying is a radial basis function neural network (RBFNN). The structure of RBFNN is trained using K-means clustering and gradient descent method. We use average temperature, average humidity and rainfall each month starting from January 2013 until December 2017 as the actual datasets. From those datasets, the training datasets start from January 2013 until December 2016 and the remaining datasets are used as the testing datasets. Built in the Python program, the test results show that our forecasting and classification had an accuracy level with mean absolute percentage error (MAPE) 16.7%.",
+      "id": 1107
+    },
+    {
+      "title": "Implementation Euler implicit scheme of unsteady magnetohydrodinamic micropolar fluid pass a sphere affected by mixed convection",
+      "authors": [
+        "Basuki Widodo",
+        "Mufatin Fauziyah",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1153",
+      "pages": "012062",
+      "doi": "10.1088/1742-6596/1153/1/012062",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1108
+    },
+    {
+      "title": "Magnetohydrodynamics with Forced Convection in Micropolar Fluid Flows Pass a Magnetic Porous Sphere",
+      "authors": [
+        "Basuki Widodo",
+        "Rahayu Oktavia P",
+        "Nur Asiyah",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1153",
+      "pages": "012061",
+      "doi": "10.1088/1742-6596/1153/1/012061",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1109
+    },
+    {
+      "title": "MHD fluid flow with the effect of mixed convection passing on a magnetic sphere in newtonian nano fluid",
+      "authors": [
+        "Basuki Widodo",
+        "Yolanda Norasia",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1218",
+      "issue": "1",
+      "pages": "012057",
+      "doi": "10.1088/1742-6596/1218/1/012057",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "Abstract This paper considers magneto-hydrodynamics (MHD) fluid flow with the effect of mixed convection passing on a magnetic sphere in nano fluid. Titanium dioxide ( TiO 2 ) is chosen as solid particle in nano fluid. The dimensional governing equations are developed from continuity equation, momentum equation, and energy equation. Furthermore, the dimensional governing equations are transformed into the non-dimensional governing equation by using non-dimensional parameters and variables. Then, the non-dimensional governing equations are transformed into similarity equations using stream function and then solved numerically using implicit finite difference method. The results of numerical solution are obtained using variation of non-dimensional parameters which consist of magnetic parameter, mixed convective parameter, and volume fraction. The numerical results show that the velocity and temperature decrease when magnetic parameter increases. The velocity and temperature increase when mixed convective parameter also increases. Finally, the velocity decreases and temperature increases when volume fraction parameters increase.",
+      "id": 1110
+    },
+    {
+      "title": "Model reduction analysis using Hankel Norm Approximation on discrete-time linear system with the special shape of matrix A",
+      "authors": [
+        "Didik Khusnul Arif",
+        "Dieky Adzkiya",
+        "Mohammad Khoirul Roziq",
+        "Prima Aditya",
+        "Helisyah Nur Fadhilah"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1218",
+      "issue": "1",
+      "pages": "012050",
+      "doi": "10.1088/1742-6596/1218/1/012050",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "Abstract A system can describe real problems that occur in the environment. The system is the result of modeling of real problems. Based on the results of real problem modeling, it often produces a linear system with a special shape of matrix A . In general, to represent the actual conditions of the real problem accurately, a system with a large order is required. While on the other hand, in terms of analysis and computation of the system, it is not desired to have a system with a large order. Therefore, we propose to use a model reduction that produces a system with small orders but without significant errors. One of the commonly used model reduction methods is Hankel Norm Approximation (HNA). In this research, we analyze the process of model reduction with the HNA method in the discrete-time linear system which has special forms of the matrix A . The process of reduction of this model begins with the formulation of the initial system with a special shaped matrix A . Next, we analyze the nature of stability, controllability and observability of the initial system. Then a balanced system is formed and followed by model reduction using HNA. Based on the results of the model reduction simulation using HNA, it was found that the reduced system with HNA has the same performance and properties as the initial system, which is stable, controllable, and observable. Besides that, HNA model reduction is suitable for use at high frequencies and has a fast computation time.",
+      "id": 1111
+    },
+    {
+      "title": "Modified T2FSMC approach for solar panel systems",
+      "authors": [
+        "Mardlijah",
+        "Guisheng Zhai",
+        "Dieky Adzkiya",
+        "Lutfi Mardianto",
+        "Muhammad Ikhwan"
+      ],
+      "journal": "Systems Science & Control Engineering",
+      "year": 2019,
+      "volume": "7",
+      "issue": "1",
+      "pages": "189-197",
+      "doi": "10.1080/21642583.2019.1625080",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1112
+    },
+    {
+      "title": "Numerical investigation on magnetohydrodynamics mixed convection flow past a magnetic sphere",
+      "authors": [
+        "Basuki Widodo",
+        "Lutfi Mardianto",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1153",
+      "pages": "012059",
+      "doi": "10.1088/1742-6596/1153/1/012059",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1113
+    },
+    {
+      "title": "On Some closed operations in threshold graphs",
+      "authors": [
+        "Soleha",
+        "Sie Evan Setiawan",
+        "Amelia Margaretha",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1218",
+      "issue": "1",
+      "pages": "012032",
+      "doi": "10.1088/1742-6596/1218/1/012032",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1114
+    },
+    {
+      "title": "Position estimation of Touristant ASV using ensemble Kalman filter",
+      "authors": [
+        "Hendro Nurhadi",
+        "Teguh Herlambang",
+        "Dieky Adzkiya"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2019,
+      "volume": "2193",
+      "pages": "060006",
+      "doi": "10.1063/1.5138367",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1115
+    },
+    {
+      "title": "Sequences and its properties on type-metric space",
+      "authors": [
+        "Sunarsini",
+        "Mahmud Yunus",
+        "A Dimaz Wisnu",
+        "Sadjidon"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1218",
+      "issue": "1",
+      "pages": "012033",
+      "doi": "10.1088/1742-6596/1218/1/012033",
+      "type": "Konferensi",
+      "category": "Analisis",
+      "abstract": "Abstract In this paper, we generalized concept of metric space, namely the type-metric space. The difference between type-metric with metric is triangular inequalities. We will investigate some properties of the convergent sequence, the Cauchy sequence, the contractive sequence on the type-metric space. Then, we investigate the relationship between the metric space and the type-metric space with an the example. At the end of this paper, we construct a type-metric function on the cone metric space.",
+      "id": 1116
+    },
+    {
+      "title": "Ship Heading Control for Dubins Path Tracking and Collision Avoidance using Model Predictive Control",
+      "authors": [
+        "Dian Kusuma Rahma Putri",
+        "Subchan",
+        "Dieky Adzkiya",
+        "Tahiyatul Asfihani"
+      ],
+      "journal": "2019 International Conference on Information and Communications Technology (ICOIACT)",
+      "year": 2019,
+      "pages": "628-633",
+      "doi": "10.1109/icoiact46704.2019.8938455",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1117
+    },
+    {
+      "title": "Stability and persistence analysis on the epidemic model multiregion multi-patches",
+      "authors": [
+        "Chairul Imron",
+        "Hariyanto",
+        "Mahmud Yunus",
+        "Sentot D. Surjanto",
+        "Nihaya A. C. Dewi"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1218",
+      "issue": "1",
+      "pages": "012035",
+      "doi": "10.1088/1742-6596/1218/1/012035",
+      "type": "Konferensi",
+      "category": "Analisis",
+      "abstract": "Abstract Spread of the virus can also occur between cities, countries and continents including the spread of H1N1 pandemic in 2009, the virus H7N9 that once plagued the plains of China, Virus Ebolla 2014 outbreak in the peninsula mainland West Africa, In this paper Mathematical model is constructed based on Metapopulation in 2 Region are connected by three tracks that do not intersect, therefore displacement individually in each region will not move trajectory, movement of individual populations between the Region is influenced by the density function Kernel Exponential and Laplace so Model Metapopulation shaped Equation System differential Partial-Integral loading the second region, stability and persistence analysis conducted through the basic reproduction number and Lipschitz constant showed that the analysis so that the system can be done through a model of each region’s to subsystem and system stability and persistence of the population affected by the virus and infected susceptible to the limited and quite large.",
+      "id": 1118
+    },
+    {
+      "title": "The Valuation of Deposit Insurance with Risk Using Fourier Transform",
+      "authors": [
+        "Nur Afnia",
+        "Mahmud Yunus",
+        "Endah R. M. Putri"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1373",
+      "issue": "1",
+      "pages": "012033",
+      "doi": "10.1088/1742-6596/1373/1/012033",
+      "type": "Konferensi",
+      "category": "Analisis",
+      "abstract": "Abstract Deposit insurance is a tool to stabilize a banking system. In deposit insurance, the insured risk is the risk of the bank’s failure to fulfill its obligations to the customer because of its revoked license. The application of a flat rate deposit insurance system will lead to moral hazard problems, and cause a banking crisis as the banks get involved to risky activities. To anticipate this, it is necessary to design a deposit insurance premium which calculating the different risk levels of each bank. One method that can be used is Fourier transforms. The purpose of this study is to obtain a deposit insurance with risk premium model from the Black-Scholes Model by using Fourier transform. Based on the simulation results, the research found the value of volatility and interest rate is directly proportional to the value of deposit insurance premiums, as well as the value of debt obligations. The high value of deposit insurance premiums is also influenced by the value of dividends, however the value of insurance premiums has changed insignificantly prior to n period, therefore the value of deposit insurance premiums from zero to n period has changed insignificantly.",
+      "id": 1119
+    },
+    {
+      "title": "Trajectory Estimation of Autonomous Surface Vehicle using Square Root Ensemble Kalman Filter",
+      "authors": [
+        "Hendro Nurhadi",
+        "Teguh Herlambang",
+        "Dieky Adzkiya"
+      ],
+      "journal": "2019 International Conference on Advanced Mechatronics, Intelligent Manufacture and Industrial Automation (ICAMIMIA)",
+      "year": 2019,
+      "pages": "325-328",
+      "doi": "10.1109/icamimia47173.2019.9223354",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1120
+    },
+    {
+      "title": "Valuation risk adjusted deposit insurance on heston model",
+      "authors": [
+        "N Hariati",
+        "M Yunus",
+        "E R M Putri"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2019,
+      "volume": "1397",
+      "issue": "1",
+      "pages": "012078",
+      "doi": "10.1088/1742-6596/1397/1/012078",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "Abstract Deposit insurance is a tool to stabilize the banking system. In managing deposit insurance in Indonesia, deposit insurance agency applies the flat rate premiun system which is the same premium imposition system for each bank without taking into account the different risk levels of each bank. The implementation of the flat rate, it can still cause moral hazard which can trigger the monetary crisis. To anticipate this problem, it is necessary to design a risk adjusted premium. One of method that can be used in determining deposit insurance premium is Fourier transform. In this study, we analyzed analytical solutions to determine risk adjusted deposit insurance premiums on Heston Model by using Fourier transforms. Based on the simulation results, it was found that the amount of volatility caused the value of deposit insurance premiums getting bigger, the smaller value of interest rates so the greater value of deposit insurance premiums. The high value of deposit insurance premiums is also influenced by the value of debt obligations and dividends value.",
+      "id": 1121
+    },
+    {
+      "title": "Abstracted Models for Scheduling of Event-Triggered Control Data Traffic",
+      "authors": [
+        "M. Mazo",
+        "A. Sharifi-Kolarijani",
+        "D. Adzkiya",
+        "C. Hop"
+      ],
+      "journal": "Lecture Notes in Control and Information Sciences",
+      "year": 2018,
+      "pages": "197-217",
+      "doi": "10.1007/978-3-319-78449-6_10",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1122
+    },
+    {
+      "title": "Business Process Improvement of Production Systems Using Coloured Petri Nets",
+      "authors": [
+        "Imam Mukhlash",
+        "Widya Nilam Rumana",
+        "Dieky Adzkiya",
+        "Riyanarto Sarno"
+      ],
+      "journal": "Bulletin of Electrical Engineering and Informatics",
+      "year": 2018,
+      "volume": "7",
+      "issue": "1",
+      "pages": "102-112",
+      "doi": "10.11591/eei.v7i1.845",
+      "type": "Q2",
+      "category": "Terapan",
+      "abstract": "The quality of information systems affects the company's business performance. Therefore, it is necessary to analyze business processes to determine any discrepancies between the planned business processes and the actual ones. Based on the results of this analysis, the business process can be improved. The fundamental factor of manufacturing companies is production process. In reality, there are many discrepancies between the actual business processes with the pre-planned, so that there should be analyzed. The analysis can be performed by modeling the business process using Coloured Petri Nets (CPN). In this study, the objectives are to determine the level of conformance checking of business processes, reachability graph and the bottleneck analysis. The results of the analysis are used to construct a recommended model. Based on the analysis of the case study, e.g. a steel industry in Indonesia, the recommended model has a better value than initial model.",
+      "id": 1123
+    },
+    {
+      "title": "Convergence of sequences in ℓ 2 ( P ) with respect to a partial metric",
+      "authors": [
+        "Annisa Rahmita Soemarsono",
+        "Mahmud Yunus"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2018,
+      "volume": "974",
+      "pages": "012058",
+      "doi": "10.1088/1742-6596/974/1/012058",
+      "type": "Konferensi",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1124
+    },
+    {
+      "title": "Disturbance compensating model predictive control for warship heading control in missile firing mission",
+      "authors": [
+        "Heri Purnawan",
+        "Tahiyatul Asfihani",
+        "Dieky Adzkiya",
+        "Subchan"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2018,
+      "volume": "1108",
+      "pages": "012035",
+      "doi": "10.1088/1742-6596/1108/1/012035",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1125
+    },
+    {
+      "title": "Elementary properties of triangle in normed spaces",
+      "authors": [
+        "Deri Triana",
+        "Mahmud Yunus"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2018,
+      "volume": "974",
+      "pages": "012062",
+      "doi": "10.1088/1742-6596/974/1/012062",
+      "type": "Konferensi",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1126
+    },
+    {
+      "title": "Estimation Time Improvement of Heat Conduction Systems Using Balanced Truncation Method",
+      "authors": [
+        "Didik Khusnul Arif",
+        "Dieky Adzkiya",
+        "Mardlijah",
+        "Fatmawati",
+        "Tahiyatul Asfihani",
+        "Chairul Imron",
+        "Fella Diandra Chrisandy"
+      ],
+      "journal": "2018 3rd International Conference on Computer and Communication Systems (ICCCS)",
+      "year": 2018,
+      "pages": "6-9",
+      "doi": "10.1109/ccoms.2018.8463258",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1127
+    },
+    {
+      "title": "Extreme Learning Machine Method for Dengue Hemorrhagic Fever Outbreak Risk Level Prediction",
+      "authors": [
+        "Abdul Mahatir Najar",
+        "Mohammad Isa Irawan",
+        "Dieky Adzkiya"
+      ],
+      "journal": "2018 International Conference on Smart Computing and Electronic Enterprise (ICSCEE)",
+      "year": 2018,
+      "pages": "1-5",
+      "doi": "10.1109/icscee.2018.8538409",
+      "type": "Konferensi",
+      "category": "Pembelajaran",
+      "abstract": "",
+      "id": 1128
+    },
+    {
+      "title": "Generalized public transportation scheduling using max-plus algebra",
+      "authors": [
+        "Subiono",
+        "Kistosil Fahim",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Kybernetika",
+      "year": 2018,
+      "pages": "243-267",
+      "doi": "10.14736/kyb-2018-2-0243",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1129
+    },
+    {
+      "title": "Implementation of Kalman filter algorithm on models reduced using singular pertubation approximation method and its application to measurement of water level",
+      "authors": [
+        "Vimala Rachmawati",
+        "Didik Khusnul Arif",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2018,
+      "volume": "974",
+      "pages": "012018",
+      "doi": "10.1088/1742-6596/974/1/012018",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1130
+    },
+    {
+      "title": "Individual Recognition Using Histogram of Oriented Gradients",
+      "authors": [
+        "Nurul Hidayat",
+        "Aris Tjahyanto",
+        "Xenny Zarvina Loviano",
+        "Mahmud Yunus",
+        "Dieky Adzkiya"
+      ],
+      "journal": "SSRN Electronic Journal",
+      "year": 2018,
+      "doi": "10.2139/ssrn.3268935",
+      "type": "Q2",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1131
+    },
+    {
+      "title": "Mathematical Modeling and Simulation of Missile Firing Impact Force on Warship",
+      "authors": [
+        "Heri Purnawan",
+        "Tahiyatul Asfihani",
+        "Dieky Adzkiya",
+        "Subchan"
+      ],
+      "journal": "2018 International Seminar on Research of Information Technology and Intelligent Systems (ISRITI)",
+      "year": 2018,
+      "pages": "566-570",
+      "doi": "10.1109/isriti.2018.8864451",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1132
+    },
+    {
+      "title": "Opinion Mining on Book Review Using Convolutional Neural Network Algorithm — Long Short Term Memory",
+      "authors": [],
+      "journal": "International Journal of Machine Learning and Computing",
+      "year": 2018,
+      "volume": "8",
+      "issue": "5",
+      "doi": "10.18178/ijmlc.2018.8.5.725",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1133
+    },
+    {
+      "title": "Preface: 3rd INNS Conference on Big Data and Deep Learning 2018",
+      "authors": [
+        "Dieky Adzkiya"
+      ],
+      "journal": "Procedia Computer Science",
+      "year": 2018,
+      "volume": "144",
+      "pages": "1",
+      "doi": "10.1016/j.procs.2018.10.498",
+      "type": "Konferensi",
+      "category": "Pembelajaran",
+      "abstract": "",
+      "id": 1134
+    },
+    {
+      "title": "Quaternion wavelet transform for image denoising",
+      "authors": [
+        "Ahmad Khairul Umam",
+        "Mahmud Yunus"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2018,
+      "volume": "974",
+      "pages": "012006",
+      "doi": "10.1088/1742-6596/974/1/012006",
+      "type": "Konferensi",
+      "category": "Analisis",
+      "abstract": "",
+      "id": 1135
+    },
+    {
+      "title": "Ship Heading Control Of Warship Using Disturbance Compensating Model Predictive Control Method",
+      "authors": [
+        "Subchan",
+        "Giska Ayu Aulia",
+        "Tahiyatul Asfihani",
+        "Dieky Adzkiya"
+      ],
+      "journal": "2018 International Seminar on Research of Information Technology and Intelligent Systems (ISRITI)",
+      "year": 2018,
+      "pages": "571-576",
+      "doi": "10.1109/isriti.2018.8864480",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1136
+    },
+    {
+      "title": "Simulations of linear and Hamming codes using SageMath",
+      "authors": [
+        "Tahta D. Timur",
+        "Dieky Adzkiya",
+        "Soleha"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2018,
+      "volume": "974",
+      "pages": "012064",
+      "doi": "10.1088/1742-6596/974/1/012064",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1137
+    },
+    {
+      "title": "Snakes and ghosts in a parity-time-symmetric chain of dimers",
+      "authors": [
+        "H. Susanto",
+        "R. Kusdiantara",
+        "N. Li",
+        "O. B. Kirikchi",
+        "D. Adzkiya",
+        "E. R. M. Putri",
+        "T. Asfihani"
+      ],
+      "journal": "Physical Review E",
+      "year": 2018,
+      "volume": "97",
+      "issue": "6",
+      "doi": "10.1103/physreve.97.062204",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1138
+    },
+    {
+      "title": "Tropical Abstractions of Max-Plus Linear Systems",
+      "authors": [
+        "Muhammad Syifa’ul Mufid",
+        "Dieky Adzkiya",
+        "Alessandro Abate"
+      ],
+      "journal": "Lecture Notes in Computer Science",
+      "year": 2018,
+      "pages": "271-287",
+      "doi": "10.1007/978-3-030-00151-3_16",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1139
+    },
+    {
+      "title": "A study on model order reduction of stable continuous-time linear-time-invariant systems using balanced truncation methods",
+      "authors": [
+        "Dyah Ayu Kartika",
+        "Didik Khusnul Arif",
+        "Erna Apriliani",
+        "Dieky Adzkiya"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2017,
+      "volume": "1867",
+      "pages": "020050",
+      "doi": "10.1063/1.4994453",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1140
+    },
+    {
+      "title": "A study on model order reduction of stable discrete-time linear-time-invariant systems using balanced truncation methods",
+      "authors": [
+        "Yunita Indriana Sari",
+        "Didik Khusnul Arif",
+        "Erna Apriliani",
+        "Dieky Adzkiya"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2017,
+      "volume": "1867",
+      "pages": "020049",
+      "doi": "10.1063/1.4994452",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1141
+    },
+    {
+      "title": "Accelerating simulation time of unstable discrete-time systems using Singular Perturbation Approximation",
+      "authors": [
+        "Didik K. Arif",
+        "Helisyah N. Fadhilah",
+        "Dieky Adzkiya",
+        "Lita N. Rochmah",
+        "Nurma A.W. Yoga",
+        "Hartanto Setiawan",
+        "Rusydah Kamilah",
+        "Regita P.N. Cahyani"
+      ],
+      "journal": "2017 5th International Conference on Instrumentation, Control, and Automation (ICA)",
+      "year": 2017,
+      "pages": "7-12",
+      "doi": "10.1109/ica.2017.8068404",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1142
+    },
+    {
+      "title": "An efficient transformation from max-plus-linear systems to piecewise affine systems",
+      "authors": [
+        "Dieky Adzkiya",
+        "Alessandro Abate"
+      ],
+      "journal": "2017 International Conference on Advanced Mechatronics, Intelligent Manufacture, and Industrial Automation (ICAMIMIA)",
+      "year": 2017,
+      "pages": "327-330",
+      "doi": "10.1109/icamimia.2017.8387611",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1143
+    },
+    {
+      "title": "Eigenvalue, eigenvector, eigenmode of reducible matrix and its application",
+      "authors": [
+        "Himmatul Mursyidah",
+        "Subiono"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2017,
+      "volume": "1867",
+      "pages": "020044",
+      "doi": "10.1063/1.4994447",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1144
+    },
+    {
+      "title": "Estimation of the corvette SIGMA motion in missile firing mission",
+      "authors": [
+        "Tahiyatul Asfihani",
+        "Subchan",
+        "Dieky Adzkiya",
+        "Daniel M. Rosyid",
+        "Heri Purnawan",
+        "Rusydah Kamilah"
+      ],
+      "journal": "2017 5th International Conference on Instrumentation, Control, and Automation (ICA)",
+      "year": 2017,
+      "pages": "203-207",
+      "doi": "10.1109/ica.2017.8068441",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1145
+    },
+    {
+      "title": "Forced convection of unsteady magnetohydrodynamics fluid past a porous sphere",
+      "authors": [
+        "Nadya Alvi Rahma",
+        "Basuki Widodo",
+        "Dieky Adzkiya"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2017,
+      "volume": "1913",
+      "pages": "020007",
+      "doi": "10.1063/1.5016641",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1146
+    },
+    {
+      "title": "Formal verification of automated teller machine systems using SPIN",
+      "authors": [
+        "Ikhwan Mohammad Iqbal",
+        "Dieky Adzkiya",
+        "Imam Mukhlash"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2017,
+      "volume": "1867",
+      "pages": "020045",
+      "doi": "10.1063/1.4994448",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1147
+    },
+    {
+      "title": "Identification and estimation of state variables on reduced model using balanced truncation method",
+      "authors": [
+        "Trifena Punana Lesnussa",
+        "Didik Khusnul Arif",
+        "Dieky Adzkiya",
+        "Erna Apriliani"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2017,
+      "volume": "855",
+      "pages": "012023",
+      "doi": "10.1088/1742-6596/855/1/012023",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1148
+    },
+    {
+      "title": "Model reduction of unstable systems using balanced truncation method and its application to shallow water equations",
+      "authors": [
+        "Kiki Mustaqim",
+        "Didik Khusnul Arif",
+        "Erna Apriliani",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2017,
+      "volume": "855",
+      "pages": "012029",
+      "doi": "10.1088/1742-6596/855/1/012029",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1149
+    },
+    {
+      "title": "Modeling of three-dimensional radar tracking system and its estimation using Extended Kalman Filter",
+      "authors": [
+        "Didik Khusnul Arif",
+        "Dieky Adzkiya",
+        "Prima Aditya",
+        "Feri Winata",
+        "Diah Agustin",
+        "M. Reza Habibi",
+        "Alfiana Ririsati",
+        "Ramadhani Prasyanto"
+      ],
+      "journal": "2017 5th International Conference on Instrumentation, Control, and Automation (ICA)",
+      "year": 2017,
+      "pages": "51-55",
+      "doi": "10.1109/ica.2017.8068412",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1150
+    },
+    {
+      "title": "Modeling of water treatment plant using timed continuous Petri nets",
+      "authors": [
+        "Nurul Fuady Adhalia H.",
+        "Subiono",
+        "Dieky Adzkiya"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2017,
+      "volume": "1867",
+      "pages": "020066",
+      "doi": "10.1063/1.4994469",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1151
+    },
+    {
+      "title": "On (local) metric dimension of graphs with m -pendant points",
+      "authors": [
+        "Rinurwati",
+        "Slamin",
+        "H Suprajitno"
+      ],
+      "journal": "Journal of Physics: Conference Series",
+      "year": 2017,
+      "volume": "855",
+      "pages": "012035",
+      "doi": "10.1088/1742-6596/855/1/012035",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1152
+    },
+    {
+      "title": "On a generalization of power algorithms over max-plus algebra",
+      "authors": [
+        "Kistosil Fahim",
+        "Subiono",
+        "Jacob van der Woude"
+      ],
+      "journal": "Discrete Event Dynamic Systems",
+      "year": 2017,
+      "volume": "27",
+      "issue": "1",
+      "pages": "181-203",
+      "doi": "10.1007/s10626-016-0235-4",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1153
+    },
+    {
+      "title": "On local adjacency metric dimension of some wheel related graphs with pendant points",
+      "authors": [
+        "Rinurwati",
+        "Herry Suprajitno",
+        "Slamin"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2017,
+      "volume": "1867",
+      "pages": "020065",
+      "doi": "10.1063/1.4994468",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1154
+    },
+    {
+      "title": "ON METRIC DIMENSION OF EDGE-CORONA GRAPHS",
+      "authors": [
+        "Rinurwati",
+        "Herry Suprajitno",
+        "Slamin"
+      ],
+      "journal": "Far East Journal of Mathematical Sciences (FJMS)",
+      "year": 2017,
+      "volume": "102",
+      "issue": "5",
+      "pages": "965-978",
+      "doi": "10.17654/ms102050965",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1155
+    },
+    {
+      "title": "PID controller design for SSV BRP TARLAC (LD-601) ship heading using Ziegler Nichols tuning method",
+      "authors": [
+        "Didik Khusnul Arif",
+        "Moch. Ardi Firmansyah",
+        "Dieky Adzkiya",
+        "Iratdya Winggari",
+        "Ivan Octaviano",
+        "Rachmat Wahyudi Ismail",
+        "Muhammad Afif Nasrul Anam",
+        "Faizin Anshori"
+      ],
+      "journal": "2017 International Conference on Advanced Mechatronics, Intelligent Manufacture, and Industrial Automation (ICAMIMIA)",
+      "year": 2017,
+      "pages": "248-253",
+      "doi": "10.1109/icamimia.2017.8387596",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1156
+    },
+    {
+      "title": "Preface: 2nd International Conference on Mathematics – Pure, Applied and Computation",
+      "authors": [],
+      "journal": "AIP Conference Proceedings",
+      "year": 2017,
+      "volume": "1867",
+      "pages": "010001",
+      "doi": "10.1063/1.4994402",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1157
+    },
+    {
+      "title": "Unsteady magnetohydrodynamics micropolar fluid in boundary layer flow past a sphere influenced by magnetic fluid",
+      "authors": [
+        "Rizky Verdyanto Pratomo",
+        "Basuki Widodo",
+        "Dieky Adzkiya"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2017,
+      "volume": "1913",
+      "pages": "020008",
+      "doi": "10.1063/1.5016642",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1158
+    },
+    {
+      "title": "Chance-constrained model predictive controller synthesis for stochastic max-plus linear systems",
+      "authors": [
+        "Vahab Rostampour",
+        "Dieky Adzkiya",
+        "Sadegh Esmaeil Zadeh Soudjani",
+        "Bart De Schutter",
+        "Tamas Keviczky"
+      ],
+      "journal": "2016 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+      "year": 2016,
+      "pages": "003581-003588",
+      "doi": "10.1109/smc.2016.7844789",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1159
+    },
+    {
+      "title": "Formal Verification of Stochastic Max-Plus-Linear Systems",
+      "authors": [
+        "Sadegh Esmaeil Zadeh Soudjani",
+        "Dieky Adzkiya",
+        "Alessandro Abate"
+      ],
+      "journal": "IEEE Transactions on Automatic Control",
+      "year": 2016,
+      "volume": "61",
+      "issue": "10",
+      "pages": "2861-2876",
+      "doi": "10.1109/tac.2015.2502781",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1160
+    },
+    {
+      "title": "General results of local metric dimensions of edge-corona of graphs",
+      "authors": [
+        "Rinurwati",
+        "Slamin",
+        "Herry Suprajitno"
+      ],
+      "journal": "International Mathematical Forum",
+      "year": 2016,
+      "volume": "11",
+      "pages": "793-799",
+      "doi": "10.12988/imf.2016.67102",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1161
+    },
+    {
+      "title": "Modeling of railway networks using timed automata",
+      "authors": [
+        "Dieky Adzkiya",
+        "Alessandro Abate"
+      ],
+      "journal": "Applied Mathematical Sciences",
+      "year": 2016,
+      "volume": "10",
+      "pages": "2429-2436",
+      "doi": "10.12988/ams.2016.65208",
+      "type": "Q2",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1162
+    },
+    {
+      "title": "On computing supply chain scheduling using max-plus algebra",
+      "authors": [
+        "Subiono",
+        "Kistosil Fahim"
+      ],
+      "journal": "Applied Mathematical Sciences",
+      "year": 2016,
+      "volume": "10",
+      "pages": "477-486",
+      "doi": "10.12988/ams.2016.618",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1163
+    },
+    {
+      "title": "On designing of the driven system control of solar panels using type 2 fuzzy sliding mode control (T2FSMC)",
+      "authors": [
+        "Mardlijah",
+        "Subiono",
+        "Sentot D. S.",
+        "Yahya Efprianto"
+      ],
+      "journal": "AIP Conference Proceedings",
+      "year": 2016,
+      "volume": "1707",
+      "pages": "050008",
+      "doi": "10.1063/1.4940840",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1164
+    },
+    {
+      "title": "Resources Planning in Database Infrastructures",
+      "authors": [
+        "Eden Dosciatti",
+        "Marcelo Teixeira",
+        "Richardson Ribeiro",
+        "Marco Barbosa",
+        "Fábio Favarim",
+        "Fabrício Enembreck",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Proceedings of the 18th International Conference on Enterprise Information Systems",
+      "year": 2016,
+      "pages": "53-62",
+      "doi": "10.5220/0005831700530062",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1165
+    },
+    {
+      "title": "Computational techniques for reachability analysis of Max-Plus-Linear systems",
+      "authors": [
+        "Dieky Adzkiya",
+        "Bart De Schutter",
+        "Alessandro Abate"
+      ],
+      "journal": "Automatica",
+      "year": 2015,
+      "volume": "53",
+      "pages": "293-302",
+      "doi": "10.1016/j.automatica.2015.01.002",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1166
+    },
+    {
+      "title": "Symbolic abstractions for the scheduling of event-triggered control systems",
+      "authors": [
+        "Arman Sharifi Kolarijani",
+        "Dieky Adzkiya",
+        "Manuel Mazo"
+      ],
+      "journal": "2015 54th IEEE Conference on Decision and Control (CDC)",
+      "year": 2015,
+      "pages": "6153-6158",
+      "doi": "10.1109/cdc.2015.7403187",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1167
+    },
+    {
+      "title": "VeriSiMPL 2: An open-source software for the verification of max-plus-linear systems",
+      "authors": [
+        "Dieky Adzkiya",
+        "Yining Zhang",
+        "Alessandro Abate"
+      ],
+      "journal": "Discrete Event Dynamic Systems",
+      "year": 2015,
+      "volume": "26",
+      "issue": "1",
+      "pages": "109-145",
+      "doi": "10.1007/s10626-015-0218-x",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1168
+    },
+    {
+      "title": "Backward Reachability of Autonomous Max-Plus-Linear Systems",
+      "authors": [
+        "Dieky Adzkiya",
+        "Bart De Schutter",
+        "Alessandro Abate"
+      ],
+      "journal": "IFAC Proceedings Volumes",
+      "year": 2014,
+      "volume": "47",
+      "issue": "2",
+      "pages": "117-122",
+      "doi": "10.3182/20140514-3-fr-4046.00056",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1169
+    },
+    {
+      "title": "Eigenproblems of latin squares in bipartite (min,max,+)-systems",
+      "authors": [
+        "ᅟ Subiono",
+        "Muhammad Syifa’ul Mufid",
+        "Dieky Adzkiya"
+      ],
+      "journal": "Discrete Event Dynamic Systems",
+      "year": 2014,
+      "volume": "26",
+      "issue": "4",
+      "pages": "657-668",
+      "doi": "10.1007/s10626-014-0204-8",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1170
+    },
+    {
+      "title": "Finite Abstractions of Stochastic Max-Plus-Linear Systems",
+      "authors": [
+        "Dieky Adzkiya",
+        "Sadegh Esmaeil Zadeh Soudjani",
+        "Alessandro Abate"
+      ],
+      "journal": "Lecture Notes in Computer Science",
+      "year": 2014,
+      "pages": "74-89",
+      "doi": "10.1007/978-3-319-10696-0_7",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1171
+    },
+    {
+      "title": "Forward Reachability Computation for Autonomous Max-Plus-Linear Systems",
+      "authors": [
+        "Dieky Adzkiya",
+        "Bart De Schutter",
+        "Alessandro Abate"
+      ],
+      "journal": "Lecture Notes in Computer Science",
+      "year": 2014,
+      "pages": "248-262",
+      "doi": "10.1007/978-3-642-54862-8_17",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1172
+    },
+    {
+      "title": "Finite Abstractions of Max-Plus-Linear Systems",
+      "authors": [
+        "Dieky Adzkiya",
+        "Bart De Schutter",
+        "Alessandro Abate"
+      ],
+      "journal": "IEEE Transactions on Automatic Control",
+      "year": 2013,
+      "volume": "58",
+      "issue": "12",
+      "pages": "3039-3053",
+      "doi": "10.1109/tac.2013.2273299",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1173
+    },
+    {
+      "title": "Finite abstractions of nonautonomous Max-Plus-Linear systems",
+      "authors": [
+        "Dieky Adzkiya",
+        "Bart De Schutter",
+        "Alessandro Abate"
+      ],
+      "journal": "2013 American Control Conference",
+      "year": 2013,
+      "pages": "4387-4392",
+      "doi": "10.1109/acc.2013.6580515",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1174
+    },
+    {
+      "title": "IDENTIFICATION AND CHARACTERIZATION OF EXTREME RAINFALLS DISTRIBUTION IN MALANG RESIDENCE",
+      "authors": [
+        "Amran"
+      ],
+      "journal": "Journal of Mathematics and Statistics",
+      "year": 2013,
+      "volume": "9",
+      "issue": "4",
+      "pages": "357-366",
+      "doi": "10.3844/jmssp.2013.357.366",
+      "type": "Q2",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1175
+    },
+    {
+      "title": "VeriSiMPL: Verification via biSimulations of MPL Models",
+      "authors": [
+        "Dieky Adzkiya",
+        "Alessandro Abate"
+      ],
+      "journal": "Lecture Notes in Computer Science",
+      "year": 2013,
+      "pages": "274-277",
+      "doi": "10.1007/978-3-642-40196-1_22",
+      "type": "Konferensi",
+      "category": "Terapan",
+      "abstract": "",
+      "id": 1176
+    },
+    {
+      "title": "Abstraction and verification of autonomous Max-Plus-Linear systems",
+      "authors": [
+        "D. Adzkiya",
+        "B. De Schutter",
+        "A. Abate"
+      ],
+      "journal": "2012 American Control Conference (ACC)",
+      "year": 2012,
+      "pages": "721-726",
+      "doi": "10.1109/acc.2012.6314945",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1177
+    },
+    {
+      "title": "Conditions for the structural existence of an eigenvalue of a bipartite (min,max,+)-system",
+      "authors": [
+        "Jacob van der Woude",
+        "Subiono"
+      ],
+      "journal": "Theoretical Computer Science",
+      "year": 2003,
+      "volume": "293",
+      "issue": "1",
+      "pages": "13-24",
+      "doi": "10.1016/s0304-3975(02)00229-3",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1178
+    },
+    {
+      "title": "Power Algorithms for (max,+)- and Bipartite (min,max,+)-Systems",
+      "authors": [
+        "Subiono",
+        "Jacob van der Woude"
+      ],
+      "journal": "Discrete Event Dynamic Systems",
+      "year": 2000,
+      "volume": "10",
+      "issue": "4",
+      "pages": "369-389",
+      "doi": "10.1023/a:1008315821604",
+      "type": "Q1",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1179
+    },
+    {
+      "title": "On bipartite min-max-plus systems",
+      "authors": [
+        "G.J. Olsder Subiono"
+      ],
+      "journal": "1997 European Control Conference (ECC)",
+      "year": 1997,
+      "pages": "766-771",
+      "doi": "10.23919/ecc.1997.7082189",
+      "type": "Konferensi",
+      "category": "Aljabar",
+      "abstract": "",
+      "id": 1180
+    }
+  ]
+}

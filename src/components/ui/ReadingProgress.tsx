@@ -20,9 +20,9 @@ export default function ReadingProgress() {
   }, []);
 
   return (
-    <div className="fixed top-0 left-0 right-0 z-[60] h-1 bg-gray-200/50 dark:bg-gray-700/50">
+    <div className="fixed top-0 left-0 right-0 z-[60] h-0.5 bg-subtle">
       <div
-        className="h-full bg-gradient-to-r from-its-blue to-its-lightblue transition-all duration-150 ease-out"
+        className="h-full bg-crimson transition-all duration-150 ease-out"
         style={{ width: `${progress}%` }}
       />
     </div>
